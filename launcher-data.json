@@ -512,16 +512,6 @@
           "source": "upload"
         },
         {
-          "id": "3b80ad7f97d9",
-          "addedAt": "2026-11-29T19:20:38.119Z",
-          "name": "dron-mod-4.3.0",
-          "file": "dron-mod-4.3.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.3.0.jar",
-          "sha1": "22ffc46c761a2a0f40ad032b1212e38fa7d4a92b",
-          "size": 408745,
-          "source": "upload"
-        },
-        {
           "id": "f78f1edc4edf",
           "addedAt": "2026-11-29T20:28:45.639Z",
           "name": "phora-1.17.0",
@@ -779,7 +769,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T20:28:45.639Z",
+  "updatedAt": "2026-11-29T20:29:46.604Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
