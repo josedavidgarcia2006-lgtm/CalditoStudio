@@ -522,16 +522,6 @@
           "source": "upload"
         },
         {
-          "id": "930f4d429dc3",
-          "addedAt": "2026-11-29T04:27:48.129Z",
-          "name": "dron-mod-2_1_1-fix",
-          "file": "dron-mod-2_1_1-fix.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-2_1_1-fix.jar",
-          "sha1": "ddf264101339c7873f0d9dea1053aeefcd752b4f",
-          "size": 265677,
-          "source": "upload"
-        },
-        {
           "id": "1f21fa8b5c92",
           "addedAt": "2026-11-29T04:38:13.116Z",
           "name": "caldito-proteccion-2.1.0",
@@ -799,7 +789,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T04:51:06.865Z",
+  "updatedAt": "2026-11-29T04:51:17.097Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
