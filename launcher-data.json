@@ -530,16 +530,6 @@
           "sha1": "74b4b18695a62be7e82fd95b804de163a25c98d1",
           "size": 265844,
           "source": "upload"
-        },
-        {
-          "id": "417d06ec63c5",
-          "addedAt": "2026-11-29T04:52:49.753Z",
-          "name": "CalditoUtilidades-Caldeando-2.0.0",
-          "file": "CalditoUtilidades-Caldeando-2.0.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/CalditoUtilidades-Caldeando-2.0.0.jar",
-          "sha1": "50e87cafb4add6897c574897c5de6ee1975505a9",
-          "size": 1129688,
-          "source": "upload"
         }
       ],
       "files": []
@@ -779,8 +769,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T05:01:48.868Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-11-29T05:45:45.259Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
