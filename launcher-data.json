@@ -530,16 +530,6 @@
           "sha1": "14457c7b21683a21ce9de209809b1e8a204ce203",
           "size": 931219,
           "source": "upload"
-        },
-        {
-          "id": "30f821fa5587",
-          "addedAt": "2026-11-29T01:32:19.362Z",
-          "name": "utilidadescaldito-1.0.01.21.1",
-          "file": "utilidadescaldito-1.0.01.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/utilidadescaldito-1.0.01.21.1.jar",
-          "sha1": "a3e658220242afd771550768fb9d9c153843ccdd",
-          "size": 1036728,
-          "source": "upload"
         }
       ],
       "files": []
@@ -764,8 +754,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T02:01:46.876Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-11-29T02:38:57.699Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
