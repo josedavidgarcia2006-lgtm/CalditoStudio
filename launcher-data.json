@@ -362,16 +362,6 @@
           "source": "upload"
         },
         {
-          "id": "657321d53651",
-          "addedAt": "2026-11-26T23:44:34.440Z",
-          "name": "worldedit-mod-7.3.6",
-          "file": "worldedit-mod-7.3.6.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/worldedit-mod-7.3.6.jar",
-          "sha1": "89d3d1a5b6d4d400adf5fc64ccc3f10add3ed7c3",
-          "size": 6105795,
-          "source": "upload"
-        },
-        {
           "id": "8052171b9959",
           "addedAt": "2026-11-27T01:47:09.341Z",
           "name": "litematica-fabric-1.21-0.19.61",
@@ -769,7 +759,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T09:31:28.186Z",
+  "updatedAt": "2026-11-29T09:32:14.282Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
