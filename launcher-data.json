@@ -472,16 +472,6 @@
           "source": "upload"
         },
         {
-          "id": "576677347c70",
-          "addedAt": "2026-11-28T20:53:06.675Z",
-          "name": "quiucalditosafio-1.0.01.21.1",
-          "file": "quiucalditosafio-1.0.01.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditosafio-1.0.01.21.1.jar",
-          "sha1": "14457c7b21683a21ce9de209809b1e8a204ce203",
-          "size": 931219,
-          "source": "upload"
-        },
-        {
           "id": "1f21fa8b5c92",
           "addedAt": "2026-11-29T04:38:13.116Z",
           "name": "caldito-proteccion-2.1.0",
@@ -779,7 +769,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T18:20:54.249Z",
+  "updatedAt": "2026-11-29T18:21:03.017Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
