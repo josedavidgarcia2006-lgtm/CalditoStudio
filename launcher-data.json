@@ -532,16 +532,6 @@
           "source": "upload"
         },
         {
-          "id": "dcb0951aedfc",
-          "addedAt": "2026-11-29T04:38:13.116Z",
-          "name": "utilidadescaldito-1.0.01.21.1 (7)",
-          "file": "utilidadescaldito-1.0.01.21.1 (7).jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/utilidadescaldito-1.0.01.21.1%20(7).jar",
-          "sha1": "dd105ee71c07421218579c3612ac21be3642ed90",
-          "size": 1129661,
-          "source": "upload"
-        },
-        {
           "id": "b3dfd7e153f0",
           "addedAt": "2026-11-29T04:51:06.865Z",
           "name": "dron-mod-2_1_2-ocultar",
@@ -789,8 +779,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T04:51:17.097Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-11-29T04:52:18.121Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
