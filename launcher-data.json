@@ -302,16 +302,6 @@
           "source": "upload"
         },
         {
-          "id": "ff97fe06a561",
-          "addedAt": "2026-11-26T20:54:32.281Z",
-          "name": "pickupnotifications-1.7.1+1.21",
-          "file": "pickupnotifications-1.7.1+1.21.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/pickupnotifications-1.7.1%2B1.21.jar",
-          "sha1": "7a5954788153573282e946640fcaac20db725dc8",
-          "size": 1039941,
-          "source": "upload"
-        },
-        {
           "id": "c37e0756e402",
           "addedAt": "2026-11-26T21:32:03.169Z",
           "name": "CustomPlayerModels-Fabric-1.21-0.6.27a",
@@ -779,7 +769,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T18:32:12.479Z",
+  "updatedAt": "2026-11-29T18:32:18.429Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
