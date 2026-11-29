@@ -282,16 +282,6 @@
           "source": "upload"
         },
         {
-          "id": "47beebd2d038",
-          "addedAt": "2026-11-26T05:04:19.744Z",
-          "name": "phora-1.16.0",
-          "file": "phora-1.16.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.16.0.jar",
-          "sha1": "11decc6362461bdcc9671e4df0fa39bc9515b8fa",
-          "size": 6037602,
-          "source": "upload"
-        },
-        {
           "id": "c37e0756e402",
           "addedAt": "2026-11-26T21:32:03.169Z",
           "name": "CustomPlayerModels-Fabric-1.21-0.6.27a",
@@ -779,7 +769,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T20:30:27.080Z",
+  "updatedAt": "2026-11-29T20:31:32.831Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
