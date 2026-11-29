@@ -530,6 +530,16 @@
           "sha1": "a681c77b2102971416fc80ba38e04288c659789b",
           "size": 361267,
           "source": "upload"
+        },
+        {
+          "id": "e7100c10119b",
+          "addedAt": "2026-11-29T20:30:27.080Z",
+          "name": "dron-modfin-4.3.0",
+          "file": "dron-modfin-4.3.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-modfin-4.3.0.jar",
+          "sha1": "3c5a671849239e45bca7c3c8eab1a2fc94698cf6",
+          "size": 407695,
+          "source": "upload"
         }
       ],
       "files": []
@@ -769,7 +779,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T20:29:46.604Z",
+  "updatedAt": "2026-11-29T20:30:27.080Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
