@@ -654,6 +654,21 @@
       },
       "active": true,
       "createdAt": "2026-11-26T18:28:11.986Z"
+    },
+    {
+      "id": "8cf1adf80859",
+      "name": "Pepito",
+      "note": "",
+      "salt": "a5c755b019fa336f057040af1ff879d4",
+      "gen": 0,
+      "codeHash": "df43e0f086baec9e7f3d61d1790dcbf68b1c47ad6e754327019bba8fa64d74e7",
+      "codeEnc": {
+        "iv": "6rB1m1f3QmA7Q21r",
+        "tag": "Fh7RN6eNi+F4/8Db++fW4g==",
+        "data": "if2syGEpSV+k8e1ZT5oPmi7K+Vc9iuB7dg=="
+      },
+      "active": true,
+      "createdAt": "2026-11-29T03:20:02.909Z"
     }
   ],
   "devs": [
@@ -744,7 +759,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T03:14:25.399Z",
+  "updatedAt": "2026-11-29T03:20:02.909Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
