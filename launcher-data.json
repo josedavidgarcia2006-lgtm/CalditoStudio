@@ -530,6 +530,26 @@
           "sha1": "ddf264101339c7873f0d9dea1053aeefcd752b4f",
           "size": 265677,
           "source": "upload"
+        },
+        {
+          "id": "1f21fa8b5c92",
+          "addedAt": "2026-11-29T04:38:13.116Z",
+          "name": "caldito-proteccion-2.1.0",
+          "file": "caldito-proteccion-2.1.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-proteccion-2.1.0.jar",
+          "sha1": "dadc95dbfdc267a4789a119f5f1023efd810a5f2",
+          "size": 97118,
+          "source": "upload"
+        },
+        {
+          "id": "dcb0951aedfc",
+          "addedAt": "2026-11-29T04:38:13.116Z",
+          "name": "utilidadescaldito-1.0.01.21.1 (7)",
+          "file": "utilidadescaldito-1.0.01.21.1 (7).jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/utilidadescaldito-1.0.01.21.1%20(7).jar",
+          "sha1": "dd105ee71c07421218579c3612ac21be3642ed90",
+          "size": 1129661,
+          "source": "upload"
         }
       ],
       "files": []
@@ -769,8 +789,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T04:28:24.147Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-11-29T04:38:13.116Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
