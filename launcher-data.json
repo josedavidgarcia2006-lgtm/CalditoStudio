@@ -550,6 +550,16 @@
           "sha1": "dd105ee71c07421218579c3612ac21be3642ed90",
           "size": 1129661,
           "source": "upload"
+        },
+        {
+          "id": "b3dfd7e153f0",
+          "addedAt": "2026-11-29T04:51:06.865Z",
+          "name": "dron-mod-2_1_2-ocultar",
+          "file": "dron-mod-2_1_2-ocultar.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-2_1_2-ocultar.jar",
+          "sha1": "74b4b18695a62be7e82fd95b804de163a25c98d1",
+          "size": 265844,
+          "source": "upload"
         }
       ],
       "files": []
@@ -789,8 +799,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-29T04:45:31.206Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-11-29T04:51:06.865Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
