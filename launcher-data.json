@@ -610,6 +610,26 @@
           "sha1": "f792abe359b9ce22a73e4195bc6dec7a2eced78d",
           "size": 82210,
           "source": "upload"
+        },
+        {
+          "id": "1c75a54f7f6c",
+          "addedAt": "2026-11-30T04:29:12.023Z",
+          "name": "fzzy_config-0.7.7+1.21",
+          "file": "fzzy_config-0.7.7+1.21.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fzzy_config-0.7.7%2B1.21.jar",
+          "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9",
+          "size": 2387721,
+          "source": "upload"
+        },
+        {
+          "id": "e98d19c685b5",
+          "addedAt": "2026-11-30T04:29:12.023Z",
+          "name": "immersive_paintings-fabric-1.21.1-0.8.1",
+          "file": "immersive_paintings-fabric-1.21.1-0.8.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersive_paintings-fabric-1.21.1-0.8.1.jar",
+          "sha1": "9b703bfb4da48d9826388adee23866c8132c593c",
+          "size": 5563247,
+          "source": "upload"
         }
       ],
       "files": []
@@ -849,7 +869,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-30T04:27:34.678Z",
+  "updatedAt": "2026-11-30T04:29:12.023Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
