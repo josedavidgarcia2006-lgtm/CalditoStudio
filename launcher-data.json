@@ -640,6 +640,16 @@
           "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
           "size": 8142878,
           "source": "upload"
+        },
+        {
+          "id": "22b8a24d46b3",
+          "addedAt": "2026-11-30T04:41:10.153Z",
+          "name": "watermedia_binaries-3.0.1",
+          "file": "watermedia_binaries-3.0.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/watermedia_binaries-3.0.1.jar",
+          "sha1": "f9b55e50abeb36eea847a3cb448637d621cd9979",
+          "size": 152313121,
+          "source": "upload"
         }
       ],
       "files": []
@@ -879,7 +889,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-30T04:41:03.102Z",
+  "updatedAt": "2026-11-30T04:41:10.153Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
