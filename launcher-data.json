@@ -510,6 +510,26 @@
           "sha1": "3c5a671849239e45bca7c3c8eab1a2fc94698cf6",
           "size": 407695,
           "source": "upload"
+        },
+        {
+          "id": "1f8406da2b00",
+          "addedAt": "2026-11-30T03:38:40.750Z",
+          "name": "phora-1.18.0",
+          "file": "phora-1.18.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.18.0.jar",
+          "sha1": "b72594e3bb2a1d919429e5a4f8094b679936d785",
+          "size": 6057740,
+          "source": "upload"
+        },
+        {
+          "id": "87e50d5a13c0",
+          "addedAt": "2026-11-30T03:38:40.750Z",
+          "name": "reina_phora-0.12.0",
+          "file": "reina_phora-0.12.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/reina_phora-0.12.0.jar",
+          "sha1": "6ea4eebed8a3c027626a7af2b1ab7dd1cfcc334d",
+          "size": 338641,
+          "source": "upload"
         }
       ],
       "files": []
@@ -749,7 +769,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-30T03:38:29.671Z",
+  "updatedAt": "2026-11-30T03:38:40.750Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
