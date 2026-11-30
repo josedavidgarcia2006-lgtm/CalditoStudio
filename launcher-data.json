@@ -502,16 +502,6 @@
           "source": "upload"
         },
         {
-          "id": "f78f1edc4edf",
-          "addedAt": "2026-11-29T20:28:45.639Z",
-          "name": "phora-1.17.0",
-          "file": "phora-1.17.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.17.0.jar",
-          "sha1": "0c8d1787b4c479e144faf2e902ca43141e8be4b9",
-          "size": 6042093,
-          "source": "upload"
-        },
-        {
           "id": "e7100c10119b",
           "addedAt": "2026-11-29T20:30:27.080Z",
           "name": "dron-modfin-4.3.0",
@@ -759,7 +749,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-11-30T03:38:23.757Z",
+  "updatedAt": "2026-11-30T03:38:29.671Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
