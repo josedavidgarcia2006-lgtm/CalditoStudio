@@ -612,16 +612,6 @@
           "source": "upload"
         },
         {
-          "id": "b9a3bcb1b1f8",
-          "addedAt": "2026-12-01T01:40:37.974Z",
-          "name": "DEDsafio4RuletaFanProjectFabric-1.2.1-caldo",
-          "file": "DEDsafio4RuletaFanProjectFabric-1.2.1-caldo.jar",
-          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1.2.1-caldo.jar",
-          "sha1": "010f67f5b6c5407564adcc1ceb9d0f5cc4e2082e",
-          "size": 49717889,
-          "source": "upload"
-        },
-        {
           "id": "b1495564b1a2",
           "addedAt": "2026-12-01T02:51:36.472Z",
           "name": "decocraft-3.0.9-1.21.1-fabric",
@@ -959,8 +949,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T21:17:42.471Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-12-01T22:12:55.180Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
