@@ -650,6 +650,26 @@
           "sha1": "0726414c5d8f1b22ae84108b340beb55b65afba5",
           "size": 76442,
           "source": "upload"
+        },
+        {
+          "id": "b9a3bcb1b1f8",
+          "addedAt": "2026-12-01T01:40:37.974Z",
+          "name": "DEDsafio4RuletaFanProjectFabric-1.2.1-caldo",
+          "file": "DEDsafio4RuletaFanProjectFabric-1.2.1-caldo.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1.2.1-caldo.jar",
+          "sha1": "010f67f5b6c5407564adcc1ceb9d0f5cc4e2082e",
+          "size": 49717889,
+          "source": "upload"
+        },
+        {
+          "id": "243c5270a66d",
+          "addedAt": "2026-12-01T01:40:37.975Z",
+          "name": "dron-mod-4.5.1-v8",
+          "file": "dron-mod-4.5.1-v8.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.5.1-v8.jar",
+          "sha1": "afa5c6176a5307c323f1363e043f80237f7e6312",
+          "size": 421446,
+          "source": "upload"
         }
       ],
       "files": []
@@ -889,7 +909,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T00:23:56.894Z",
+  "updatedAt": "2026-12-01T01:40:37.975Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
