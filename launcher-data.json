@@ -622,16 +622,6 @@
           "source": "upload"
         },
         {
-          "id": "243c5270a66d",
-          "addedAt": "2026-12-01T01:40:37.975Z",
-          "name": "dron-mod-4.5.1-v8",
-          "file": "dron-mod-4.5.1-v8.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.5.1-v8.jar",
-          "sha1": "afa5c6176a5307c323f1363e043f80237f7e6312",
-          "size": 421446,
-          "source": "upload"
-        },
-        {
           "id": "7174e9048474",
           "addedAt": "2026-12-01T01:51:03.765Z",
           "name": "reina_phora-0.13.0",
@@ -949,7 +939,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T05:44:23.899Z",
+  "updatedAt": "2026-12-01T05:44:37.079Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
