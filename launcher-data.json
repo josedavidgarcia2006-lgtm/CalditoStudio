@@ -502,16 +502,6 @@
           "source": "upload"
         },
         {
-          "id": "87e50d5a13c0",
-          "addedAt": "2026-11-30T03:38:40.750Z",
-          "name": "reina_phora-0.12.0",
-          "file": "reina_phora-0.12.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/reina_phora-0.12.0.jar",
-          "sha1": "6ea4eebed8a3c027626a7af2b1ab7dd1cfcc334d",
-          "size": 338641,
-          "source": "upload"
-        },
-        {
           "id": "9e1c2dcf0ff5",
           "addedAt": "2026-11-30T04:24:59.931Z",
           "name": "immersivedamageindicators-fabric-1.0.0-1.21.1",
@@ -889,7 +879,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T01:42:20.122Z",
+  "updatedAt": "2026-12-01T01:50:26.522Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
