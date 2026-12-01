@@ -670,6 +670,16 @@
           "sha1": "06c3ba614cd850ef79ec4428e169d2bebc6bb242",
           "size": 1818330,
           "source": "upload"
+        },
+        {
+          "id": "4db3614dff48",
+          "addedAt": "2026-12-01T05:44:23.899Z",
+          "name": "dron-mod-4.5.1-v9",
+          "file": "dron-mod-4.5.1-v9.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.5.1-v9.jar",
+          "sha1": "e1e63100d0a94d907c06a74a708e78bac3d0b726",
+          "size": 417026,
+          "source": "upload"
         }
       ],
       "files": []
@@ -939,7 +949,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T04:28:23.584Z",
+  "updatedAt": "2026-12-01T05:44:23.899Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
