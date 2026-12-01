@@ -819,6 +819,21 @@
       },
       "active": true,
       "createdAt": "2026-11-29T03:20:02.909Z"
+    },
+    {
+      "id": "c93bd3ea34cd",
+      "name": "Calderon",
+      "note": "",
+      "salt": "ef1c51dbdccf959796a7a5a592c342dd",
+      "gen": 0,
+      "codeHash": "b7d2461860d038debfa63f43a470de27bd6e62e9e061b833cdc123f06bca7b6b",
+      "codeEnc": {
+        "iv": "RKVzfjOtkuUwsIUd",
+        "tag": "5ijn9XW2FAWjc8JrgPRDnA==",
+        "data": "SyQXDBgVSXXWY75cCCIA5vehMeOb1xJuSg=="
+      },
+      "active": true,
+      "createdAt": "2026-12-01T03:34:39.146Z"
     }
   ],
   "devs": [
@@ -909,8 +924,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T03:25:36.530Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-01T03:34:39.146Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
