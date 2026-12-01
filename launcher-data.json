@@ -690,16 +690,6 @@
           "sha1": "466e88626840afa2c3de1d069983f6ae17df6d3f",
           "size": 428482,
           "source": "upload"
-        },
-        {
-          "id": "53234fb4b3d4",
-          "addedAt": "2026-12-01T20:52:14.353Z",
-          "name": "ciudad-dormida-0.2.0",
-          "file": "ciudad-dormida-0.2.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/ciudad-dormida-0.2.0.jar",
-          "sha1": "e2dd0fe8b261d5d08478b5c10099307a46c0be7b",
-          "size": 73701,
-          "source": "upload"
         }
       ],
       "files": []
@@ -969,7 +959,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T20:52:14.355Z",
+  "updatedAt": "2026-12-01T20:52:17.634Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
