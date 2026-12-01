@@ -472,16 +472,6 @@
           "source": "upload"
         },
         {
-          "id": "cfb923a60a16",
-          "addedAt": "2026-11-29T18:20:54.249Z",
-          "name": "quiucalditosafio-1.0.01.21.1 (2)",
-          "file": "quiucalditosafio-1.0.01.21.1 (2).jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditosafio-1.0.01.21.1%20(2).jar",
-          "sha1": "f4e630b01de201090665afb00e69d157e652aeac",
-          "size": 1189314,
-          "source": "upload"
-        },
-        {
           "id": "8a1f598df87f",
           "addedAt": "2026-11-29T18:32:12.479Z",
           "name": "pickupnotifications-1.7.1-abajo-derecha",
@@ -909,8 +899,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T02:54:25.095Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-01T03:21:19.670Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
