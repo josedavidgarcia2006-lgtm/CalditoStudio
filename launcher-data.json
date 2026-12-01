@@ -680,6 +680,36 @@
           "sha1": "6c03c74e38c3869ce7d4ef76b2957eefa144890c",
           "size": 74463,
           "source": "upload"
+        },
+        {
+          "id": "fac55dde0aca",
+          "addedAt": "2026-12-01T22:13:09.382Z",
+          "name": "agua-morada-1.0.0",
+          "file": "agua-morada-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/agua-morada-1.0.0.jar",
+          "sha1": "35bf9095e6563930a4d40b9307a108bab9805e1d",
+          "size": 23353,
+          "source": "upload"
+        },
+        {
+          "id": "92acc7a105f6",
+          "addedAt": "2026-12-01T22:13:09.382Z",
+          "name": "caldito-discoteca-1.1.0",
+          "file": "caldito-discoteca-1.1.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-discoteca-1.1.0.jar",
+          "sha1": "a2c5d0c28fb29205d56446231281b2c4c6c3b8e5",
+          "size": 116982,
+          "source": "upload"
+        },
+        {
+          "id": "ac68d440872c",
+          "addedAt": "2026-12-01T22:13:09.382Z",
+          "name": "DEDsafio4RuletaFanProjectFabric-1_2_4-caldo (1)",
+          "file": "DEDsafio4RuletaFanProjectFabric-1_2_4-caldo (1).jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_2_4-caldo__1_.jar",
+          "sha1": "c3356d17e4ca2c510e6728563e73b67483ab39a7",
+          "size": 49538526,
+          "source": "upload"
         }
       ],
       "files": []
@@ -949,7 +979,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-01T22:12:55.180Z",
+  "updatedAt": "2026-12-01T22:13:09.382Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
