@@ -672,16 +672,6 @@
           "source": "upload"
         },
         {
-          "id": "2d55689643a1",
-          "addedAt": "2026-12-01T21:13:08.764Z",
-          "name": "ciudad-dormida-0.3.0",
-          "file": "ciudad-dormida-0.3.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/ciudad-dormida-0.3.0.jar",
-          "sha1": "6c03c74e38c3869ce7d4ef76b2957eefa144890c",
-          "size": 74463,
-          "source": "upload"
-        },
-        {
           "id": "fac55dde0aca",
           "addedAt": "2026-12-01T22:13:09.382Z",
           "name": "agua-morada-1.0.0",
@@ -979,8 +969,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-02T02:06:52.318Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-02T03:32:43.756Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
