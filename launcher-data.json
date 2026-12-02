@@ -889,6 +889,21 @@
       },
       "active": true,
       "createdAt": "2026-12-01T04:20:02.152Z"
+    },
+    {
+      "id": "728e257efd9e",
+      "name": "Laguii07",
+      "note": "",
+      "salt": "a298c98012be4ff62531a880782d55f8",
+      "gen": 0,
+      "codeHash": "cdee383c6a17f80d8648c643290595e95fa4501f05243c9b5f5feedd889727bb",
+      "codeEnc": {
+        "iv": "J3QaS81+PRJj7VGd",
+        "tag": "3U2SAXayHg8FD3VNEnCGuA==",
+        "data": "cxaFncWKWqmfo+ycPeobWYPHsddpmrn/xQ=="
+      },
+      "active": true,
+      "createdAt": "2026-12-02T18:34:26.842Z"
     }
   ],
   "devs": [
@@ -979,7 +994,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-02T18:03:55.185Z",
+  "updatedAt": "2026-12-02T18:34:26.842Z",
   "updatedBy": "TH3Winter",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
