@@ -710,6 +710,16 @@
           "sha1": "97c10ff5a21c62d1f1e9a9410b6bcde403dcbb15",
           "size": 34384,
           "source": "upload"
+        },
+        {
+          "id": "1dc5549f2afe",
+          "addedAt": "2026-12-02T23:44:14.136Z",
+          "name": "dron-mod-4.6.0-dino2",
+          "file": "dron-mod-4.6.0-dino2.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.6.0-dino2.jar",
+          "sha1": "28b96c454e7aedee4ad86ba1e22b10cc50bc6cb8",
+          "size": 405986,
+          "source": "upload"
         }
       ],
       "files": []
@@ -994,7 +1004,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-02T23:43:55.363Z",
+  "updatedAt": "2026-12-02T23:44:14.136Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
