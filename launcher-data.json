@@ -672,16 +672,6 @@
           "source": "upload"
         },
         {
-          "id": "a721224947ee",
-          "addedAt": "2026-12-02T03:38:00.224Z",
-          "name": "dron-mod-4.6.0",
-          "file": "dron-mod-4.6.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.6.0.jar",
-          "sha1": "bffbfe12d55ffb6d7e32c214e68ef642d1064a46",
-          "size": 408511,
-          "source": "upload"
-        },
-        {
           "id": "e7b3fb4e37c3",
           "addedAt": "2026-12-02T22:38:28.561Z",
           "name": "calditoemotes-1.0.2+1.21.1",
@@ -1004,7 +994,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-02T23:43:21.585Z",
+  "updatedAt": "2026-12-02T23:43:55.363Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
