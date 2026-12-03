@@ -730,6 +730,16 @@
           "sha1": "2be01dc94eba308a3c72dd0234b1692b981efb3e",
           "size": 653831,
           "source": "upload"
+        },
+        {
+          "id": "2d31e274f258",
+          "addedAt": "2026-12-03T03:53:42.639Z",
+          "name": "calditogleba-1.4.0+1.21.1",
+          "file": "calditogleba-1.4.0+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-1.4.0%2B1.21.1.jar",
+          "sha1": "d1b2094975e60bb5475b2954832ac0aa9270ae94",
+          "size": 2344089,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1014,8 +1024,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-03T03:11:20.927Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-03T03:53:42.639Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
