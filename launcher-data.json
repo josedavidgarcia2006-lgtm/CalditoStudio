@@ -1034,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T23:09:54.811Z",
+  "updatedAt": "2026-12-04T23:10:15.955Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
@@ -1081,14 +1081,14 @@
       },
       {
         "name": "Fabric API",
-        "file": "fabric-api-0.116.18+1.21.1.jar",
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
-        "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
-        "size": 2453884,
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "size": 2453994,
         "source": "modrinth",
         "projectId": "P7dR8mSH",
-        "versionId": "5SwzqWUu",
-        "version": "0.116.18+1.21.1",
+        "versionId": "xAFIszFy",
+        "version": "0.116.19+1.21.1",
         "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
       },
       {
@@ -1134,14 +1134,14 @@
       },
       {
         "name": "Fabric API",
-        "file": "fabric-api-0.116.18+1.21.1.jar",
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
-        "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
-        "size": 2453884,
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "size": 2453994,
         "source": "modrinth",
         "projectId": "P7dR8mSH",
-        "versionId": "5SwzqWUu",
-        "version": "0.116.18+1.21.1",
+        "versionId": "xAFIszFy",
+        "version": "0.116.19+1.21.1",
         "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
       },
       {
