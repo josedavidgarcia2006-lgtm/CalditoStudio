@@ -392,16 +392,6 @@
           "source": "upload"
         },
         {
-          "id": "abcce149df71",
-          "addedAt": "2026-11-27T07:45:42.581Z",
-          "name": "sodium-extra-fabric-0.9.6-beta.1+mc1.21.1",
-          "file": "sodium-extra-fabric-0.9.6-beta.1+mc1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/sodium-extra-fabric-0.9.6-beta.1%2Bmc1.21.1.jar",
-          "sha1": "7a4eddd97807ce2f0cbd4b5b91aafc0ecb9b4ef7",
-          "size": 492947,
-          "source": "upload"
-        },
-        {
           "id": "a017fb98cfb6",
           "addedAt": "2026-11-27T07:45:42.581Z",
           "name": "worldedit-mod-7.3.8",
@@ -1044,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T04:08:13.758Z",
+  "updatedAt": "2026-12-04T04:08:20.878Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
