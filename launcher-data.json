@@ -750,6 +750,16 @@
           "sha1": "a0862ce50b6c394cde843d842581646fd01555bd",
           "size": 84201,
           "source": "upload"
+        },
+        {
+          "id": "e374a030e42a",
+          "addedAt": "2026-12-04T01:07:09.250Z",
+          "name": "do-not-modify-my-mod-1.3.7",
+          "file": "do-not-modify-my-mod-1.3.7.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/do-not-modify-my-mod-1.3.7.jar",
+          "sha1": "a6c08c9cebb4b75bc4aa676d1d871ac465fd593e",
+          "size": 41492,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1034,7 +1044,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T00:55:38.739Z",
+  "updatedAt": "2026-12-04T01:07:09.250Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
