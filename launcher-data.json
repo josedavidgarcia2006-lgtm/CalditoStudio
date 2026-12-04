@@ -760,6 +760,26 @@
           "sha1": "a6c08c9cebb4b75bc4aa676d1d871ac465fd593e",
           "size": 41492,
           "source": "upload"
+        },
+        {
+          "id": "1df71a1164fa",
+          "addedAt": "2026-12-04T03:45:49.145Z",
+          "name": "calditogleba-1.8.2+1.21.1",
+          "file": "calditogleba-1.8.2+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-1.8.2%2B1.21.1.jar",
+          "sha1": "1ef6466e26c60fc8ab306a0b196add695f615ace",
+          "size": 3678650,
+          "source": "upload"
+        },
+        {
+          "id": "d01afdede079",
+          "addedAt": "2026-12-04T03:45:49.145Z",
+          "name": "minsafioskin-0.2.0",
+          "file": "minsafioskin-0.2.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/minsafioskin-0.2.0.jar",
+          "sha1": "1e1136a50515a6fd353610788fe7b0dcdf59c3c6",
+          "size": 257007,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1044,8 +1064,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T01:16:36.429Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-04T03:45:49.145Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
