@@ -692,16 +692,6 @@
           "source": "upload"
         },
         {
-          "id": "e8496e41753d",
-          "addedAt": "2026-12-02T23:42:32.931Z",
-          "name": "armadurasquiu-1.0.0-1.21.1 (8)",
-          "file": "armadurasquiu-1.0.0-1.21.1 (8).jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/armadurasquiu-1.0.0-1.21.1%20(8).jar",
-          "sha1": "97c10ff5a21c62d1f1e9a9410b6bcde403dcbb15",
-          "size": 34384,
-          "source": "upload"
-        },
-        {
           "id": "1dc5549f2afe",
           "addedAt": "2026-12-02T23:44:14.136Z",
           "name": "dron-mod-4.6.0-dino2",
@@ -994,7 +984,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T00:30:07.277Z",
+  "updatedAt": "2026-12-04T00:30:12.945Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
