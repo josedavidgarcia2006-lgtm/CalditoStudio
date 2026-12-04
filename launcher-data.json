@@ -232,16 +232,6 @@
           "source": "upload"
         },
         {
-          "id": "c2f3e9051bae",
-          "addedAt": "2026-11-21T03:22:56.001Z",
-          "name": "sodium-fabric-0.8.13+mc1.21.1",
-          "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
-          "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
-          "size": 1574609,
-          "source": "upload"
-        },
-        {
           "id": "50b982a5f31e",
           "addedAt": "2026-11-25T21:01:03.693Z",
           "name": "phora_armaduras-1.8.0",
@@ -1034,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T04:08:20.878Z",
+  "updatedAt": "2026-12-04T04:08:29.084Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
