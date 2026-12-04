@@ -732,16 +732,6 @@
           "source": "upload"
         },
         {
-          "id": "be5e7eb93c80",
-          "addedAt": "2026-12-04T05:03:36.071Z",
-          "name": "calditogleba-1.8.4+1.21.1",
-          "file": "calditogleba-1.8.4+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-1.8.4%2B1.21.1.jar",
-          "sha1": "8ccc6dba419dc2f15d0872d0f1093c70258ce1c6",
-          "size": 3719590,
-          "source": "upload"
-        },
-        {
           "id": "7dc8413dbdd9",
           "addedAt": "2026-12-04T05:03:36.071Z",
           "name": "dedsafio-mobs-imitation-mod-1.0.0",
@@ -1044,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T05:17:07.386Z",
+  "updatedAt": "2026-12-04T05:17:19.450Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
