@@ -682,16 +682,6 @@
           "source": "upload"
         },
         {
-          "id": "ea830e647b89",
-          "addedAt": "2026-12-02T23:35:44.133Z",
-          "name": "editorobjetos-1.0.2+1.21.1",
-          "file": "editorobjetos-1.0.2+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/editorobjetos-1.0.2%2B1.21.1.jar",
-          "sha1": "8c01a22e499e27e9b6217f9d956567d1bbc2c47b",
-          "size": 82948,
-          "source": "upload"
-        },
-        {
           "id": "1dc5549f2afe",
           "addedAt": "2026-12-02T23:44:14.136Z",
           "name": "dron-mod-4.6.0-dino2",
@@ -1044,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T00:55:30.733Z",
+  "updatedAt": "2026-12-04T00:55:38.739Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
