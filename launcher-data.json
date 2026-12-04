@@ -730,6 +730,16 @@
           "sha1": "b08764ef7b138024c5157458901c55ed9e498d04",
           "size": 676757,
           "source": "upload"
+        },
+        {
+          "id": "292ac8932146",
+          "addedAt": "2026-12-04T04:33:19.930Z",
+          "name": "calditotexturas-1.0.0+1.21.1",
+          "file": "calditotexturas-1.0.0+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditotexturas-1.0.0%2B1.21.1.jar",
+          "sha1": "c2c30f7939b733294e7b3de6db47c56f5bb88110",
+          "size": 13127,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1014,8 +1024,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T04:13:25.649Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-04T04:33:19.930Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
