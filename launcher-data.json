@@ -750,6 +750,16 @@
           "sha1": "53bbf5972a3c739546e5d649a440284d4acb7a67",
           "size": 322394475,
           "source": "upload"
+        },
+        {
+          "id": "d4a2385caa75",
+          "addedAt": "2026-12-04T00:55:30.733Z",
+          "name": "editorobjetos-1.0.3+1.21.1",
+          "file": "editorobjetos-1.0.3+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/editorobjetos-1.0.3%2B1.21.1.jar",
+          "sha1": "a0862ce50b6c394cde843d842581646fd01555bd",
+          "size": 84201,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1034,8 +1044,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-04T00:39:58.974Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-04T00:55:30.733Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
