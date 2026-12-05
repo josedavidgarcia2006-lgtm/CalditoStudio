@@ -754,13 +754,13 @@
   "playerKeyEnc": null,
   "playerVault": {},
   "update": {
-    "version": "3.2.4",
+    "version": "3.2.5",
     "minShell": null,
-    "notes": "Ajustes: letra más grande, proporcional a los botones del grimorio",
-    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.4.zip",
-    "size": 12301434,
-    "sha256": "522adad35e44d638f02b80e5893918e2aae618929b00d0d0ed9f8d1fa44e6c4c",
-    "publishedAt": "2026-11-24T07:25:37.738Z",
+    "notes": "Conexión a internet más compatible (proxy y antivirus de Windows) y errores de red con detalle",
+    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.5.zip",
+    "size": 12302809,
+    "sha256": "ca9bd5acb2c58ea06fb288ad635fdf0a16de7f5367a6fdae28b9bb75cedfde47",
+    "publishedAt": "2026-12-05T20:10:35.174Z",
     "publishedBy": "Kylvnn"
   },
   "news": [
@@ -1024,8 +1024,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-05T19:56:06.005Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-05T20:10:35.783Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
