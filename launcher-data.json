@@ -692,16 +692,6 @@
           "source": "upload"
         },
         {
-          "id": "d01afdede079",
-          "addedAt": "2026-12-04T03:45:49.145Z",
-          "name": "minsafioskin-0.2.0",
-          "file": "minsafioskin-0.2.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/minsafioskin-0.2.0.jar",
-          "sha1": "1e1136a50515a6fd353610788fe7b0dcdf59c3c6",
-          "size": 257007,
-          "source": "upload"
-        },
-        {
           "id": "210ec3b02289",
           "addedAt": "2026-12-04T04:50:47.875Z",
           "name": "calditotexturas-1.1.0+1.21.1",
@@ -1034,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-05T02:26:30.016Z",
+  "updatedAt": "2026-12-05T02:27:41.176Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
