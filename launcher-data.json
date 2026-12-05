@@ -754,13 +754,13 @@
   "playerKeyEnc": null,
   "playerVault": {},
   "update": {
-    "version": "3.2.5",
+    "version": "3.2.6",
     "minShell": null,
-    "notes": "Conexión a internet más compatible (proxy y antivirus de Windows) y errores de red con detalle",
-    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.5.zip",
-    "size": 12302809,
-    "sha256": "ca9bd5acb2c58ea06fb288ad635fdf0a16de7f5367a6fdae28b9bb75cedfde47",
-    "publishedAt": "2026-12-05T20:10:35.174Z",
+    "notes": "Fabric incluido en el launcher: se puede jugar aunque meta.fabricmc.net no responda",
+    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.6.zip",
+    "size": 16545525,
+    "sha256": "11807bd9ffd942954ac96e202dd98480902b42ba6ca6753d15f890fdc306eed5",
+    "publishedAt": "2026-12-05T20:47:09.811Z",
     "publishedBy": "Kylvnn"
   },
   "news": [
@@ -1024,8 +1024,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-05T20:14:19.599Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-05T20:47:10.031Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
