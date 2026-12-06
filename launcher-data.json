@@ -730,6 +730,26 @@
           "sha1": "46bc85ba088f6db24766d93da4413e4944363fc7",
           "size": 54438,
           "source": "upload"
+        },
+        {
+          "id": "68f4549ed4e8",
+          "addedAt": "2026-12-06T21:21:06.455Z",
+          "name": "calditotexturas-1.7.2+1.21.1",
+          "file": "calditotexturas-1.7.2+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditotexturas-1.7.2%2B1.21.1.jar",
+          "sha1": "317b0ae7ccf166423318596bc0e5ad64ef675ac4",
+          "size": 56796,
+          "source": "upload"
+        },
+        {
+          "id": "42ebd85254b8",
+          "addedAt": "2026-12-06T21:21:06.455Z",
+          "name": "DEDsafio4FanByNavithLabs-1.4.22-1.21.1",
+          "file": "DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
+          "sha1": "53bbf5972a3c739546e5d649a440284d4acb7a67",
+          "size": 322394475,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1014,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-06T20:59:59.942Z",
+  "updatedAt": "2026-12-06T21:21:06.455Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
