@@ -692,16 +692,6 @@
           "source": "upload"
         },
         {
-          "id": "210ec3b02289",
-          "addedAt": "2026-12-04T04:50:47.875Z",
-          "name": "calditotexturas-1.1.0+1.21.1",
-          "file": "calditotexturas-1.1.0+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditotexturas-1.1.0%2B1.21.1.jar",
-          "sha1": "7d2ddbb36798371403bc643a76d3087fa0d13f27",
-          "size": 16474,
-          "source": "upload"
-        },
-        {
           "id": "7dc8413dbdd9",
           "addedAt": "2026-12-04T05:03:36.071Z",
           "name": "dedsafio-mobs-imitation-mod-1.0.0",
@@ -1024,7 +1014,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-06T04:47:31.180Z",
+  "updatedAt": "2026-12-06T05:06:34.364Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
