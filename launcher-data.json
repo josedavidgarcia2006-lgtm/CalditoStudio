@@ -740,6 +740,16 @@
           "sha1": "4ed87d27b507c43179c2f7fc55959047ca533bf4",
           "size": 51124,
           "source": "upload"
+        },
+        {
+          "id": "489c3e6018b7",
+          "addedAt": "2026-12-06T08:12:13.969Z",
+          "name": "calditolimbo-1.4.3+1.21.1",
+          "file": "calditolimbo-1.4.3+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditolimbo-1.4.3%2B1.21.1.jar",
+          "sha1": "7c45af7788202f221b73be49472c91366976bdef",
+          "size": 11210363,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1024,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-06T07:19:35.021Z",
+  "updatedAt": "2026-12-06T08:12:13.969Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
