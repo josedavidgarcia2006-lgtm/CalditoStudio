@@ -1024,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-07T03:49:16.619Z",
+  "updatedAt": "2026-12-07T03:49:54.892Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
@@ -1110,18 +1110,6 @@
         "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar"
       },
       {
-        "name": "Fabric API",
-        "file": "fabric-api-0.116.19+1.21.1.jar",
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
-        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
-        "size": 2453994,
-        "source": "modrinth",
-        "projectId": "P7dR8mSH",
-        "versionId": "xAFIszFy",
-        "version": "0.116.19+1.21.1",
-        "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
-      },
-      {
         "name": "Konkrete",
         "file": "konkrete_fabric_1.9.9_MC_1.21.jar",
         "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
@@ -1135,17 +1123,16 @@
         "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/konkrete_fabric_1.9.9_MC_1.21.jar"
       },
       {
-        "name": "Melody",
-        "file": "melody_fabric_1.0.10_MC_1.21.jar",
-        "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
-        "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
-        "size": 188035,
+        "name": "Fabric API",
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "size": 2453994,
         "source": "modrinth",
-        "projectId": "CVT4pFB2",
-        "versionId": "OqxSeb4n",
-        "version": "1.0.10-1.21-fabric",
-        "icon": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
-        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/melody_fabric_1.0.10_MC_1.21.jar"
+        "projectId": "P7dR8mSH",
+        "versionId": "xAFIszFy",
+        "version": "0.116.19+1.21.1",
+        "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
       },
       {
         "name": "FancyMenu",
@@ -1159,6 +1146,19 @@
         "version": "3.11.1-1.21.1-fabric",
         "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
         "mirror": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/fancymenu_fabric_3.11.1_MC_1.21.1.jar"
+      },
+      {
+        "name": "Melody",
+        "file": "melody_fabric_1.0.10_MC_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+        "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+        "size": 188035,
+        "source": "modrinth",
+        "projectId": "CVT4pFB2",
+        "versionId": "OqxSeb4n",
+        "version": "1.0.10-1.21-fabric",
+        "icon": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/melody_fabric_1.0.10_MC_1.21.jar"
       }
     ]
   }
