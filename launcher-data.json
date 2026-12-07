@@ -740,6 +740,16 @@
           "sha1": "53bbf5972a3c739546e5d649a440284d4acb7a67",
           "size": 322394475,
           "source": "upload"
+        },
+        {
+          "id": "ff4d020a1ceb",
+          "addedAt": "2026-12-07T03:45:27.437Z",
+          "name": "quiucalditoarmaduras-1.0.2-1.21.1",
+          "file": "quiucalditoarmaduras-1.0.2-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditoarmaduras-1.0.2-1.21.1.jar",
+          "sha1": "6e42dc2245aafcf9cc6732203f4c32c9ae6593f1",
+          "size": 36740,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1024,8 +1034,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-06T21:54:15.771Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-07T03:45:27.437Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
