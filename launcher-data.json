@@ -692,16 +692,6 @@
           "source": "upload"
         },
         {
-          "id": "42ebd85254b8",
-          "addedAt": "2026-12-06T21:21:06.455Z",
-          "name": "DEDsafio4FanByNavithLabs-1.4.22-1.21.1",
-          "file": "DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
-          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
-          "sha1": "53bbf5972a3c739546e5d649a440284d4acb7a67",
-          "size": 322394475,
-          "source": "upload"
-        },
-        {
           "id": "ad4ef7a94b55",
           "addedAt": "2026-12-07T23:33:17.078Z",
           "name": "quiucalditoarmaduras-1.0.2-1.21.1 (1)",
@@ -1024,7 +1014,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T07:49:29.298Z",
+  "updatedAt": "2026-12-08T08:07:54.107Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
