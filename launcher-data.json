@@ -362,16 +362,6 @@
           "source": "upload"
         },
         {
-          "id": "289e2aa7c00a",
-          "addedAt": "2026-11-27T07:45:42.581Z",
-          "name": "jei-1.21.1-fabric-19.76.1.482",
-          "file": "jei-1.21.1-fabric-19.76.1.482.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/jei-1.21.1-fabric-19.76.1.482.jar",
-          "sha1": "04fe9996b071a0dae5c3802750ecf1164ca8950a",
-          "size": 7140905,
-          "source": "upload"
-        },
-        {
           "id": "a017fb98cfb6",
           "addedAt": "2026-11-27T07:45:42.581Z",
           "name": "worldedit-mod-7.3.8",
@@ -1034,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T23:34:28.870Z",
+  "updatedAt": "2026-12-08T23:35:04.756Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
