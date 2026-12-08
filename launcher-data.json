@@ -632,16 +632,6 @@
           "source": "upload"
         },
         {
-          "id": "1dc5549f2afe",
-          "addedAt": "2026-12-02T23:44:14.136Z",
-          "name": "dron-mod-4.6.0-dino2",
-          "file": "dron-mod-4.6.0-dino2.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.6.0-dino2.jar",
-          "sha1": "28b96c454e7aedee4ad86ba1e22b10cc50bc6cb8",
-          "size": 405986,
-          "source": "upload"
-        },
-        {
           "id": "65fe64f4b887",
           "addedAt": "2026-12-04T00:33:55.146Z",
           "name": "Armors_And_Swords-1.0.0",
@@ -1014,7 +1004,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T17:26:46.137Z",
+  "updatedAt": "2026-12-08T19:49:42.431Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
