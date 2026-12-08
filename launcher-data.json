@@ -712,16 +712,6 @@
           "source": "upload"
         },
         {
-          "id": "1635678337d3",
-          "addedAt": "2026-12-08T19:51:29.348Z",
-          "name": "dron-mod-4.7.1",
-          "file": "dron-mod-4.7.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.7.1.jar",
-          "sha1": "a88b65e0305dc1bfc504ddc56d9f4942fa9acf4f",
-          "size": 432468,
-          "source": "upload"
-        },
-        {
           "id": "dc61bb0069e6",
           "addedAt": "2026-12-08T20:04:22.077Z",
           "name": "quiucalditoarmaduras-1.0.4-1.21.1",
@@ -1014,7 +1004,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T20:31:43.304Z",
+  "updatedAt": "2026-12-08T22:24:40.857Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
