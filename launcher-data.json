@@ -702,16 +702,6 @@
           "source": "upload"
         },
         {
-          "id": "0e13b5bae4d6",
-          "addedAt": "2026-12-08T22:28:15.873Z",
-          "name": "calditogleba-2.2.6+1.21.1",
-          "file": "calditogleba-2.2.6+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.2.6%2B1.21.1.jar",
-          "sha1": "92eba8d74aa81f8a539616948defae9a47c99ed2",
-          "size": 4364146,
-          "source": "upload"
-        },
-        {
           "id": "edc842e1b10c",
           "addedAt": "2026-12-08T23:23:41.022Z",
           "name": "calditoemotes-1.0.3+1.21.1",
@@ -1034,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T23:33:11.161Z",
+  "updatedAt": "2026-12-08T23:34:00.491Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
