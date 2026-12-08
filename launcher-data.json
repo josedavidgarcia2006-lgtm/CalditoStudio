@@ -712,16 +712,6 @@
           "source": "upload"
         },
         {
-          "id": "0afcea3f9176",
-          "addedAt": "2026-12-08T22:28:15.873Z",
-          "name": "dron-mod-4.7.4",
-          "file": "dron-mod-4.7.4.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.7.4.jar",
-          "sha1": "867f6745532f464eeba0e9d9c7844f444b4abffd",
-          "size": 443998,
-          "source": "upload"
-        },
-        {
           "id": "f4f32199bfae",
           "addedAt": "2026-12-08T22:29:58.818Z",
           "name": "calditolimbo-1.5.9+1.21.1",
@@ -1044,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T23:28:19.876Z",
+  "updatedAt": "2026-12-08T23:28:23.861Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
