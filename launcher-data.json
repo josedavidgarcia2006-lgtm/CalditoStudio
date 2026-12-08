@@ -730,6 +730,16 @@
           "sha1": "6e42dc2245aafcf9cc6732203f4c32c9ae6593f1",
           "size": 36740,
           "source": "upload"
+        },
+        {
+          "id": "61c542633b3d",
+          "addedAt": "2026-12-08T02:29:05.913Z",
+          "name": "qiuicalditosafio-1.3.28+1.21.1",
+          "file": "qiuicalditosafio-1.3.28+1.21.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/qiuicalditosafio-1.3.28%2B1.21.1.jar",
+          "sha1": "fa82d1e0b6e24e5d8cebaace373ebc4a1cfc13c7",
+          "size": 26637281,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1014,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T02:28:36.907Z",
+  "updatedAt": "2026-12-08T02:29:05.913Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
