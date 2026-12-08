@@ -740,6 +740,16 @@
           "sha1": "7fd66f3605872fbd4e983df9b1e9207e042ad042",
           "size": 241337,
           "source": "upload"
+        },
+        {
+          "id": "b7ab8db818c6",
+          "addedAt": "2026-12-08T23:26:55.508Z",
+          "name": "calditodeath-1.2.2",
+          "file": "calditodeath-1.2.2.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditodeath-1.2.2.jar",
+          "sha1": "1c5f5899e30590411e1eed58059532fa19b92753",
+          "size": 1067414,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1024,7 +1034,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T23:23:47.770Z",
+  "updatedAt": "2026-12-08T23:26:55.508Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
