@@ -710,6 +710,26 @@
           "sha1": "fa82d1e0b6e24e5d8cebaace373ebc4a1cfc13c7",
           "size": 26637281,
           "source": "upload"
+        },
+        {
+          "id": "ea8de121d1f9",
+          "addedAt": "2026-12-08T17:25:49.621Z",
+          "name": "calditoajustearmadura-1.0.0+1.21.1",
+          "file": "calditoajustearmadura-1.0.0+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoajustearmadura-1.0.0%2B1.21.1.jar",
+          "sha1": "8c0548a2a4587922ea150f3b8b834572fc44301f",
+          "size": 4354,
+          "source": "upload"
+        },
+        {
+          "id": "222d4b2e297b",
+          "addedAt": "2026-12-08T17:25:49.621Z",
+          "name": "calditogleba-2.2.4+1.21.1",
+          "file": "calditogleba-2.2.4+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.2.4%2B1.21.1.jar",
+          "sha1": "2e466c46d558e697fefeab5621169015b5dbb4a7",
+          "size": 4593291,
+          "source": "upload"
         }
       ],
       "files": []
@@ -994,7 +1014,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T17:16:09.077Z",
+  "updatedAt": "2026-12-08T17:25:49.621Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
