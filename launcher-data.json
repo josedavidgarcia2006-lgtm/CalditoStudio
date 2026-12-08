@@ -622,16 +622,6 @@
           "source": "upload"
         },
         {
-          "id": "e7b3fb4e37c3",
-          "addedAt": "2026-12-02T22:38:28.561Z",
-          "name": "calditoemotes-1.0.2+1.21.1",
-          "file": "calditoemotes-1.0.2+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoemotes-1.0.2%2B1.21.1.jar",
-          "sha1": "b7e69ad8f32cd60d5f6e44cc87db3ade8ca1ef67",
-          "size": 231160,
-          "source": "upload"
-        },
-        {
           "id": "65fe64f4b887",
           "addedAt": "2026-12-04T00:33:55.146Z",
           "name": "Armors_And_Swords-1.0.0",
@@ -1034,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T23:23:41.022Z",
+  "updatedAt": "2026-12-08T23:23:47.770Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
