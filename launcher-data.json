@@ -720,6 +720,26 @@
           "sha1": "47d38cad3dc4c1207efd8526aa3ad46c6da49e7e",
           "size": 58714,
           "source": "upload"
+        },
+        {
+          "id": "0e13b5bae4d6",
+          "addedAt": "2026-12-08T22:28:15.873Z",
+          "name": "calditogleba-2.2.6+1.21.1",
+          "file": "calditogleba-2.2.6+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.2.6%2B1.21.1.jar",
+          "sha1": "92eba8d74aa81f8a539616948defae9a47c99ed2",
+          "size": 4364146,
+          "source": "upload"
+        },
+        {
+          "id": "0afcea3f9176",
+          "addedAt": "2026-12-08T22:28:15.873Z",
+          "name": "dron-mod-4.7.4",
+          "file": "dron-mod-4.7.4.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.7.4.jar",
+          "sha1": "867f6745532f464eeba0e9d9c7844f444b4abffd",
+          "size": 443998,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1004,7 +1024,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T22:24:40.857Z",
+  "updatedAt": "2026-12-08T22:28:15.873Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
