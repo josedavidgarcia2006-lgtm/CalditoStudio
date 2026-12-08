@@ -740,6 +740,16 @@
           "sha1": "0f047a893fbb3ceceb9f9e3ea619ce72c25a1261",
           "size": 11428643,
           "source": "upload"
+        },
+        {
+          "id": "edc842e1b10c",
+          "addedAt": "2026-12-08T23:23:41.022Z",
+          "name": "calditoemotes-1.0.3+1.21.1",
+          "file": "calditoemotes-1.0.3+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoemotes-1.0.3%2B1.21.1.jar",
+          "sha1": "7fd66f3605872fbd4e983df9b1e9207e042ad042",
+          "size": 241337,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1024,8 +1034,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-08T22:32:37.774Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-08T23:23:41.022Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
