@@ -272,16 +272,6 @@
           "source": "upload"
         },
         {
-          "id": "1a8ca523fe36",
-          "addedAt": "2026-11-26T21:32:03.169Z",
-          "name": "skinlayers3d-fabric-1.11.4-mc1.21.1",
-          "file": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-          "sha1": "59b73891befcbd20a977a903eac8e212287a31f8",
-          "size": 1914438,
-          "source": "upload"
-        },
-        {
           "id": "6c40d380eeb5",
           "addedAt": "2026-11-26T21:32:03.169Z",
           "name": "talking-heads-1.1.4+1.21.1+fabric",
@@ -1024,8 +1014,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-09T03:50:18.268Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-09T04:55:15.284Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
