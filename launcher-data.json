@@ -512,16 +512,6 @@
           "source": "upload"
         },
         {
-          "id": "b1495564b1a2",
-          "addedAt": "2026-12-01T02:51:36.472Z",
-          "name": "decocraft-3.0.9-1.21.1-fabric",
-          "file": "decocraft-3.0.9-1.21.1-fabric.jar",
-          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/decocraft-3.0.9-1.21.1-fabric.jar",
-          "sha1": "5dd6bb105232a5b058753e74b87b0ad95267e75e",
-          "size": 93742579,
-          "source": "upload"
-        },
-        {
           "id": "7681956624f0",
           "addedAt": "2026-12-01T02:51:36.473Z",
           "name": "sit-1.21-28",
@@ -1014,7 +1004,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-09T22:26:29.798Z",
+  "updatedAt": "2026-12-09T22:27:56.807Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
