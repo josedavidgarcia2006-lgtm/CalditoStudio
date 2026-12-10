@@ -682,16 +682,6 @@
           "source": "upload"
         },
         {
-          "id": "16f4ccf94f97",
-          "addedAt": "2026-12-09T22:18:48.464Z",
-          "name": "caldito-discoteca-1.1.1",
-          "file": "caldito-discoteca-1.1.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-discoteca-1.1.1.jar",
-          "sha1": "d026792b2666cc2e20b371bed363701391a0e321",
-          "size": 116796,
-          "source": "upload"
-        },
-        {
           "id": "f56e89db0300",
           "addedAt": "2026-12-09T22:21:13.112Z",
           "name": "mundo-pruebas-1.1.0",
@@ -1004,7 +994,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-09T23:07:56.777Z",
+  "updatedAt": "2026-12-10T00:06:23.931Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
