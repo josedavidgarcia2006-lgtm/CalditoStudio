@@ -734,13 +734,13 @@
   "playerKeyEnc": null,
   "playerVault": {},
   "update": {
-    "version": "3.2.6",
+    "version": "3.2.7",
     "minShell": null,
-    "notes": "Fabric incluido en el launcher: se puede jugar aunque meta.fabricmc.net no responda",
-    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.6.zip",
-    "size": 16545525,
-    "sha256": "11807bd9ffd942954ac96e202dd98480902b42ba6ca6753d15f890fdc306eed5",
-    "publishedAt": "2026-12-05T20:47:09.811Z",
+    "notes": "Instancias sin servidor (para mods como Draftout que crean sus propias partidas), soporte para Minecraft 26.x y descarga automática de Java 25.",
+    "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/updates/caldito-update-3.2.7.zip",
+    "size": 16546495,
+    "sha256": "2a950816b653cb34edd4fe14ff3cfdf69be8b6ea08f3680925e836c57d1ee50a",
+    "publishedAt": "2026-12-10T20:56:59.952Z",
     "publishedBy": "Kylvnn"
   },
   "news": [
@@ -1004,8 +1004,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T20:10:16.020Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-12-10T20:57:00.192Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
