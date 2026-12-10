@@ -710,16 +710,6 @@
           "sha1": "7b878789f9a0343a39fd244c32ee71531f656118",
           "size": 314596,
           "source": "upload"
-        },
-        {
-          "id": "f243cb806908",
-          "addedAt": "2026-12-10T00:07:11.413Z",
-          "name": "caldito-discoteca-1.1.2",
-          "file": "caldito-discoteca-1.1.2.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-discoteca-1.1.2.jar",
-          "sha1": "d6544fce164a20af3b3395c05f6313d0f59ee5ed",
-          "size": 134113,
-          "source": "upload"
         }
       ],
       "files": []
@@ -1004,7 +994,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T00:07:25.570Z",
+  "updatedAt": "2026-12-10T00:21:25.428Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
