@@ -740,7 +740,7 @@
       "fallbackVersion": "1.21.1",
       "loader": "fabric",
       "loaderVersion": "latest",
-      "authMode": "offline",
+      "authMode": "microsoft",
       "ramMB": 4096,
       "skins": false,
       "menu": false,
@@ -1038,7 +1038,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T21:06:50.384Z",
+  "updatedAt": "2026-12-10T21:09:57.487Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
