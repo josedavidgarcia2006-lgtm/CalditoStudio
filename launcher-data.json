@@ -744,7 +744,18 @@
       "ramMB": 4096,
       "skins": false,
       "menu": false,
-      "mods": [],
+      "mods": [
+        {
+          "id": "5d7e6819b90e",
+          "addedAt": "2026-12-10T21:06:31.632Z",
+          "name": "draftout-1.19.0",
+          "file": "draftout-1.19.0.jar",
+          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/LKdRdzgh/draftout-1.19.0.jar",
+          "sha1": "a794f9d6119c060c500d9e4420271554c288b20b",
+          "size": 7233251,
+          "source": "url"
+        }
+      ],
       "files": []
     }
   ],
@@ -1027,7 +1038,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T21:05:04.607Z",
+  "updatedAt": "2026-12-10T21:06:31.632Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
