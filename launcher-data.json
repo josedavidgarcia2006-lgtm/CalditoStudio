@@ -736,7 +736,7 @@
       "visible": false,
       "host": "",
       "port": 25565,
-      "mcVersion": "1.19.0",
+      "mcVersion": "26.1.1",
       "fallbackVersion": "1.21.1",
       "loader": "fabric",
       "loaderVersion": "latest",
@@ -1027,7 +1027,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T20:58:52.495Z",
+  "updatedAt": "2026-12-10T21:00:29.110Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
