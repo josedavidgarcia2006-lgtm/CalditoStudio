@@ -744,7 +744,22 @@
       "ramMB": 4096,
       "skins": false,
       "menu": false,
-      "mods": [],
+      "mods": [
+        {
+          "id": "cc9eeb99480f",
+          "addedAt": "2026-12-10T21:02:20.199Z",
+          "name": "Draftout",
+          "file": "draftout-1.16.1.jar",
+          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/elEFtZSP/draftout-1.16.1.jar",
+          "sha1": "46413c0c9adaddc3e5503eb0635b66d77af8b73a",
+          "size": 6856893,
+          "source": "modrinth",
+          "projectId": "wNlielYC",
+          "versionId": "elEFtZSP",
+          "version": "1.16.1",
+          "icon": "https://cdn.modrinth.com/data/wNlielYC/8ab41e70a8ce856215d6340747a9a9ab5945d482_96.webp"
+        }
+      ],
       "files": []
     }
   ],
@@ -1027,7 +1042,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T21:01:22.115Z",
+  "updatedAt": "2026-12-10T21:02:20.199Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
