@@ -727,10 +727,10 @@
     },
     {
       "id": "imxi1g3b9",
-      "name": "Caldito Bingo",
+      "name": "Bingo",
       "noServer": true,
       "description": "",
-      "icon": "🀞",
+      "icon": "⚔️",
       "image": "",
       "color": "",
       "visible": true,
@@ -756,6 +756,28 @@
           "source": "url"
         }
       ],
+      "files": []
+    },
+    {
+      "id": "imxi5wb58",
+      "name": "Lucky Blocks Caldito",
+      "noServer": false,
+      "description": "",
+      "icon": "❔",
+      "image": "",
+      "color": "",
+      "visible": true,
+      "host": "caldito­lucky-blocks.mcsh.gg",
+      "port": 25565,
+      "mcVersion": "auto",
+      "fallbackVersion": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "latest",
+      "authMode": "offline",
+      "ramMB": 4096,
+      "skins": true,
+      "menu": true,
+      "mods": [],
       "files": []
     }
   ],
@@ -1038,8 +1060,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T23:00:04.894Z",
-  "updatedBy": "TH3Winter",
+  "updatedAt": "2026-12-10T23:04:01.727Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
