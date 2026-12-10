@@ -700,16 +700,6 @@
           "sha1": "269700a9c9368d49b696099657809d442236704e",
           "size": 1217628,
           "source": "upload"
-        },
-        {
-          "id": "5204a57d80f5",
-          "addedAt": "2026-12-09T23:07:29.682Z",
-          "name": "caldito-decoraciones-1.5.0",
-          "file": "caldito-decoraciones-1.5.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-decoraciones-1.5.0.jar",
-          "sha1": "f3ab69429e3969b2b5bcdca342db5079a68fcd83",
-          "size": 271370,
-          "source": "upload"
         }
       ],
       "files": []
@@ -994,7 +984,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T00:06:23.931Z",
+  "updatedAt": "2026-12-10T00:06:30.514Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
