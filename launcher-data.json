@@ -777,7 +777,28 @@
       "ramMB": 4096,
       "skins": true,
       "menu": false,
-      "mods": [],
+      "mods": [
+        {
+          "id": "84df493d8f05",
+          "addedAt": "2026-12-10T23:17:32.104Z",
+          "name": "caldito-lucky-1.0.0",
+          "file": "caldito-lucky-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-lucky-1.0.0.jar",
+          "sha1": "aac3c5d5f83445c2f4d466c944a89519bf86d51f",
+          "size": 277304,
+          "source": "upload"
+        },
+        {
+          "id": "03048374cf3f",
+          "addedAt": "2026-12-10T23:17:32.104Z",
+          "name": "fabric-api-0.116.19-1.21.1",
+          "file": "fabric-api-0.116.19-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-api-0.116.19-1.21.1.jar",
+          "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+          "size": 2453994,
+          "source": "upload"
+        }
+      ],
       "files": []
     }
   ],
@@ -1060,7 +1081,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-10T23:15:10.648Z",
+  "updatedAt": "2026-12-10T23:17:32.104Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
