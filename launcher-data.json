@@ -691,6 +691,36 @@
           "sha1": "27625526c61290c0c8d086ad64736b586f91979c",
           "size": 142617,
           "source": "upload"
+        },
+        {
+          "id": "83f88a2175a0",
+          "addedAt": "2026-12-11T01:02:52.850Z",
+          "name": "medusa_phora-0.41.0",
+          "file": "medusa_phora-0.41.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/medusa_phora-0.41.0.jar",
+          "sha1": "e0e3246c52ffd3ba06c59651866dd51cd9ee8033",
+          "size": 3278051,
+          "source": "upload"
+        },
+        {
+          "id": "c4841c8f249b",
+          "addedAt": "2026-12-11T01:02:52.851Z",
+          "name": "phora-1.47.0",
+          "file": "phora-1.47.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.47.0.jar",
+          "sha1": "617de9455fd9ab22f8d8937910fbdd42d4b18bdb",
+          "size": 9906286,
+          "source": "upload"
+        },
+        {
+          "id": "f76a9b439b1a",
+          "addedAt": "2026-12-11T01:02:52.851Z",
+          "name": "phora_armaduras-1.54.0",
+          "file": "phora_armaduras-1.54.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora_armaduras-1.54.0.jar",
+          "sha1": "4543a034a081fcf2a14701d90a386d876b4f6796",
+          "size": 102309,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1051,7 +1081,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-11T01:02:34.959Z",
+  "updatedAt": "2026-12-11T01:02:52.851Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
