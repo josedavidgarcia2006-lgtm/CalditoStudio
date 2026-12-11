@@ -105,7 +105,6 @@
     {
       "id": "principal",
       "name": "Caldito Safio",
-      "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
       "image": "",
@@ -200,16 +199,6 @@
           "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-estilo.jar",
           "sha1": "a3293398697d9d315a44b6bf14b3e44d1e3b71d4",
           "size": 41698,
-          "source": "upload"
-        },
-        {
-          "id": "556f2c070eef",
-          "addedAt": "2026-11-20T21:38:48.573Z",
-          "name": "calditodeath-1.2.0",
-          "file": "calditodeath-1.2.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditodeath-1.2.0.jar",
-          "sha1": "6105f3ce82507b91d95504c3bf22834240cacd2c",
-          "size": 5717447,
           "source": "upload"
         },
         {
@@ -723,12 +712,12 @@
           "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     },
     {
       "id": "imxi1g3b9",
       "name": "Bingo",
-      "noServer": true,
       "description": "",
       "icon": "⚔️",
       "image": "",
@@ -756,12 +745,12 @@
           "source": "url"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": true
     },
     {
       "id": "imxi5wb58",
       "name": "Lucky Blocks Caldito",
-      "noServer": false,
       "description": "",
       "icon": "❔",
       "image": "",
@@ -799,7 +788,8 @@
           "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     }
   ],
   "capes": [],
@@ -1081,8 +1071,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-11T01:02:52.851Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-11T02:48:16.359Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
