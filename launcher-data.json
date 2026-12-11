@@ -223,16 +223,6 @@
           "source": "upload"
         },
         {
-          "id": "50b982a5f31e",
-          "addedAt": "2026-11-25T21:01:03.693Z",
-          "name": "phora_armaduras-1.8.0",
-          "file": "phora_armaduras-1.8.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora_armaduras-1.8.0.jar",
-          "sha1": "0e536c06782432ebdf69b3a0f58e4eb8a4e1ceca",
-          "size": 68154,
-          "source": "upload"
-        },
-        {
           "id": "590affbc2669",
           "addedAt": "2026-11-26T04:50:47.187Z",
           "name": "creeper-pastel-1.0.0",
@@ -1071,7 +1061,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-11T01:02:12.138Z",
+  "updatedAt": "2026-12-11T01:02:26.003Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
