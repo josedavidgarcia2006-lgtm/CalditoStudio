@@ -105,6 +105,7 @@
     {
       "id": "principal",
       "name": "Caldito Safio",
+      "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
       "image": "",
@@ -602,16 +603,6 @@
           "source": "upload"
         },
         {
-          "id": "b7ab8db818c6",
-          "addedAt": "2026-12-08T23:26:55.508Z",
-          "name": "calditodeath-1.2.2",
-          "file": "calditodeath-1.2.2.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditodeath-1.2.2.jar",
-          "sha1": "1c5f5899e30590411e1eed58059532fa19b92753",
-          "size": 1067414,
-          "source": "upload"
-        },
-        {
           "id": "85449d5672dd",
           "addedAt": "2026-12-09T00:23:55.021Z",
           "name": "calditolimbo-1.6.2+1.21.1",
@@ -712,12 +703,12 @@
           "source": "upload"
         }
       ],
-      "files": [],
-      "noServer": false
+      "files": []
     },
     {
       "id": "imxi1g3b9",
       "name": "Bingo",
+      "noServer": true,
       "description": "",
       "icon": "⚔️",
       "image": "",
@@ -745,12 +736,12 @@
           "source": "url"
         }
       ],
-      "files": [],
-      "noServer": true
+      "files": []
     },
     {
       "id": "imxi5wb58",
       "name": "Lucky Blocks Caldito",
+      "noServer": false,
       "description": "",
       "icon": "❔",
       "image": "",
@@ -788,8 +779,7 @@
           "source": "upload"
         }
       ],
-      "files": [],
-      "noServer": false
+      "files": []
     }
   ],
   "capes": [],
@@ -1071,8 +1061,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-11T02:48:16.359Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-12-11T18:07:51.782Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
