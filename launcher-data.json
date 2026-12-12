@@ -691,16 +691,6 @@
           "sha1": "abb15887f9ea617e9351d4533a8ba835978045cf",
           "size": 3317431,
           "source": "upload"
-        },
-        {
-          "id": "b699c4e2f13d",
-          "addedAt": "2026-12-11T23:38:52.893Z",
-          "name": "phora-1.52.0",
-          "file": "phora-1.52.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.52.0.jar",
-          "sha1": "8d9d6ea0c212fcfd79ae388f9983b40097e30bb0",
-          "size": 9907984,
-          "source": "upload"
         }
       ],
       "files": []
@@ -1061,7 +1051,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-12T01:49:53.759Z",
+  "updatedAt": "2026-12-12T01:49:59.453Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
