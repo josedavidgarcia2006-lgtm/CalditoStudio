@@ -1091,7 +1091,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-12T07:42:59.839Z",
+  "updatedAt": "2026-12-12T07:43:43.977Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
@@ -1166,16 +1166,29 @@
     "drippy-loading-screen:1.21.1:fabric": [
       {
         "name": "Drippy Loading Screen",
-        "file": "drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar",
-        "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/wVa0g4e8/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar",
-        "sha1": "ac0daab731e59a651d44e29391ba7deb1d8efec7",
-        "size": 402765,
+        "file": "drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+        "sha1": "7d4f30e64f9a9b05c1203c3489d601f31b299c3c",
+        "size": 402636,
         "source": "modrinth",
         "projectId": "drippy-loading-screen",
-        "versionId": "wVa0g4e8",
-        "version": "3.2.0-1.21.1-fabric",
+        "versionId": "IzxVm7Sl",
+        "version": "3.2.1-1.21.1-fabric",
         "icon": "https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp",
-        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar"
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+      },
+      {
+        "name": "FancyMenu",
+        "file": "fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "sha1": "6a552809f1ee0341775dbfbc7116100358d17e96",
+        "size": 38594875,
+        "source": "modrinth",
+        "projectId": "Wq5SjeWM",
+        "versionId": "TigJYIK4",
+        "version": "3.11.2-1.21.1-fabric",
+        "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
+        "mirror": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/fancymenu_fabric_3.11.2_MC_1.21.1.jar"
       },
       {
         "name": "Konkrete",
@@ -1202,19 +1215,6 @@
         "version": "0.116.19+1.21.1",
         "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
         "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/fabric-api-0.116.19%2B1.21.1.jar"
-      },
-      {
-        "name": "FancyMenu",
-        "file": "fancymenu_fabric_3.11.2_MC_1.21.1.jar",
-        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
-        "sha1": "6a552809f1ee0341775dbfbc7116100358d17e96",
-        "size": 38594875,
-        "source": "modrinth",
-        "projectId": "Wq5SjeWM",
-        "versionId": "TigJYIK4",
-        "version": "3.11.2-1.21.1-fabric",
-        "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
-        "mirror": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/fancymenu_fabric_3.11.2_MC_1.21.1.jar"
       },
       {
         "name": "Melody",
