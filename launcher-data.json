@@ -711,6 +711,26 @@
           "sha1": "ab6f296ee1dfb3c109f61cda0896a01ec3d22b16",
           "size": 86739,
           "source": "upload"
+        },
+        {
+          "id": "f35447e900d1",
+          "addedAt": "2026-12-12T07:42:59.839Z",
+          "name": "caldito-teclas-1.0.0",
+          "file": "caldito-teclas-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-teclas-1.0.0.jar",
+          "sha1": "37c738817182907e1477ba92eac98464f1d17b62",
+          "size": 18560,
+          "source": "upload"
+        },
+        {
+          "id": "ea15ad06ea4d",
+          "addedAt": "2026-12-12T07:42:59.839Z",
+          "name": "caldito-voicechat-1.0.0-mc1.21.1",
+          "file": "caldito-voicechat-1.0.0-mc1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-voicechat-1.0.0-mc1.21.1.jar",
+          "sha1": "3c986f190c566aeb8ef4abd397e876eb325cf2dd",
+          "size": 518154,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1071,7 +1091,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-12T01:52:32.318Z",
+  "updatedAt": "2026-12-12T07:42:59.839Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
