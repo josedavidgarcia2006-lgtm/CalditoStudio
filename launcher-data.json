@@ -105,7 +105,6 @@
     {
       "id": "principal",
       "name": "Caldito Safio",
-      "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
       "image": "",
@@ -350,16 +349,6 @@
           "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/chat_heads-0.15.2-fabric-1.21.jar",
           "sha1": "67423090c246e3984da312c2f8df5980bd66e49c",
           "size": 84297,
-          "source": "upload"
-        },
-        {
-          "id": "c3a4f3cc1012",
-          "addedAt": "2026-11-29T09:07:32.884Z",
-          "name": "voicechat-fabric-1.21.1-2.6.27",
-          "file": "voicechat-fabric-1.21.1-2.6.27.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/voicechat-fabric-1.21.1-2.6.27.jar",
-          "sha1": "0b078093df28328d8faa0dc6495969bab5c75707",
-          "size": 5389006,
           "source": "upload"
         },
         {
@@ -723,12 +712,12 @@
           "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     },
     {
       "id": "imxi1g3b9",
       "name": "Bingo",
-      "noServer": true,
       "description": "",
       "icon": "⚔️",
       "image": "",
@@ -756,12 +745,12 @@
           "source": "url"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": true
     },
     {
       "id": "imxi5wb58",
       "name": "Lucky Blocks Caldito",
-      "noServer": false,
       "description": "",
       "icon": "❔",
       "image": "",
@@ -799,7 +788,8 @@
           "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     }
   ],
   "capes": [],
@@ -1081,8 +1071,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-12T08:28:45.866Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-12T08:28:51.777Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
