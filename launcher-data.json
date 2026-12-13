@@ -612,16 +612,6 @@
           "source": "upload"
         },
         {
-          "id": "1f592130af15",
-          "addedAt": "2026-12-09T06:28:07.646Z",
-          "name": "dron-mod-4.8.1",
-          "file": "dron-mod-4.8.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.8.1.jar",
-          "sha1": "d5a3a29ae2ac6d2378c88bb8e6e887cade9ae3da",
-          "size": 455824,
-          "source": "upload"
-        },
-        {
           "id": "d37bb10d98d7",
           "addedAt": "2026-12-09T22:24:46.060Z",
           "name": "CalditoUtilidades-Caldeando-9.0.1",
@@ -1091,7 +1081,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-13T06:03:46.882Z",
+  "updatedAt": "2026-12-13T06:03:56.112Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
