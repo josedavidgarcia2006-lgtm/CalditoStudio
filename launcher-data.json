@@ -720,6 +720,26 @@
           "sha1": "3d6f4d722980c326b7f857039cd131768ee6467c",
           "size": 4726036,
           "source": "upload"
+        },
+        {
+          "id": "3166cdec7880",
+          "addedAt": "2026-12-14T05:31:36.211Z",
+          "name": "calditonutria-1.0.1",
+          "file": "calditonutria-1.0.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditonutria-1.0.1.jar",
+          "sha1": "23a7bbf7f63c27bbfcdc85dd9eb155335f85021d",
+          "size": 298859,
+          "source": "upload"
+        },
+        {
+          "id": "afd869947212",
+          "addedAt": "2026-12-14T05:31:36.211Z",
+          "name": "calditorisas-1.0.4",
+          "file": "calditorisas-1.0.4.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditorisas-1.0.4.jar",
+          "sha1": "f79492fe3536245c08b1ba867976bb2ae37b67ab",
+          "size": 1954078,
+          "source": "upload"
         }
       ],
       "files": [],
@@ -1081,7 +1101,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-14T05:30:29.077Z",
+  "updatedAt": "2026-12-14T05:31:36.211Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
