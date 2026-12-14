@@ -730,16 +730,6 @@
           "sha1": "e0411fa6a0fb4860cedb0ce5846dae8b23393163",
           "size": 348008,
           "source": "upload"
-        },
-        {
-          "id": "bd4a94718ab9",
-          "addedAt": "2026-12-14T05:20:32.866Z",
-          "name": "calditorisas-1.0.1",
-          "file": "calditorisas-1.0.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditorisas-1.0.1.jar",
-          "sha1": "7d62a4db5f66f77710637cee039cbb859367339f",
-          "size": 1943545,
-          "source": "upload"
         }
       ],
       "files": [],
@@ -1101,7 +1091,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-14T05:20:32.866Z",
+  "updatedAt": "2026-12-14T05:30:02.773Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
