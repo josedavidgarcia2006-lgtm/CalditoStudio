@@ -744,6 +744,16 @@
           "sha1": "148d2c5000b6268990d7ae973d1c77239cf5f76a",
           "size": 49941567,
           "source": "upload"
+        },
+        {
+          "id": "7e76152f12b7",
+          "addedAt": "2026-12-16T02:33:10.453Z",
+          "name": "pickupnotifications-1.7.2-caldo",
+          "file": "pickupnotifications-1.7.2-caldo.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/pickupnotifications-1.7.2-caldo.jar",
+          "sha1": "d3e2c46b9fb615f3ef48d6bd50538b5cc19b518f",
+          "size": 1069124,
+          "source": "upload"
         }
       ],
       "files": [],
@@ -1105,7 +1115,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-16T02:32:49.926Z",
+  "updatedAt": "2026-12-16T02:33:10.453Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
