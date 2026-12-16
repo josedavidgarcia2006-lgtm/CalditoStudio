@@ -702,16 +702,6 @@
           "source": "upload"
         },
         {
-          "id": "9b069c3826b5",
-          "addedAt": "2026-12-15T03:18:05.464Z",
-          "name": "calditogleba-2.7.9+1.21.1",
-          "file": "calditogleba-2.7.9+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.7.9%2B1.21.1.jar",
-          "sha1": "e676d6231f9e9da33150bdd38a37835e9e851eab",
-          "size": 4756109,
-          "source": "upload"
-        },
-        {
           "id": "2b8094b66483",
           "addedAt": "2026-12-15T03:30:55.891Z",
           "name": "INVTOOLS - Inventory Rollback",
@@ -1125,7 +1115,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-16T04:08:45.629Z",
+  "updatedAt": "2026-12-16T04:08:50.913Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
