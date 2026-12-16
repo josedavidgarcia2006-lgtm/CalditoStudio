@@ -726,16 +726,6 @@
           "icon": "https://cdn.modrinth.com/data/b5wMvsjj/68405dcd1cebfffca3005f9a8677b211a46c7cca_96.webp"
         },
         {
-          "id": "cc436ff912f3",
-          "addedAt": "2026-12-15T20:12:58.757Z",
-          "name": "calditolimbo-1.7.3+1.21.1",
-          "file": "calditolimbo-1.7.3+1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditolimbo-1.7.3%2B1.21.1.jar",
-          "sha1": "b27d1f23355fe6a42706f65b29d6a8bb9dcd0e92",
-          "size": 11542122,
-          "source": "upload"
-        },
-        {
           "id": "7b768ce941a2",
           "addedAt": "2026-12-16T02:31:30.303Z",
           "name": "DEDsafio4RuletaFanProjectFabric-1_3_9-caldo",
@@ -1135,7 +1125,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-16T03:58:01.256Z",
+  "updatedAt": "2026-12-16T04:08:45.629Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
