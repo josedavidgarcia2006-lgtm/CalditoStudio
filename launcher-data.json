@@ -745,6 +745,16 @@
           "sha1": "70451ffa61e8456fd40392e367df1b1dfd5341ef",
           "size": 11544665,
           "source": "upload"
+        },
+        {
+          "id": "772379e7f59c",
+          "addedAt": "2026-12-18T01:21:40.581Z",
+          "name": "caldito-voicechat-1.3.0-mc1.21.1",
+          "file": "caldito-voicechat-1.3.0-mc1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-voicechat-1.3.0-mc1.21.1.jar",
+          "sha1": "e269d1d23da27daea239b450d90d252586f92231",
+          "size": 592433,
+          "source": "upload"
         }
       ],
       "files": []
@@ -1105,7 +1115,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-18T01:21:30.533Z",
+  "updatedAt": "2026-12-18T01:21:40.581Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
