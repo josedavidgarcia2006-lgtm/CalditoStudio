@@ -105,7 +105,6 @@
     {
       "id": "principal",
       "name": "Caldito Safio",
-      "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
       "image": "",
@@ -765,14 +764,24 @@
           "sha1": "e90183033066fdb2896828a549818f990c2d9169",
           "size": 12625377,
           "source": "upload"
+        },
+        {
+          "id": "fc0dac915f47",
+          "addedAt": "2026-12-18T02:47:50.391Z",
+          "name": "minsafioskin-0.2.0",
+          "file": "minsafioskin-0.2.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/minsafioskin-0.2.0.jar",
+          "sha1": "1e1136a50515a6fd353610788fe7b0dcdf59c3c6",
+          "size": 257007,
+          "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     },
     {
       "id": "imxi1g3b9",
       "name": "Bingo",
-      "noServer": true,
       "description": "",
       "icon": "⚔️",
       "image": "",
@@ -800,12 +809,12 @@
           "source": "url"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": true
     },
     {
       "id": "imxi5wb58",
       "name": "Lucky Blocks Caldito",
-      "noServer": false,
       "description": "",
       "icon": "❔",
       "image": "",
@@ -843,7 +852,8 @@
           "source": "upload"
         }
       ],
-      "files": []
+      "files": [],
+      "noServer": false
     }
   ],
   "capes": [],
@@ -1125,8 +1135,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-18T01:40:52.552Z",
-  "updatedBy": "Kylvnn",
+  "updatedAt": "2026-12-18T02:47:50.391Z",
+  "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
