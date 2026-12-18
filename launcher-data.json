@@ -105,6 +105,7 @@
     {
       "id": "principal",
       "name": "Caldito Safio",
+      "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
       "image": "",
@@ -632,16 +633,6 @@
           "source": "upload"
         },
         {
-          "id": "559da38eda98",
-          "addedAt": "2026-12-12T01:52:32.318Z",
-          "name": "phora-1.54.0",
-          "file": "phora-1.54.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.54.0.jar",
-          "sha1": "f7b54f8653fe05b7873e872f10a8ecac6dc77cf4",
-          "size": 10096493,
-          "source": "upload"
-        },
-        {
           "id": "9f884392fa51",
           "addedAt": "2026-12-12T01:52:32.318Z",
           "name": "phora_armaduras-1.65.0",
@@ -766,12 +757,12 @@
           "source": "upload"
         }
       ],
-      "files": [],
-      "noServer": false
+      "files": []
     },
     {
       "id": "imxi1g3b9",
       "name": "Bingo",
+      "noServer": true,
       "description": "",
       "icon": "⚔️",
       "image": "",
@@ -799,12 +790,12 @@
           "source": "url"
         }
       ],
-      "files": [],
-      "noServer": true
+      "files": []
     },
     {
       "id": "imxi5wb58",
       "name": "Lucky Blocks Caldito",
+      "noServer": false,
       "description": "",
       "icon": "❔",
       "image": "",
@@ -842,8 +833,7 @@
           "source": "upload"
         }
       ],
-      "files": [],
-      "noServer": false
+      "files": []
     }
   ],
   "capes": [],
@@ -1125,8 +1115,8 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-18T01:39:28.347Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-12-18T01:39:31.663Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
