@@ -726,16 +726,6 @@
           "source": "upload"
         },
         {
-          "id": "7dc02e46efd7",
-          "addedAt": "2026-12-18T01:40:52.552Z",
-          "name": "phora-1.83.0",
-          "file": "phora-1.83.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phora-1.83.0.jar",
-          "sha1": "e90183033066fdb2896828a549818f990c2d9169",
-          "size": 12625377,
-          "source": "upload"
-        },
-        {
           "id": "fc0dac915f47",
           "addedAt": "2026-12-18T02:47:50.391Z",
           "name": "minsafioskin-0.2.0",
@@ -1145,7 +1135,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-19T07:39:05.351Z",
+  "updatedAt": "2026-12-19T07:39:15.047Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
