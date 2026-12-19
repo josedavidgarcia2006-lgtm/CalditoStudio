@@ -1135,22 +1135,22 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-19T05:23:02.359Z",
+  "updatedAt": "2026-12-19T05:23:33.381Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
         "name": "CustomSkinLoader",
-        "file": "CustomSkinLoader_Universal-15.1.jar",
-        "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
-        "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
-        "size": 222917,
+        "file": "CustomSkinLoader_Universal-15.2.jar",
+        "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar",
+        "sha1": "3f9da8a0969866b264eab3519638e4a31c1e6c6f",
+        "size": 224975,
         "source": "modrinth",
         "projectId": "customskinloader",
-        "versionId": "yyYvYfZI",
-        "version": "15.1-Universal",
+        "versionId": "MIqTJrm5",
+        "version": "15.2-Universal",
         "icon": "https://cdn.modrinth.com/data/idMHQ4n2/icon.png",
-        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/CustomSkinLoader_Universal-15.1.jar"
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/CustomSkinLoader_Universal-15.2.jar"
       }
     ],
     "fancymenu:1.21.1:fabric": [
