@@ -764,6 +764,16 @@
           "sha1": "27910067bbbaf3757609585fbacf3dabab96a13c",
           "size": 1954317,
           "source": "upload"
+        },
+        {
+          "id": "85cf543adbdf",
+          "addedAt": "2026-12-19T05:23:02.359Z",
+          "name": "caldito_mapa-1.0.2",
+          "file": "caldito_mapa-1.0.2.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito_mapa-1.0.2.jar",
+          "sha1": "77e29249589a28eb4fd4485fcfb921805fb21a98",
+          "size": 335931,
+          "source": "upload"
         }
       ],
       "files": [],
@@ -1125,7 +1135,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-19T05:22:37.458Z",
+  "updatedAt": "2026-12-19T05:23:02.359Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
