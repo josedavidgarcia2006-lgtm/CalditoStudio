@@ -736,16 +736,6 @@
           "source": "upload"
         },
         {
-          "id": "3e1c4bd7eca8",
-          "addedAt": "2026-12-18T01:39:28.346Z",
-          "name": "caldito_mapa-1.0.1",
-          "file": "caldito_mapa-1.0.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito_mapa-1.0.1.jar",
-          "sha1": "b0a67d18ca1ae1cde98c29fe65a177d099a9af28",
-          "size": 330904,
-          "source": "upload"
-        },
-        {
           "id": "05a843739607",
           "addedAt": "2026-12-18T01:40:52.552Z",
           "name": "medusa_phora-0.50.0",
@@ -1145,7 +1135,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-19T05:21:52.890Z",
+  "updatedAt": "2026-12-19T05:22:31.832Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
