@@ -726,16 +726,6 @@
           "source": "upload"
         },
         {
-          "id": "05a843739607",
-          "addedAt": "2026-12-18T01:40:52.552Z",
-          "name": "medusa_phora-0.50.0",
-          "file": "medusa_phora-0.50.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/medusa_phora-0.50.0.jar",
-          "sha1": "88af4767cd79b13e8d6066f309ed1a0b7a994bee",
-          "size": 4867481,
-          "source": "upload"
-        },
-        {
           "id": "7dc02e46efd7",
           "addedAt": "2026-12-18T01:40:52.552Z",
           "name": "phora-1.83.0",
@@ -1155,7 +1145,7 @@
     "tag": "PsLJ4Tq7+1uS+1Am+aXufQ==",
     "data": "EDckwGKPVNjxQ+jcyeuO0Z2ag10egpl9wPTRwSc2kK8YZ5j5xWeYS4Eida/hwxGYf0cqiIAewLS8QzIdzc2RvgDd7XbAVzOVp0Csphodl7rNgMBJhNoI39EvpagDquTr1Ci8lvoNsTs+1N4VVeOO"
   },
-  "updatedAt": "2026-12-19T07:38:57.999Z",
+  "updatedAt": "2026-12-19T07:39:05.351Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
