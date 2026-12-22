@@ -1,0 +1,2439 @@
+{
+  "schema": 2,
+  "theme": {
+    "preset": "custom",
+    "colors": {
+      "bg": "#0e0914",
+      "bg2": "#160e20",
+      "surface": "#1d1329",
+      "surface2": "#271a37",
+      "line": "#3a2850",
+      "text": "#f6e2d0",
+      "muted": "#a993b8",
+      "accent": "#c58aff",
+      "accent2": "#7b2fd0",
+      "accentText": "#fff6ec",
+      "glow": "#7a2bc0",
+      "success": "#7ee0a1",
+      "danger": "#ff5d73",
+      "logo": "#ffffff"
+    },
+    "fonts": {
+      "display": "Montserrat",
+      "body": "Nunito"
+    },
+    "radius": 14,
+    "fontScale": 1,
+    "logo": "",
+    "background": "",
+    "backgroundOpacity": 0.25,
+    "animations": true,
+    "decoration": {
+      "mode": "auto",
+      "colors": true,
+      "effects": true,
+      "logo": true,
+      "scene": true,
+      "text": {
+        "navidad": "¡Feliz Navidad!",
+        "halloween": "¡Feliz Halloween!"
+      }
+    }
+  },
+  "texts": {
+    "studioName": "CALDITO STUDIO",
+    "appTitle": "Caldito Launcher",
+    "splashText": "Calentando el caldo…",
+    "heroEyebrow": "Servidor oficial",
+    "heroTitle": "Caldito Studio",
+    "tagline": "Hecho a fuego lento, servido caliente.",
+    "play": "CALDEAR",
+    "preparing": "CALENTANDO…",
+    "playing": "EN JUEGO",
+    "readyTitle": "Listo para servir",
+    "readySubtitle": "Se conectará directo a {ip}",
+    "runningTitle": "Minecraft en marcha",
+    "runningSubtitle": "¡Buen provecho!",
+    "newsTitle": "Del fogón",
+    "newsPageTitle": "Noticias",
+    "online": "En línea",
+    "offline": "Apagado",
+    "offlineMotd": "El servidor está apagado ahora mismo. Vuelve a intentarlo en un rato.",
+    "loginTitle": "Bienvenido a la cocina",
+    "loginSubtitle": "Inicia sesión para entrar al servidor.",
+    "playerTab": "Jugador",
+    "devTab": "Desarrollador",
+    "playerHint": "Pide tu código de acceso a un desarrollador del equipo.",
+    "devHint": "Acceso para el equipo de Caldito Studio.",
+    "navHome": "Inicio",
+    "navNews": "Noticias",
+    "navSkins": "Skins",
+    "navRepair": "Reparar",
+    "instancesTitle": "Instancias",
+    "footer": "© Caldito Studio"
+  },
+  "sections": {
+    "serverStatus": true,
+    "motd": true,
+    "playerList": true,
+    "newsOnHome": true,
+    "newsOnHomeCount": 3,
+    "quickButtons": true,
+    "heroLogo": true,
+    "steam": true
+  },
+  "splash": {
+    "durationMs": 4200,
+    "showBar": true
+  },
+  "buttons": [
+    {
+      "id": "b-discord",
+      "label": "Discord",
+      "icon": "💬",
+      "type": "link",
+      "value": "https://discord.com",
+      "visible": true
+    },
+    {
+      "id": "b-folder",
+      "label": "Carpeta del juego",
+      "icon": "📁",
+      "type": "folder",
+      "value": "root",
+      "visible": false
+    },
+    {
+      "id": "b-shots",
+      "label": "Capturas",
+      "icon": "🖼️",
+      "type": "folder",
+      "value": "screenshots",
+      "visible": true
+    }
+  ],
+  "instances": [
+    {
+      "id": "principal",
+      "name": "Caldito Safio",
+      "noServer": false,
+      "description": "Servidor principal de Caldito Studio.",
+      "icon": "🍲",
+      "image": "",
+      "color": "",
+      "visible": true,
+      "host": "calditosafio.mcsh.gg",
+      "port": 25565,
+      "mcVersion": "auto",
+      "fallbackVersion": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "latest",
+      "authMode": "offline",
+      "ramMB": 4096,
+      "skins": true,
+      "menu": true,
+      "mods": [
+        {
+          "id": "4ff104ef03c2",
+          "addedAt": "2026-11-20T05:11:21.280Z",
+          "name": "appleskin-fabric-mc1.21-3.0.6",
+          "file": "appleskin-fabric-mc1.21-3.0.6.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/appleskin-fabric-mc1.21-3.0.6.jar",
+          "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
+          "size": 1082585,
+          "source": "upload"
+        },
+        {
+          "id": "a259606d2b68",
+          "addedAt": "2026-11-20T05:11:24.867Z",
+          "name": "custom_craft-1.0.0-forge-1.20.1",
+          "file": "custom_craft-1.0.0-forge-1.20.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/custom_craft-1.0.0-forge-1.20.1.jar",
+          "sha1": "1f2fe3b935a698d550c60431695b156fa21ee8c5",
+          "size": 361326,
+          "source": "upload"
+        },
+        {
+          "id": "5d461bb640f8",
+          "addedAt": "2026-11-20T05:11:31.367Z",
+          "name": "fabric-api-0.116.18-1.21.1",
+          "file": "fabric-api-0.116.18-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-api-0.116.18-1.21.1.jar",
+          "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
+          "size": 2453884,
+          "source": "upload"
+        },
+        {
+          "id": "52a232c9ff1d",
+          "addedAt": "2026-11-20T05:11:33.982Z",
+          "name": "geckolib-fabric-1.21.1-4.9.3",
+          "file": "geckolib-fabric-1.21.1-4.9.3.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/geckolib-fabric-1.21.1-4.9.3.jar",
+          "sha1": "b3a6aff6ffff34d20ffde1faa640bcf17ff4b646",
+          "size": 664463,
+          "source": "upload"
+        },
+        {
+          "id": "97667bacae01",
+          "addedAt": "2026-11-20T05:11:36.278Z",
+          "name": "jei-1.21.1-fabric-19.71.0.470",
+          "file": "jei-1.21.1-fabric-19.71.0.470.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/jei-1.21.1-fabric-19.71.0.470.jar",
+          "sha1": "ca95c54ddabdff976b5db868f47585f33e1448fc",
+          "size": 7117046,
+          "source": "upload"
+        },
+        {
+          "id": "0293a84e8df3",
+          "addedAt": "2026-11-20T05:12:11.683Z",
+          "name": "mezz_config-1.21.1-fabric-0.7.1",
+          "file": "mezz_config-1.21.1-fabric-0.7.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+          "sha1": "7a3b3633f06eba82842fa0adb42c7cf5af7b3c81",
+          "size": 395153,
+          "source": "upload"
+        },
+        {
+          "id": "9e85562535cc",
+          "addedAt": "2026-11-20T05:12:23.784Z",
+          "name": "skinrestorer-2.11.1+1.21-fabric",
+          "file": "skinrestorer-2.11.1+1.21-fabric.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/skinrestorer-2.11.1%2B1.21-fabric.jar",
+          "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72",
+          "size": 291538,
+          "source": "upload"
+        },
+        {
+          "id": "19d6f1c6dd40",
+          "addedAt": "2026-11-20T21:38:48.573Z",
+          "name": "caldito-estilo",
+          "file": "caldito-estilo.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-estilo.jar",
+          "sha1": "a3293398697d9d315a44b6bf14b3e44d1e3b71d4",
+          "size": 41698,
+          "source": "upload"
+        },
+        {
+          "id": "d9d98ccd2d17",
+          "addedAt": "2026-11-21T03:22:56.001Z",
+          "name": "hotwire-0.9.5.1-beta+mc1.21.1-1.21.11",
+          "file": "hotwire-0.9.5.1-beta+mc1.21.1-1.21.11.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hotwire-0.9.5.1-beta%2Bmc1.21.1-1.21.11.jar",
+          "sha1": "218ccfc68643ad1351fd514850eb1afc5dc78cfb",
+          "size": 3886685,
+          "source": "upload"
+        },
+        {
+          "id": "590affbc2669",
+          "addedAt": "2026-11-26T04:50:47.187Z",
+          "name": "creeper-pastel-1.0.0",
+          "file": "creeper-pastel-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/creeper-pastel-1.0.0.jar",
+          "sha1": "b4d2e913a6a5a2ca9ffe9864f8bb08522c8d0d65",
+          "size": 121691,
+          "source": "upload"
+        },
+        {
+          "id": "d54622f5de56",
+          "addedAt": "2026-11-26T05:04:19.744Z",
+          "name": "hotwire-0.9.5.5-beta+mc1.21.1-1.21.11",
+          "file": "hotwire-0.9.5.5-beta+mc1.21.1-1.21.11.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hotwire-0.9.5.5-beta%2Bmc1.21.1-1.21.11.jar",
+          "sha1": "7794c6d5366ee67739fef11e9ae34edaa3b1f378",
+          "size": 4154538,
+          "source": "upload"
+        },
+        {
+          "id": "c37e0756e402",
+          "addedAt": "2026-11-26T21:32:03.169Z",
+          "name": "CustomPlayerModels-Fabric-1.21-0.6.27a",
+          "file": "CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+          "sha1": "bc902bd297c54d50b1ed7ffd2036464c970b0703",
+          "size": 2845602,
+          "source": "upload"
+        },
+        {
+          "id": "67000c315451",
+          "addedAt": "2026-11-26T21:32:03.169Z",
+          "name": "hdskins-6.15.1+1.21.1",
+          "file": "hdskins-6.15.1+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hdskins-6.15.1%2B1.21.1.jar",
+          "sha1": "f25c5b1e9fb62516114fd4b140c4e3c33d765fd5",
+          "size": 1500373,
+          "source": "upload"
+        },
+        {
+          "id": "6c40d380eeb5",
+          "addedAt": "2026-11-26T21:32:03.169Z",
+          "name": "talking-heads-1.1.4+1.21.1+fabric",
+          "file": "talking-heads-1.1.4+1.21.1+fabric.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/talking-heads-1.1.4%2B1.21.1%2Bfabric.jar",
+          "sha1": "ff94889d01ea60f0545f2ffca0ae9a5e88bd2471",
+          "size": 283269,
+          "source": "upload"
+        },
+        {
+          "id": "762569270a51",
+          "addedAt": "2026-11-26T22:21:28.875Z",
+          "name": "effortlessbuilding-4.2+1.21.1",
+          "file": "effortlessbuilding-4.2+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/effortlessbuilding-4.2%2B1.21.1.jar",
+          "sha1": "34af0d5e57f771fa9a37e6b1b5e59c38a03afd01",
+          "size": 958842,
+          "source": "upload"
+        },
+        {
+          "id": "8052171b9959",
+          "addedAt": "2026-11-27T01:47:09.341Z",
+          "name": "litematica-fabric-1.21-0.19.61",
+          "file": "litematica-fabric-1.21-0.19.61.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/litematica-fabric-1.21-0.19.61.jar",
+          "sha1": "efce2dd7118b1e61c8aa461bd8cc9902907dd863",
+          "size": 1642590,
+          "source": "upload"
+        },
+        {
+          "id": "db379646e403",
+          "addedAt": "2026-11-27T01:47:09.341Z",
+          "name": "malilib-fabric-1.21-0.21.10",
+          "file": "malilib-fabric-1.21-0.21.10.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/malilib-fabric-1.21-0.21.10.jar",
+          "sha1": "e2699ef71618c54fc03c6c8b28e336603596dcef",
+          "size": 1411200,
+          "source": "upload"
+        },
+        {
+          "id": "f6354c5bf0d5",
+          "addedAt": "2026-11-27T01:59:42.093Z",
+          "name": "admin-menu-1.0.0",
+          "file": "admin-menu-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/admin-menu-1.0.0.jar",
+          "sha1": "cf51058e2f1003b7d866637d4ae53c101c6d29dc",
+          "size": 28172,
+          "source": "upload"
+        },
+        {
+          "id": "fe2a84c93d0d",
+          "addedAt": "2026-11-27T06:27:00.063Z",
+          "name": "menumobsx-1.1.0",
+          "file": "menumobsx-1.1.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/menumobsx-1.1.0.jar",
+          "sha1": "b575e5cfc7baa704d7d971b556635d017ffb6ec8",
+          "size": 205511,
+          "source": "upload"
+        },
+        {
+          "id": "c85507d30706",
+          "addedAt": "2026-11-27T07:45:42.581Z",
+          "name": "geckolib-fabric-1.21.1-4.9.4",
+          "file": "geckolib-fabric-1.21.1-4.9.4.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/geckolib-fabric-1.21.1-4.9.4.jar",
+          "sha1": "271f0b43368baf7d72e720b8a553139b5293a31e",
+          "size": 669112,
+          "source": "upload"
+        },
+        {
+          "id": "a017fb98cfb6",
+          "addedAt": "2026-11-27T07:45:42.581Z",
+          "name": "worldedit-mod-7.3.8",
+          "file": "worldedit-mod-7.3.8.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/worldedit-mod-7.3.8.jar",
+          "sha1": "924fe181a29bd66be6783f6d589968ab0ee02250",
+          "size": 6222854,
+          "source": "upload"
+        },
+        {
+          "id": "1f21fa8b5c92",
+          "addedAt": "2026-11-29T04:38:13.116Z",
+          "name": "caldito-proteccion-2.1.0",
+          "file": "caldito-proteccion-2.1.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-proteccion-2.1.0.jar",
+          "sha1": "dadc95dbfdc267a4789a119f5f1023efd810a5f2",
+          "size": 97118,
+          "source": "upload"
+        },
+        {
+          "id": "aa5ff33cafbe",
+          "addedAt": "2026-11-29T08:04:23.947Z",
+          "name": "chat_heads-0.15.2-fabric-1.21",
+          "file": "chat_heads-0.15.2-fabric-1.21.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/chat_heads-0.15.2-fabric-1.21.jar",
+          "sha1": "67423090c246e3984da312c2f8df5980bd66e49c",
+          "size": 84297,
+          "source": "upload"
+        },
+        {
+          "id": "9e1c2dcf0ff5",
+          "addedAt": "2026-11-30T04:24:59.931Z",
+          "name": "immersivedamageindicators-fabric-1.0.0-1.21.1",
+          "file": "immersivedamageindicators-fabric-1.0.0-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersivedamageindicators-fabric-1.0.0-1.21.1.jar",
+          "sha1": "fe8a44969cfb82f80c9c5f65b35aeaa4e0277429",
+          "size": 915260,
+          "source": "upload"
+        },
+        {
+          "id": "f2d73481e923",
+          "addedAt": "2026-11-30T04:24:59.931Z",
+          "name": "immersivemessages-fabric-1.0.18-1.21.1",
+          "file": "immersivemessages-fabric-1.0.18-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersivemessages-fabric-1.0.18-1.21.1.jar",
+          "sha1": "52d3f869f5ab4836485d9df4a25319d750522ef9",
+          "size": 1946502,
+          "source": "upload"
+        },
+        {
+          "id": "6068406c6003",
+          "addedAt": "2026-11-30T04:24:59.931Z",
+          "name": "txnilib-fabric-1.0.24-1.21.1",
+          "file": "txnilib-fabric-1.0.24-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/txnilib-fabric-1.0.24-1.21.1.jar",
+          "sha1": "95bd43012b414ce13efaba4b2fbd73dcd8951775",
+          "size": 1303092,
+          "source": "upload"
+        },
+        {
+          "id": "e11a8d4f918e",
+          "addedAt": "2026-11-30T04:26:15.787Z",
+          "name": "balm-fabric-1.21.1-21.0.63",
+          "file": "balm-fabric-1.21.1-21.0.63.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/balm-fabric-1.21.1-21.0.63.jar",
+          "sha1": "e6a6596688e23ca00e69249c26e316541a086ca2",
+          "size": 809717,
+          "source": "upload"
+        },
+        {
+          "id": "63b739e81714",
+          "addedAt": "2026-11-30T04:26:15.787Z",
+          "name": "trashslot-fabric-1.21.1-21.1.11",
+          "file": "trashslot-fabric-1.21.1-21.1.11.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/trashslot-fabric-1.21.1-21.1.11.jar",
+          "sha1": "1e58a95ebfd9c2078fcba4100f1afa80512c9f94",
+          "size": 78842,
+          "source": "upload"
+        },
+        {
+          "id": "d35bcd571fc0",
+          "addedAt": "2026-11-30T04:27:34.678Z",
+          "name": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1",
+          "file": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+          "sha1": "32dc4c6e5271cc0baeb7114863d3e7012f9ce570",
+          "size": 574762,
+          "source": "upload"
+        },
+        {
+          "id": "b1c3a520f424",
+          "addedAt": "2026-11-30T04:27:34.678Z",
+          "name": "watermedia-3.0.2",
+          "file": "watermedia-3.0.2.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/watermedia-3.0.2.jar",
+          "sha1": "e3da77caf5aec816cefc827683e3edcabda9d2aa",
+          "size": 3390417,
+          "source": "upload"
+        },
+        {
+          "id": "1c75a54f7f6c",
+          "addedAt": "2026-11-30T04:29:12.023Z",
+          "name": "fzzy_config-0.7.7+1.21",
+          "file": "fzzy_config-0.7.7+1.21.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fzzy_config-0.7.7%2B1.21.jar",
+          "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9",
+          "size": 2387721,
+          "source": "upload"
+        },
+        {
+          "id": "e98d19c685b5",
+          "addedAt": "2026-11-30T04:29:12.023Z",
+          "name": "immersive_paintings-fabric-1.21.1-0.8.1",
+          "file": "immersive_paintings-fabric-1.21.1-0.8.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersive_paintings-fabric-1.21.1-0.8.1.jar",
+          "sha1": "9b703bfb4da48d9826388adee23866c8132c593c",
+          "size": 5563247,
+          "source": "upload"
+        },
+        {
+          "id": "71f753f21c7d",
+          "addedAt": "2026-11-30T04:34:43.095Z",
+          "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21",
+          "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+          "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+          "size": 8142878,
+          "source": "upload"
+        },
+        {
+          "id": "22b8a24d46b3",
+          "addedAt": "2026-11-30T04:41:10.153Z",
+          "name": "watermedia_binaries-3.0.1",
+          "file": "watermedia_binaries-3.0.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/watermedia_binaries-3.0.1.jar",
+          "sha1": "f9b55e50abeb36eea847a3cb448637d621cd9979",
+          "size": 152313121,
+          "source": "upload"
+        },
+        {
+          "id": "7681956624f0",
+          "addedAt": "2026-12-01T02:51:36.473Z",
+          "name": "sit-1.21-28",
+          "file": "sit-1.21-28.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/sit-1.21-28.jar",
+          "sha1": "2a2ff799aad6899e08d2ccfd366ee0737298fcce",
+          "size": 64552,
+          "source": "upload"
+        },
+        {
+          "id": "fac55dde0aca",
+          "addedAt": "2026-12-01T22:13:09.382Z",
+          "name": "agua-morada-1.0.0",
+          "file": "agua-morada-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/agua-morada-1.0.0.jar",
+          "sha1": "35bf9095e6563930a4d40b9307a108bab9805e1d",
+          "size": 23353,
+          "source": "upload"
+        },
+        {
+          "id": "65fe64f4b887",
+          "addedAt": "2026-12-04T00:33:55.146Z",
+          "name": "Armors_And_Swords-1.0.0",
+          "file": "Armors_And_Swords-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/Armors_And_Swords-1.0.0.jar",
+          "sha1": "2979f143a85d3b538c16af74b8af50a763c58846",
+          "size": 109478,
+          "source": "upload"
+        },
+        {
+          "id": "d4a2385caa75",
+          "addedAt": "2026-12-04T00:55:30.733Z",
+          "name": "editorobjetos-1.0.3+1.21.1",
+          "file": "editorobjetos-1.0.3+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/editorobjetos-1.0.3%2B1.21.1.jar",
+          "sha1": "a0862ce50b6c394cde843d842581646fd01555bd",
+          "size": 84201,
+          "source": "upload"
+        },
+        {
+          "id": "e374a030e42a",
+          "addedAt": "2026-12-04T01:07:09.250Z",
+          "name": "do-not-modify-my-mod-1.3.7",
+          "file": "do-not-modify-my-mod-1.3.7.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/do-not-modify-my-mod-1.3.7.jar",
+          "sha1": "a6c08c9cebb4b75bc4aa676d1d871ac465fd593e",
+          "size": 41492,
+          "source": "upload"
+        },
+        {
+          "id": "7dc8413dbdd9",
+          "addedAt": "2026-12-04T05:03:36.071Z",
+          "name": "dedsafio-mobs-imitation-mod-1.0.0",
+          "file": "dedsafio-mobs-imitation-mod-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dedsafio-mobs-imitation-mod-1.0.0.jar",
+          "sha1": "5c31f938dd46fba44dbe6442e8da70715663e637",
+          "size": 213649,
+          "source": "upload"
+        },
+        {
+          "id": "68f4549ed4e8",
+          "addedAt": "2026-12-06T21:21:06.455Z",
+          "name": "calditotexturas-1.7.2+1.21.1",
+          "file": "calditotexturas-1.7.2+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditotexturas-1.7.2%2B1.21.1.jar",
+          "sha1": "317b0ae7ccf166423318596bc0e5ad64ef675ac4",
+          "size": 56796,
+          "source": "upload"
+        },
+        {
+          "id": "61c542633b3d",
+          "addedAt": "2026-12-08T02:29:05.913Z",
+          "name": "qiuicalditosafio-1.3.28+1.21.1",
+          "file": "qiuicalditosafio-1.3.28+1.21.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/qiuicalditosafio-1.3.28%2B1.21.1.jar",
+          "sha1": "fa82d1e0b6e24e5d8cebaace373ebc4a1cfc13c7",
+          "size": 26637281,
+          "source": "upload"
+        },
+        {
+          "id": "ea8de121d1f9",
+          "addedAt": "2026-12-08T17:25:49.621Z",
+          "name": "calditoajustearmadura-1.0.0+1.21.1",
+          "file": "calditoajustearmadura-1.0.0+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoajustearmadura-1.0.0%2B1.21.1.jar",
+          "sha1": "8c0548a2a4587922ea150f3b8b834572fc44301f",
+          "size": 4354,
+          "source": "upload"
+        },
+        {
+          "id": "dc61bb0069e6",
+          "addedAt": "2026-12-08T20:04:22.077Z",
+          "name": "quiucalditoarmaduras-1.0.4-1.21.1",
+          "file": "quiucalditoarmaduras-1.0.4-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditoarmaduras-1.0.4-1.21.1.jar",
+          "sha1": "47d38cad3dc4c1207efd8526aa3ad46c6da49e7e",
+          "size": 58714,
+          "source": "upload"
+        },
+        {
+          "id": "edc842e1b10c",
+          "addedAt": "2026-12-08T23:23:41.022Z",
+          "name": "calditoemotes-1.0.3+1.21.1",
+          "file": "calditoemotes-1.0.3+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoemotes-1.0.3%2B1.21.1.jar",
+          "sha1": "7fd66f3605872fbd4e983df9b1e9207e042ad042",
+          "size": 241337,
+          "source": "upload"
+        },
+        {
+          "id": "d37bb10d98d7",
+          "addedAt": "2026-12-09T22:24:46.060Z",
+          "name": "CalditoUtilidades-Caldeando-9.0.1",
+          "file": "CalditoUtilidades-Caldeando-9.0.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/CalditoUtilidades-Caldeando-9.0.1.jar",
+          "sha1": "269700a9c9368d49b696099657809d442236704e",
+          "size": 1217628,
+          "source": "upload"
+        },
+        {
+          "id": "2a0db3ccb3df",
+          "addedAt": "2026-12-10T00:07:11.413Z",
+          "name": "caldito-decoraciones-1.8.0",
+          "file": "caldito-decoraciones-1.8.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-decoraciones-1.8.0.jar",
+          "sha1": "7b878789f9a0343a39fd244c32ee71531f656118",
+          "size": 314596,
+          "source": "upload"
+        },
+        {
+          "id": "c3d38426d7df",
+          "addedAt": "2026-12-10T00:45:19.944Z",
+          "name": "caldito-discoteca-1.1.5",
+          "file": "caldito-discoteca-1.1.5.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-discoteca-1.1.5.jar",
+          "sha1": "27625526c61290c0c8d086ad64736b586f91979c",
+          "size": 142617,
+          "source": "upload"
+        },
+        {
+          "id": "3bbffac9f3ad",
+          "addedAt": "2026-12-11T18:08:09.630Z",
+          "name": "mundo-pruebas-1.2.0",
+          "file": "mundo-pruebas-1.2.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/mundo-pruebas-1.2.0.jar",
+          "sha1": "8a08d8b0368b4722b0a0f3ab153ebb11923cee52",
+          "size": 144685,
+          "source": "upload"
+        },
+        {
+          "id": "f35447e900d1",
+          "addedAt": "2026-12-12T07:42:59.839Z",
+          "name": "caldito-teclas-1.0.0",
+          "file": "caldito-teclas-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-teclas-1.0.0.jar",
+          "sha1": "37c738817182907e1477ba92eac98464f1d17b62",
+          "size": 18560,
+          "source": "upload"
+        },
+        {
+          "id": "0f02bf6ff154",
+          "addedAt": "2026-12-13T06:03:46.881Z",
+          "name": "dron-mod-4.9.6",
+          "file": "dron-mod-4.9.6.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.9.6.jar",
+          "sha1": "6b5dcd122386f09407e6ddbc94e261dc95a6982b",
+          "size": 481095,
+          "source": "upload"
+        },
+        {
+          "id": "03a0bf274d07",
+          "addedAt": "2026-12-14T06:01:09.794Z",
+          "name": "calditonutria-1.0.2",
+          "file": "calditonutria-1.0.2.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditonutria-1.0.2.jar",
+          "sha1": "367a4ed744b32bc33e6ea0216f605afd3a0c122f",
+          "size": 337592,
+          "source": "upload"
+        },
+        {
+          "id": "2b8094b66483",
+          "addedAt": "2026-12-15T03:30:55.891Z",
+          "name": "INVTOOLS - Inventory Rollback",
+          "file": "invtools-fabric-1.21.1-3.0.jar",
+          "url": "https://cdn.modrinth.com/data/b5wMvsjj/versions/kPP37JRX/invtools-fabric-1.21.1-3.0.jar",
+          "sha1": "531449c980846261cd9d12284587fdedf3f95f15",
+          "size": 301327,
+          "source": "modrinth",
+          "projectId": "b5wMvsjj",
+          "versionId": "kPP37JRX",
+          "version": "3.0",
+          "icon": "https://cdn.modrinth.com/data/b5wMvsjj/68405dcd1cebfffca3005f9a8677b211a46c7cca_96.webp"
+        },
+        {
+          "id": "7e76152f12b7",
+          "addedAt": "2026-12-16T02:33:10.453Z",
+          "name": "pickupnotifications-1.7.2-caldo",
+          "file": "pickupnotifications-1.7.2-caldo.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/pickupnotifications-1.7.2-caldo.jar",
+          "sha1": "d3e2c46b9fb615f3ef48d6bd50538b5cc19b518f",
+          "size": 1069124,
+          "source": "upload"
+        },
+        {
+          "id": "772379e7f59c",
+          "addedAt": "2026-12-18T01:21:40.581Z",
+          "name": "caldito-voicechat-1.3.0-mc1.21.1",
+          "file": "caldito-voicechat-1.3.0-mc1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-voicechat-1.3.0-mc1.21.1.jar",
+          "sha1": "e269d1d23da27daea239b450d90d252586f92231",
+          "size": 592433,
+          "source": "upload"
+        },
+        {
+          "id": "cf1dc30a016c",
+          "addedAt": "2026-12-19T05:21:52.890Z",
+          "name": "calditorisas-1.0.5",
+          "file": "calditorisas-1.0.5.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditorisas-1.0.5.jar",
+          "sha1": "27910067bbbaf3757609585fbacf3dabab96a13c",
+          "size": 1954317,
+          "source": "upload"
+        },
+        {
+          "id": "755d8801d4e1",
+          "addedAt": "2026-12-21T06:02:00.249Z",
+          "name": "caldito-acceso",
+          "file": "caldito-acceso.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-acceso.jar",
+          "sha1": "c0eb7361407ddd5280e52cac7028a0a780fdec28",
+          "size": 119122,
+          "source": "upload",
+          "huella": "c363a316fb469bee41ecd61c87e91a7be99ca9a563f2eb41a88bb1e5e6f5c517"
+        },
+        {
+          "id": "e546ad3d9eea",
+          "addedAt": "2026-12-21T06:02:00.249Z",
+          "name": "caldito-idiomas",
+          "file": "caldito-idiomas.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-idiomas.jar",
+          "sha1": "456ce315a55d54ed87abfaf4c53514020a3f3da2",
+          "size": 30843,
+          "source": "upload",
+          "huella": "c686d286b6f0492befddb8e66966e31c822aa90e290866b604220d41e924dd8a"
+        },
+        {
+          "id": "5c13e97dbf10",
+          "addedAt": "2026-12-21T20:06:02.604Z",
+          "name": "calditodeath-1.2.5",
+          "file": "calditodeath-1.2.5.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditodeath-1.2.5.jar",
+          "sha1": "b3783bca52efd8de0b547162e831e2d4445a412b",
+          "size": 1067740,
+          "source": "upload",
+          "huella": "fb99d067cb16304097885e6323058f7cf3d8cf912eebacb02c7394b6f9b3677a"
+        },
+        {
+          "id": "dc050ed55d0d",
+          "addedAt": "2026-12-21T20:06:02.604Z",
+          "name": "calditogleba-2.8.5+1.21.1",
+          "file": "calditogleba-2.8.5+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.8.5%2B1.21.1.jar",
+          "sha1": "f6ffc22e2193decc376c602ad897a0d20dfb2283",
+          "size": 4761604,
+          "source": "upload",
+          "huella": "4501e8d84b6e665e97c74ed9cc32859043d359773074257df6569d0527b13a20"
+        },
+        {
+          "id": "6c553f93306a",
+          "addedAt": "2026-12-21T20:06:02.604Z",
+          "name": "minsafioskin-0.3.0",
+          "file": "minsafioskin-0.3.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/minsafioskin-0.3.0.jar",
+          "sha1": "46df8b73ebeb4c937efa571cbe3299314eb6fbe1",
+          "size": 264352,
+          "source": "upload",
+          "huella": "6e610e0db4b89f23f6e5a38f3f3c5a92cd3b784d46fcd7ed149a3fce5f32f939"
+        },
+        {
+          "id": "851d908b73bc",
+          "addedAt": "2026-12-21T23:37:00.200Z",
+          "name": "calditolimbo-1.7.15+1.21.1",
+          "file": "calditolimbo-1.7.15+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditolimbo-1.7.15%2B1.21.1.jar",
+          "sha1": "d7b79e66970ec288d81edfb223bf8e55bbfe5558",
+          "size": 11555456,
+          "source": "upload",
+          "huella": "5783cd4dd287e4d534211f9b434fd81f32e705cf5113be7c447268c82d9312e4"
+        },
+        {
+          "id": "3d7909714981",
+          "addedAt": "2026-12-21T23:37:00.200Z",
+          "name": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo",
+          "file": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
+          "sha1": "d637c20b908f10b6bb5db7d3394baa2ae9e28bcb",
+          "size": 50662334,
+          "source": "upload",
+          "huella": "406431c302d80d1ad83f5a9147ada62cca46f2c86eb7fc000963157ef68c5b1f"
+        },
+        {
+          "id": "cb40fcf7eb8d",
+          "addedAt": "2026-12-22T19:38:55.523Z",
+          "name": "phoracalditosafio-1.97.0",
+          "file": "phoracalditosafio-1.97.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phoracalditosafio-1.97.0.jar",
+          "sha1": "41fa95714efd2bda39e5f4db0ab862c398c6079b",
+          "size": 16162651,
+          "source": "upload",
+          "huella": "2b3a4f1b2ad3da611d45575290fb3db1e36b5720bb8e61314220ba8dee805454"
+        }
+      ],
+      "files": [],
+      "approved": {
+        "at": "2026-12-22T19:43:31.616Z",
+        "by": "Kylvnn",
+        "keyId": "39918501a45bdd03",
+        "server": {
+          "host": "calditosafio.mcsh.gg",
+          "port": 25565,
+          "noServer": false
+        },
+        "mods": [
+          {
+            "id": "f6354c5bf0d5",
+            "name": "admin-menu-1.0.0",
+            "file": "admin-menu-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/admin-menu-1.0.0.jar",
+            "sha1": "cf51058e2f1003b7d866637d4ae53c101c6d29dc",
+            "size": 28172,
+            "source": "upload"
+          },
+          {
+            "id": "fac55dde0aca",
+            "name": "agua-morada-1.0.0",
+            "file": "agua-morada-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/agua-morada-1.0.0.jar",
+            "sha1": "35bf9095e6563930a4d40b9307a108bab9805e1d",
+            "size": 23353,
+            "source": "upload"
+          },
+          {
+            "id": "4ff104ef03c2",
+            "name": "appleskin-fabric-mc1.21-3.0.6",
+            "file": "appleskin-fabric-mc1.21-3.0.6.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/appleskin-fabric-mc1.21-3.0.6.jar",
+            "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
+            "size": 1082585,
+            "source": "upload"
+          },
+          {
+            "id": "65fe64f4b887",
+            "name": "Armors_And_Swords-1.0.0",
+            "file": "Armors_And_Swords-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/Armors_And_Swords-1.0.0.jar",
+            "sha1": "2979f143a85d3b538c16af74b8af50a763c58846",
+            "size": 109478,
+            "source": "upload"
+          },
+          {
+            "id": "e11a8d4f918e",
+            "name": "balm-fabric-1.21.1-21.0.63",
+            "file": "balm-fabric-1.21.1-21.0.63.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/balm-fabric-1.21.1-21.0.63.jar",
+            "sha1": "e6a6596688e23ca00e69249c26e316541a086ca2",
+            "size": 809717,
+            "source": "upload"
+          },
+          {
+            "id": "755d8801d4e1",
+            "name": "caldito-acceso",
+            "file": "caldito-acceso.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-acceso.jar",
+            "sha1": "c0eb7361407ddd5280e52cac7028a0a780fdec28",
+            "size": 119122,
+            "source": "upload"
+          },
+          {
+            "id": "2a0db3ccb3df",
+            "name": "caldito-decoraciones-1.8.0",
+            "file": "caldito-decoraciones-1.8.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-decoraciones-1.8.0.jar",
+            "sha1": "7b878789f9a0343a39fd244c32ee71531f656118",
+            "size": 314596,
+            "source": "upload"
+          },
+          {
+            "id": "c3d38426d7df",
+            "name": "caldito-discoteca-1.1.5",
+            "file": "caldito-discoteca-1.1.5.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-discoteca-1.1.5.jar",
+            "sha1": "27625526c61290c0c8d086ad64736b586f91979c",
+            "size": 142617,
+            "source": "upload"
+          },
+          {
+            "id": "19d6f1c6dd40",
+            "name": "caldito-estilo",
+            "file": "caldito-estilo.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-estilo.jar",
+            "sha1": "a3293398697d9d315a44b6bf14b3e44d1e3b71d4",
+            "size": 41698,
+            "source": "upload"
+          },
+          {
+            "id": "e546ad3d9eea",
+            "name": "caldito-idiomas",
+            "file": "caldito-idiomas.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-idiomas.jar",
+            "sha1": "456ce315a55d54ed87abfaf4c53514020a3f3da2",
+            "size": 30843,
+            "source": "upload"
+          },
+          {
+            "id": "1f21fa8b5c92",
+            "name": "caldito-proteccion-2.1.0",
+            "file": "caldito-proteccion-2.1.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-proteccion-2.1.0.jar",
+            "sha1": "dadc95dbfdc267a4789a119f5f1023efd810a5f2",
+            "size": 97118,
+            "source": "upload"
+          },
+          {
+            "id": "f35447e900d1",
+            "name": "caldito-teclas-1.0.0",
+            "file": "caldito-teclas-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-teclas-1.0.0.jar",
+            "sha1": "37c738817182907e1477ba92eac98464f1d17b62",
+            "size": 18560,
+            "source": "upload"
+          },
+          {
+            "id": "772379e7f59c",
+            "name": "caldito-voicechat-1.3.0-mc1.21.1",
+            "file": "caldito-voicechat-1.3.0-mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-voicechat-1.3.0-mc1.21.1.jar",
+            "sha1": "e269d1d23da27daea239b450d90d252586f92231",
+            "size": 592433,
+            "source": "upload"
+          },
+          {
+            "id": "ea8de121d1f9",
+            "name": "calditoajustearmadura-1.0.0+1.21.1",
+            "file": "calditoajustearmadura-1.0.0+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoajustearmadura-1.0.0%2B1.21.1.jar",
+            "sha1": "8c0548a2a4587922ea150f3b8b834572fc44301f",
+            "size": 4354,
+            "source": "upload"
+          },
+          {
+            "id": "5c13e97dbf10",
+            "name": "calditodeath-1.2.5",
+            "file": "calditodeath-1.2.5.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditodeath-1.2.5.jar",
+            "sha1": "b3783bca52efd8de0b547162e831e2d4445a412b",
+            "size": 1067740,
+            "source": "upload"
+          },
+          {
+            "id": "edc842e1b10c",
+            "name": "calditoemotes-1.0.3+1.21.1",
+            "file": "calditoemotes-1.0.3+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoemotes-1.0.3%2B1.21.1.jar",
+            "sha1": "7fd66f3605872fbd4e983df9b1e9207e042ad042",
+            "size": 241337,
+            "source": "upload"
+          },
+          {
+            "id": "dc050ed55d0d",
+            "name": "calditogleba-2.8.5+1.21.1",
+            "file": "calditogleba-2.8.5+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.8.5%2B1.21.1.jar",
+            "sha1": "f6ffc22e2193decc376c602ad897a0d20dfb2283",
+            "size": 4761604,
+            "source": "upload"
+          },
+          {
+            "id": "851d908b73bc",
+            "name": "calditolimbo-1.7.15+1.21.1",
+            "file": "calditolimbo-1.7.15+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditolimbo-1.7.15%2B1.21.1.jar",
+            "sha1": "d7b79e66970ec288d81edfb223bf8e55bbfe5558",
+            "size": 11555456,
+            "source": "upload"
+          },
+          {
+            "id": "03a0bf274d07",
+            "name": "calditonutria-1.0.2",
+            "file": "calditonutria-1.0.2.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditonutria-1.0.2.jar",
+            "sha1": "367a4ed744b32bc33e6ea0216f605afd3a0c122f",
+            "size": 337592,
+            "source": "upload"
+          },
+          {
+            "id": "cf1dc30a016c",
+            "name": "calditorisas-1.0.5",
+            "file": "calditorisas-1.0.5.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditorisas-1.0.5.jar",
+            "sha1": "27910067bbbaf3757609585fbacf3dabab96a13c",
+            "size": 1954317,
+            "source": "upload"
+          },
+          {
+            "id": "68f4549ed4e8",
+            "name": "calditotexturas-1.7.2+1.21.1",
+            "file": "calditotexturas-1.7.2+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditotexturas-1.7.2%2B1.21.1.jar",
+            "sha1": "317b0ae7ccf166423318596bc0e5ad64ef675ac4",
+            "size": 56796,
+            "source": "upload"
+          },
+          {
+            "id": "d37bb10d98d7",
+            "name": "CalditoUtilidades-Caldeando-9.0.1",
+            "file": "CalditoUtilidades-Caldeando-9.0.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/CalditoUtilidades-Caldeando-9.0.1.jar",
+            "sha1": "269700a9c9368d49b696099657809d442236704e",
+            "size": 1217628,
+            "source": "upload"
+          },
+          {
+            "id": "aa5ff33cafbe",
+            "name": "chat_heads-0.15.2-fabric-1.21",
+            "file": "chat_heads-0.15.2-fabric-1.21.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/chat_heads-0.15.2-fabric-1.21.jar",
+            "sha1": "67423090c246e3984da312c2f8df5980bd66e49c",
+            "size": 84297,
+            "source": "upload"
+          },
+          {
+            "id": "590affbc2669",
+            "name": "creeper-pastel-1.0.0",
+            "file": "creeper-pastel-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/creeper-pastel-1.0.0.jar",
+            "sha1": "b4d2e913a6a5a2ca9ffe9864f8bb08522c8d0d65",
+            "size": 121691,
+            "source": "upload"
+          },
+          {
+            "id": "a259606d2b68",
+            "name": "custom_craft-1.0.0-forge-1.20.1",
+            "file": "custom_craft-1.0.0-forge-1.20.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/custom_craft-1.0.0-forge-1.20.1.jar",
+            "sha1": "1f2fe3b935a698d550c60431695b156fa21ee8c5",
+            "size": 361326,
+            "source": "upload"
+          },
+          {
+            "id": "c37e0756e402",
+            "name": "CustomPlayerModels-Fabric-1.21-0.6.27a",
+            "file": "CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+            "sha1": "bc902bd297c54d50b1ed7ffd2036464c970b0703",
+            "size": 2845602,
+            "source": "upload"
+          },
+          {
+            "id": "7dc8413dbdd9",
+            "name": "dedsafio-mobs-imitation-mod-1.0.0",
+            "file": "dedsafio-mobs-imitation-mod-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dedsafio-mobs-imitation-mod-1.0.0.jar",
+            "sha1": "5c31f938dd46fba44dbe6442e8da70715663e637",
+            "size": 213649,
+            "source": "upload"
+          },
+          {
+            "id": "3d7909714981",
+            "name": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo",
+            "file": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
+            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
+            "sha1": "d637c20b908f10b6bb5db7d3394baa2ae9e28bcb",
+            "size": 50662334,
+            "source": "upload"
+          },
+          {
+            "id": "e374a030e42a",
+            "name": "do-not-modify-my-mod-1.3.7",
+            "file": "do-not-modify-my-mod-1.3.7.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/do-not-modify-my-mod-1.3.7.jar",
+            "sha1": "a6c08c9cebb4b75bc4aa676d1d871ac465fd593e",
+            "size": 41492,
+            "source": "upload"
+          },
+          {
+            "id": "0f02bf6ff154",
+            "name": "dron-mod-4.9.6",
+            "file": "dron-mod-4.9.6.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dron-mod-4.9.6.jar",
+            "sha1": "6b5dcd122386f09407e6ddbc94e261dc95a6982b",
+            "size": 481095,
+            "source": "upload"
+          },
+          {
+            "id": "d4a2385caa75",
+            "name": "editorobjetos-1.0.3+1.21.1",
+            "file": "editorobjetos-1.0.3+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/editorobjetos-1.0.3%2B1.21.1.jar",
+            "sha1": "a0862ce50b6c394cde843d842581646fd01555bd",
+            "size": 84201,
+            "source": "upload"
+          },
+          {
+            "id": "762569270a51",
+            "name": "effortlessbuilding-4.2+1.21.1",
+            "file": "effortlessbuilding-4.2+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/effortlessbuilding-4.2%2B1.21.1.jar",
+            "sha1": "34af0d5e57f771fa9a37e6b1b5e59c38a03afd01",
+            "size": 958842,
+            "source": "upload"
+          },
+          {
+            "id": "5d461bb640f8",
+            "name": "fabric-api-0.116.18-1.21.1",
+            "file": "fabric-api-0.116.18-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-api-0.116.18-1.21.1.jar",
+            "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
+            "size": 2453884,
+            "source": "upload"
+          },
+          {
+            "id": "71f753f21c7d",
+            "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21",
+            "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+            "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+            "size": 8142878,
+            "source": "upload"
+          },
+          {
+            "id": "1c75a54f7f6c",
+            "name": "fzzy_config-0.7.7+1.21",
+            "file": "fzzy_config-0.7.7+1.21.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fzzy_config-0.7.7%2B1.21.jar",
+            "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9",
+            "size": 2387721,
+            "source": "upload"
+          },
+          {
+            "id": "52a232c9ff1d",
+            "name": "geckolib-fabric-1.21.1-4.9.3",
+            "file": "geckolib-fabric-1.21.1-4.9.3.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/geckolib-fabric-1.21.1-4.9.3.jar",
+            "sha1": "b3a6aff6ffff34d20ffde1faa640bcf17ff4b646",
+            "size": 664463,
+            "source": "upload"
+          },
+          {
+            "id": "c85507d30706",
+            "name": "geckolib-fabric-1.21.1-4.9.4",
+            "file": "geckolib-fabric-1.21.1-4.9.4.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/geckolib-fabric-1.21.1-4.9.4.jar",
+            "sha1": "271f0b43368baf7d72e720b8a553139b5293a31e",
+            "size": 669112,
+            "source": "upload"
+          },
+          {
+            "id": "67000c315451",
+            "name": "hdskins-6.15.1+1.21.1",
+            "file": "hdskins-6.15.1+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hdskins-6.15.1%2B1.21.1.jar",
+            "sha1": "f25c5b1e9fb62516114fd4b140c4e3c33d765fd5",
+            "size": 1500373,
+            "source": "upload"
+          },
+          {
+            "id": "d9d98ccd2d17",
+            "name": "hotwire-0.9.5.1-beta+mc1.21.1-1.21.11",
+            "file": "hotwire-0.9.5.1-beta+mc1.21.1-1.21.11.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hotwire-0.9.5.1-beta%2Bmc1.21.1-1.21.11.jar",
+            "sha1": "218ccfc68643ad1351fd514850eb1afc5dc78cfb",
+            "size": 3886685,
+            "source": "upload"
+          },
+          {
+            "id": "d54622f5de56",
+            "name": "hotwire-0.9.5.5-beta+mc1.21.1-1.21.11",
+            "file": "hotwire-0.9.5.5-beta+mc1.21.1-1.21.11.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/hotwire-0.9.5.5-beta%2Bmc1.21.1-1.21.11.jar",
+            "sha1": "7794c6d5366ee67739fef11e9ae34edaa3b1f378",
+            "size": 4154538,
+            "source": "upload"
+          },
+          {
+            "id": "e98d19c685b5",
+            "name": "immersive_paintings-fabric-1.21.1-0.8.1",
+            "file": "immersive_paintings-fabric-1.21.1-0.8.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersive_paintings-fabric-1.21.1-0.8.1.jar",
+            "sha1": "9b703bfb4da48d9826388adee23866c8132c593c",
+            "size": 5563247,
+            "source": "upload"
+          },
+          {
+            "id": "9e1c2dcf0ff5",
+            "name": "immersivedamageindicators-fabric-1.0.0-1.21.1",
+            "file": "immersivedamageindicators-fabric-1.0.0-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersivedamageindicators-fabric-1.0.0-1.21.1.jar",
+            "sha1": "fe8a44969cfb82f80c9c5f65b35aeaa4e0277429",
+            "size": 915260,
+            "source": "upload"
+          },
+          {
+            "id": "f2d73481e923",
+            "name": "immersivemessages-fabric-1.0.18-1.21.1",
+            "file": "immersivemessages-fabric-1.0.18-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/immersivemessages-fabric-1.0.18-1.21.1.jar",
+            "sha1": "52d3f869f5ab4836485d9df4a25319d750522ef9",
+            "size": 1946502,
+            "source": "upload"
+          },
+          {
+            "id": "2b8094b66483",
+            "name": "INVTOOLS - Inventory Rollback",
+            "file": "invtools-fabric-1.21.1-3.0.jar",
+            "url": "https://cdn.modrinth.com/data/b5wMvsjj/versions/kPP37JRX/invtools-fabric-1.21.1-3.0.jar",
+            "sha1": "531449c980846261cd9d12284587fdedf3f95f15",
+            "size": 301327,
+            "projectId": "b5wMvsjj",
+            "source": "modrinth",
+            "version": "3.0",
+            "icon": "https://cdn.modrinth.com/data/b5wMvsjj/68405dcd1cebfffca3005f9a8677b211a46c7cca_96.webp"
+          },
+          {
+            "id": "97667bacae01",
+            "name": "jei-1.21.1-fabric-19.71.0.470",
+            "file": "jei-1.21.1-fabric-19.71.0.470.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/jei-1.21.1-fabric-19.71.0.470.jar",
+            "sha1": "ca95c54ddabdff976b5db868f47585f33e1448fc",
+            "size": 7117046,
+            "source": "upload"
+          },
+          {
+            "id": "8052171b9959",
+            "name": "litematica-fabric-1.21-0.19.61",
+            "file": "litematica-fabric-1.21-0.19.61.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/litematica-fabric-1.21-0.19.61.jar",
+            "sha1": "efce2dd7118b1e61c8aa461bd8cc9902907dd863",
+            "size": 1642590,
+            "source": "upload"
+          },
+          {
+            "id": "db379646e403",
+            "name": "malilib-fabric-1.21-0.21.10",
+            "file": "malilib-fabric-1.21-0.21.10.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/malilib-fabric-1.21-0.21.10.jar",
+            "sha1": "e2699ef71618c54fc03c6c8b28e336603596dcef",
+            "size": 1411200,
+            "source": "upload"
+          },
+          {
+            "id": "fe2a84c93d0d",
+            "name": "menumobsx-1.1.0",
+            "file": "menumobsx-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/menumobsx-1.1.0.jar",
+            "sha1": "b575e5cfc7baa704d7d971b556635d017ffb6ec8",
+            "size": 205511,
+            "source": "upload"
+          },
+          {
+            "id": "0293a84e8df3",
+            "name": "mezz_config-1.21.1-fabric-0.7.1",
+            "file": "mezz_config-1.21.1-fabric-0.7.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+            "sha1": "7a3b3633f06eba82842fa0adb42c7cf5af7b3c81",
+            "size": 395153,
+            "source": "upload"
+          },
+          {
+            "id": "6c553f93306a",
+            "name": "minsafioskin-0.3.0",
+            "file": "minsafioskin-0.3.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/minsafioskin-0.3.0.jar",
+            "sha1": "46df8b73ebeb4c937efa571cbe3299314eb6fbe1",
+            "size": 264352,
+            "source": "upload"
+          },
+          {
+            "id": "3bbffac9f3ad",
+            "name": "mundo-pruebas-1.2.0",
+            "file": "mundo-pruebas-1.2.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/mundo-pruebas-1.2.0.jar",
+            "sha1": "8a08d8b0368b4722b0a0f3ab153ebb11923cee52",
+            "size": 144685,
+            "source": "upload"
+          },
+          {
+            "id": "cb40fcf7eb8d",
+            "name": "phoracalditosafio-1.97.0",
+            "file": "phoracalditosafio-1.97.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phoracalditosafio-1.97.0.jar",
+            "sha1": "41fa95714efd2bda39e5f4db0ab862c398c6079b",
+            "size": 16162651,
+            "source": "upload"
+          },
+          {
+            "id": "7e76152f12b7",
+            "name": "pickupnotifications-1.7.2-caldo",
+            "file": "pickupnotifications-1.7.2-caldo.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/pickupnotifications-1.7.2-caldo.jar",
+            "sha1": "d3e2c46b9fb615f3ef48d6bd50538b5cc19b518f",
+            "size": 1069124,
+            "source": "upload"
+          },
+          {
+            "id": "61c542633b3d",
+            "name": "qiuicalditosafio-1.3.28+1.21.1",
+            "file": "qiuicalditosafio-1.3.28+1.21.1.jar",
+            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/qiuicalditosafio-1.3.28%2B1.21.1.jar",
+            "sha1": "fa82d1e0b6e24e5d8cebaace373ebc4a1cfc13c7",
+            "size": 26637281,
+            "source": "upload"
+          },
+          {
+            "id": "dc61bb0069e6",
+            "name": "quiucalditoarmaduras-1.0.4-1.21.1",
+            "file": "quiucalditoarmaduras-1.0.4-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditoarmaduras-1.0.4-1.21.1.jar",
+            "sha1": "47d38cad3dc4c1207efd8526aa3ad46c6da49e7e",
+            "size": 58714,
+            "source": "upload"
+          },
+          {
+            "id": "7681956624f0",
+            "name": "sit-1.21-28",
+            "file": "sit-1.21-28.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/sit-1.21-28.jar",
+            "sha1": "2a2ff799aad6899e08d2ccfd366ee0737298fcce",
+            "size": 64552,
+            "source": "upload"
+          },
+          {
+            "id": "9e85562535cc",
+            "name": "skinrestorer-2.11.1+1.21-fabric",
+            "file": "skinrestorer-2.11.1+1.21-fabric.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/skinrestorer-2.11.1%2B1.21-fabric.jar",
+            "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72",
+            "size": 291538,
+            "source": "upload"
+          },
+          {
+            "id": "6c40d380eeb5",
+            "name": "talking-heads-1.1.4+1.21.1+fabric",
+            "file": "talking-heads-1.1.4+1.21.1+fabric.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/talking-heads-1.1.4%2B1.21.1%2Bfabric.jar",
+            "sha1": "ff94889d01ea60f0545f2ffca0ae9a5e88bd2471",
+            "size": 283269,
+            "source": "upload"
+          },
+          {
+            "id": "63b739e81714",
+            "name": "trashslot-fabric-1.21.1-21.1.11",
+            "file": "trashslot-fabric-1.21.1-21.1.11.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/trashslot-fabric-1.21.1-21.1.11.jar",
+            "sha1": "1e58a95ebfd9c2078fcba4100f1afa80512c9f94",
+            "size": 78842,
+            "source": "upload"
+          },
+          {
+            "id": "6068406c6003",
+            "name": "txnilib-fabric-1.0.24-1.21.1",
+            "file": "txnilib-fabric-1.0.24-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/txnilib-fabric-1.0.24-1.21.1.jar",
+            "sha1": "95bd43012b414ce13efaba4b2fbd73dcd8951775",
+            "size": 1303092,
+            "source": "upload"
+          },
+          {
+            "id": "d35bcd571fc0",
+            "name": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1",
+            "file": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+            "sha1": "32dc4c6e5271cc0baeb7114863d3e7012f9ce570",
+            "size": 574762,
+            "source": "upload"
+          },
+          {
+            "id": "22b8a24d46b3",
+            "name": "watermedia_binaries-3.0.1",
+            "file": "watermedia_binaries-3.0.1.jar",
+            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/watermedia_binaries-3.0.1.jar",
+            "sha1": "f9b55e50abeb36eea847a3cb448637d621cd9979",
+            "size": 152313121,
+            "source": "upload"
+          },
+          {
+            "id": "b1c3a520f424",
+            "name": "watermedia-3.0.2",
+            "file": "watermedia-3.0.2.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/watermedia-3.0.2.jar",
+            "sha1": "e3da77caf5aec816cefc827683e3edcabda9d2aa",
+            "size": 3390417,
+            "source": "upload"
+          },
+          {
+            "id": "a017fb98cfb6",
+            "name": "worldedit-mod-7.3.8",
+            "file": "worldedit-mod-7.3.8.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/worldedit-mod-7.3.8.jar",
+            "sha1": "924fe181a29bd66be6783f6d589968ab0ee02250",
+            "size": 6222854,
+            "source": "upload"
+          }
+        ],
+        "files": [],
+        "sig": "VJ+NivJWrAcX9xdC6SM+tT1dMxn5vRxtQSbgqMHIGG6VRFaHd2HFlD6eGDIY/C9ufWZoLEfB3ZDvhdY4bJE0AQ=="
+      }
+    },
+    {
+      "id": "imxi1g3b9",
+      "name": "Bingo",
+      "noServer": true,
+      "description": "",
+      "icon": "⚔️",
+      "image": "",
+      "color": "",
+      "visible": true,
+      "host": "",
+      "port": 25565,
+      "mcVersion": "26.3",
+      "fallbackVersion": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "latest",
+      "authMode": "microsoft",
+      "ramMB": 4096,
+      "skins": false,
+      "menu": false,
+      "mods": [
+        {
+          "id": "5d7e6819b90e",
+          "addedAt": "2026-12-10T21:06:31.632Z",
+          "name": "draftout-1.19.0",
+          "file": "draftout-1.19.0.jar",
+          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/LKdRdzgh/draftout-1.19.0.jar",
+          "sha1": "a794f9d6119c060c500d9e4420271554c288b20b",
+          "size": 7233251,
+          "source": "url"
+        }
+      ],
+      "files": [],
+      "approved": {
+        "at": "2026-12-20T18:26:20.135Z",
+        "by": "Kylvnn",
+        "keyId": "39918501a45bdd03",
+        "server": {
+          "host": "",
+          "port": 25565,
+          "noServer": true
+        },
+        "mods": [
+          {
+            "id": "5d7e6819b90e",
+            "name": "draftout-1.19.0",
+            "file": "draftout-1.19.0.jar",
+            "url": "https://cdn.modrinth.com/data/wNlielYC/versions/LKdRdzgh/draftout-1.19.0.jar",
+            "sha1": "a794f9d6119c060c500d9e4420271554c288b20b",
+            "size": 7233251,
+            "source": "url"
+          }
+        ],
+        "files": [],
+        "sig": "AnZtTYhCPgty1SAFBBLgBn+G5AAOWVH4EXJMHj5px8E34ndfBxd7xiyrrMrRxNoZN0eCShe/QfgUOdpbtb3NAw=="
+      }
+    },
+    {
+      "id": "imxi5wb58",
+      "name": "Lucky Blocks Caldito",
+      "noServer": false,
+      "description": "",
+      "icon": "❔",
+      "image": "",
+      "color": "",
+      "visible": true,
+      "host": "caldito­lucky-blocks.mcsh.gg",
+      "port": 25565,
+      "mcVersion": "auto",
+      "fallbackVersion": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "latest",
+      "authMode": "offline",
+      "ramMB": 4096,
+      "skins": true,
+      "menu": false,
+      "mods": [
+        {
+          "id": "84df493d8f05",
+          "addedAt": "2026-12-10T23:17:32.104Z",
+          "name": "caldito-lucky-1.0.0",
+          "file": "caldito-lucky-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-lucky-1.0.0.jar",
+          "sha1": "aac3c5d5f83445c2f4d466c944a89519bf86d51f",
+          "size": 277304,
+          "source": "upload"
+        },
+        {
+          "id": "03048374cf3f",
+          "addedAt": "2026-12-10T23:17:32.104Z",
+          "name": "fabric-api-0.116.19-1.21.1",
+          "file": "fabric-api-0.116.19-1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-api-0.116.19-1.21.1.jar",
+          "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+          "size": 2453994,
+          "source": "upload"
+        }
+      ],
+      "files": [],
+      "approved": {
+        "at": "2026-12-20T18:26:20.135Z",
+        "by": "Kylvnn",
+        "keyId": "39918501a45bdd03",
+        "server": {
+          "host": "calditolucky-blocks.mcsh.gg",
+          "port": 25565,
+          "noServer": false
+        },
+        "mods": [
+          {
+            "id": "84df493d8f05",
+            "name": "caldito-lucky-1.0.0",
+            "file": "caldito-lucky-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-lucky-1.0.0.jar",
+            "sha1": "aac3c5d5f83445c2f4d466c944a89519bf86d51f",
+            "size": 277304,
+            "source": "upload"
+          },
+          {
+            "id": "03048374cf3f",
+            "name": "fabric-api-0.116.19-1.21.1",
+            "file": "fabric-api-0.116.19-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/fabric-api-0.116.19-1.21.1.jar",
+            "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+            "size": 2453994,
+            "source": "upload"
+          }
+        ],
+        "files": [],
+        "sig": "VL3mQjWEUQABDnE0ooOBSNamW8jRAjCjDcYoLSWXcxL9AiuDz7WbDzVEzBvfbGG2p5UUsxNX1s3tzkIC+4CIDQ=="
+      }
+    }
+  ],
+  "capes": [
+    {
+      "id": "c-1797885202732",
+      "name": "caldito_nocturno",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAACDklEQVR4Xu2XvUoDQRSFzw4RbmExhVhYiFjIYiFiuU0gFoIWKXwVH8NXSWEjpFCwSW0lwSKEFFYWU16wUM6dWbFQGW10YD6Y7Gb3JMyduX/TAMD+3s5rgMAD0CAQAYIoRAEIH/KqEAiC8ouH8KHdKiQI7Pc+gKrF47zh/5aAo/G5E1UoPBeEi8Erl0Q9ggdE+FZsUXZ/8J9/jYN6cCyvNhACTdC4y+nedpqENHK1heBAY1XRDp8hYltpU2dATKYzqMYlUBEbudpScBbodF8OVUym1/B0cc8tt1cQFXP93v1ztKXgYpajgdFIohbKgvPxyDxifrfOiLCRqy2FZmuztSRI77c4ZxQoMJne4vzk1EpAED6LuYAhkaNdrJZFVAKXHADzq40YCsn45Asp7ns/iWUxR1sKzquVcrTj51jWrPgDZ8POvIAZkKGh8DZytaUwCLSIpoeY7W+mMxwPu9QWWWeU+qCYIKjP1ZaAswA349ncpCxoF8XZeBQTIj96V8nVFkKztX0YkyAUs8u1T6fdXbxYG2wekKl9WN0XkQSb3bQA88fbb/dsZ6+LoQLJ0j6tyjgPvDdChwdHXy5Auz0yw80LRLO0pTB4b/V5JvgGnvcsMyhPhHnaEnDMexzeK9pPvKA96Kz2WzL8gbYUBv1E+3N+y1j/cM5nS9yf83+jrVQqlUqlUqlUKpVKpfLveANOBibkjjRa5QAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "c-1797885226211",
+      "name": "caldo_de_gallina",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAACMUlEQVR4Xu2YMWtUQRDH/+/x5IYQuUUEwyFYWdpLipQWFtcpYhmwMF0aa79BCkFLQeGK5BPYiKY4NK2fIBDkBJEVg4ycoPxn9j0jilkrWdzfcbdv9/3v2JndmZ13DQAsdi9/UwAigLUaoFCIKlQAfgRv0pj1oKrgHRW2/KINY+3mm4bdEmhpfO5ERd0JikhPwLxiltNwd4gqEJ9cyf7Nf03LtfP1EyCKrSgk2m7AfAl5vsTW8ci3h/yFthA6mkQubGz/NOWPBzvpDjBbbbjmBvW52hLooNzHwOH+I49zywGK8bVtaHzsI1z83h0a8rUF0A5ztAhgMAii7X/Gu8e6vdgy7n0bnKothbY3bOtoZIu9Mn2GyfSlzX8yfQ1NcW++iHSKZmlLoQspi88ufoFG75yZn/P5r9/yBZc45APqc7UlMJwCPMJ+R4jA5tEYliusPpA8bSF0THgkqkBSjC/XP/yYflA8hCL0Bz7P+VxtAbSe9z3Tb74f/zLlyLAQQQz+ztWWQrPoq7b5J4/362ehPPRpLHcHbaYTQgoR3svQrk3LKIe7oZRNvMUNL3EBrOgeLm3ctet3Bzs+mI5Icqq2ALrenvH9ezjcT0b2iFjRY3YnrzBP5GpLoOtLXEY/jfx8YtarVx9Y7+urO14EMBog2doS6BBPHH8KTPDUcz4NfrGH28cjzM7z6Evm9Bc52gJoFrv+6OrP/n9+zh8iI0Nb0n8ClUqlUqlUKpVKpVKp/Gd8BydwMwEk2QM1AAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "c-1797885664495",
+      "name": "fenix",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABACAYAAADS1n9/AAADTUlEQVR4Xu3bP2/UMBgGcCfyUaDDtVRIZaCAysDSgYGNhQ7M7CwsLB3gE7DAwsoNzCzs/QRlZWFCsKGiSqgg1HIRUEAgDj2+853jOGn+vB5on59k+ZI4Tys5dpy0l6iJcydXRvazhIervwsxL7YP1I1Lp6f7sf30Xl9tDLLpfr+NdffNbiLxe1GetpvTD0J6aTHo5uqs8322fVUbkpdIj/zYdn/ucCYQpKVHPv1feAEcc1pzQj3WUq0SdS3JlFvjc9sSyrL72ma6vxvJSq8mQ/V8a0W5NWaFUEEblKrjeKxDG1tL55KswsMaLoY1NVQ9pXIF+3AMHVt2HMfKxMqlbgJP62M6SXIFzq6/MzU6+orCTDBrU1esXGoneAFgtF4efTEvh2yBz1urpsabu/fJ4vQY2laNfitWLrWXolPA1m5nXcRFMFkP+Ox+tPE7326jjpFLcg59D4QVeEjZ/rpi5VIzpWsAOyss/903xR3JGNl2f52p34esGLnUXDJ6udbor4DZZtbop/RvlT8ZuOrmLjzm3wIk6dvrO7k8/56ds/ZEqc07lT8fC8ScybZ4LolIf+klE2RrCW5mjFySk8792TOj09aVXt9X/QfPKptgTYAsW0vnkqzKRSAdffrE3JLCOsDWVuU9O8C99yNrY7BnanDXGV1z1UGzRShV0710pHqnziilbK3U9x/7pWdlj8oXgfMmB2aZMM6XySVZqU5Hyi3o/KajFHDPx7l+nt2WyiVZOvTPm/607d8WCo96kwvAjPZDVhX+YyfYC65LLrWjMUJdy/0F00moXR+zYaGda2MwnJwTfq8UK5e6Sc0awCvnF/u5feh8/1Uw9rnn+efEyiVZWnd4EOxybpVYuVQUnAHc0bu9lwUXhVj04VhopNfZ1zaXZBXWAE35awgpsXIpL8Wqvay8/fQ1OPotzAJoU5UROtYll2R1ngEg1miNlUszpWuAVx++TUc/Hgv953f7zI5ZAG3r3PfRpmsuyUqx4g4VCx1//cK8KfYiQOdj231xU5bj7++aS7LM3wJC8D1+dPj4+/zFNjgPx2bf7a/3j0Wxcqmd0lfBEOv7/LFyiYiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIjq5/i+bpupVg488AAAAASUVORK5CYII="
+    },
+    {
+      "id": "c-1797885669901",
+      "name": "bosque",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABACAYAAADS1n9/AAACg0lEQVR4Xu3bT4vTQBzG8UzavYhSlRXsyT+Lsio9eHDxoIeCePYlKHgSfDueBH0nPehJBQ9ldUF09aRgEUUQ8eDKRNMmk8ymkzwDVr8fCOkOk2fTdDK/tGlN8seB9dFe/lhhbahIWfgynRptIqz+/DD0UvER+SnOQwxGfebH9m3GTKDU15/5WCV9I5/6sUo6DYDdnQfZcz21eUv6nGPlosocOrnV6ur/zfb9UtrpC7clx7cp9+vbJ7wbEEpNP01CF/dFsmxbaI7bf5lcaKX2GmCZZfZsa97PZ5kct09oLrTM4fNXWpWAV0/vlfbkzKU7kj1ryv384jElQCg1vV7SZjl7+e58N+zjNhl12zTlQsscvTiuzAAfJqPk+Hiq/U9JIsn99HzCDCCUXQMcObGW1eZ8Pby2XarVebtbv5vaY+RCa/45QP6BkO+Dobbt6lxopYPh7xm1uC7W5i7tMXKhtbgbWFA+2xd39ULbXaHb+/pDp34A9OtvDYe2VwZApFy0V/tKHxz8SL7P3mXrotB2V+j2vv7Q6fwtkJcPN3V7UxArF2W1A2D2+n3WK1/n6trP3dzx9nfFykV7nWcArLZ9B8DHR+Mozy5WLsJVBkBx2j92dRI0bRfLhq98WF1yoUUJ+M9VBsD6RvkL/fnfqvZc21xo7VsCfFO6reEhV/TFnFzd9svkQqtVCbA1PIZYufAzGzeu79mz0U7J7oWbgjqXn4hpZTOArx679drlXhf46ntTv9Bc6GQDwFfP3XrtcmeM/P29m+ebWZZtd3OhYwaj8q+C7cGOUYtVuZQArcoA+NsxALRavQvAv4MBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAr4RdKWCWsSEX7kQAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "c-1797885683071",
+      "name": "torii",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABACAYAAADS1n9/AAADTUlEQVR4Xu3cT0gUURwH8PfGWVEvXSSIQIIg7JAYFlhIfywN6lBmENUl25bw1lkIhK4dunnQbYOoCCrpUIFb9gdJpSyxQ0sQhZBevHTIS8TGT33r29k382ZnfgOB3w8ss+Ob95115u1v3q6MUqxpbuwuque6L3O3xc6Wi6amQKnUcql95lpT2bZt1+erzvu8OCGr7gRWpYPauvnYygD4NJsTu1v7rB2923r7/a35HSpD5x0oRA0WDIBkSL93vhK1AthEzS0sjaESMHLqHCn0B50YfZ2qgXcbta5v6+2XVC7wksWFheK+trSYnMkKWnLjzp1afI4KwEge3nrCOPkj4++HRefeDOPuVsXJffXzKQYAI6euxhHeB50g+tnx9isrS7UetK2pLYlc4CV7tp0sqwCP3w2J0/v7efciBFvu6I8nqACM5PntPb6XAN3d8XNl6xc677O8jGpz730bxQBgJC/t6A0cANn82cDdpbseRHo5UXNvfX2EAcDIqXcc4fewnSRC2wRlmNri5AIvlyZqcXFkmCSVC+ucOscR098nhb6k5zee9YY+TrQt9fHLUvkcucBLdjQ0FYebN4lM4ZdQyzguNzaIkaXl0pJw5k4sz2MOwMg91XxQZApvhFrSyQoyvfQnsJ1OPmWNrGUSyufKnfh4h/HXB7d+bQ6glhySyCScrxFWyWx7X9nHwNzcy9KxUe9aujyoUk4VgN7lhMo9Ueukr+WI8dhy5aancrgEMHJpYqbrb+1aWR2azVe1G9XPT1K5EI98eCBd8UXQzQ9532u23xyAqsDVPauDxw9H7pm3WVQARm6qli+NM0uXVC4IGgCV3wQPHDoqMq9fVMwBvPQ5APURIvjPCknlQnRurWEAmAx2l0/uBsfWJ4skbI5XUrkQTuhLgK0M29r92PrZ2iEeN5UK9ddgYdvO1u47ACz7t7VDPMY5gIlprqCztftXgOABGDUXwsElYINDBdjgQn8KsM3ybe1+bP1s7RCP3LWlI9ws8D+BW8R4ubY40/16uig3epKkcqE6qAAbnLUCKBy3eJsklQvhGCtAUieFIxdzAF6xLgFB9/PHgf8TAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4PUP+a9ol4Lp+k4AAAAASUVORK5CYII="
+    },
+    {
+      "id": "c-1797886109898",
+      "name": "fenix_borde_plata",
+      "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABACAYAAADS1n9/AAAC2ElEQVR4Xu3bvY7TQBSGYTsJ0sIKCiRqWigpkBBcBkUQFVdARZGKgmoLKq6AiivgGhASBXTQUiOB2ISQLMFGZxR7J54Z/82cAngfydo4O/72x+PjGdvJs72Pn7+U1evUTk5ejIpcLB7X2928fi0fFYJW9T/V7gApdlhqdAAdueaRr4GOkNbMF6dVAbRyMZ63A7z+8GZU4iI7P2f7aOVivIlsWh2Z8vXefJ6VZTlqkW3trErKXKTlVoBCaTKglYsobgcolTqAVi6imFOArSr/m+Vp79OA3TZEKxdxnA4gpXq7WmYP3740X03pblmkzY3nz87bhmjlIoqnAhR1oOkE61VWloVZ5HVzXXZ+RdqEK4BOLuK4FaBxrpZOcPZzbRZ5LTu8Wrd3vtF2ntfKRZTODjDIgA4wCANINU4HONtuzJFua66L5tFvKsN2E/xFtXIRx60AAXYncEp/BK1c9NO7A+Df5FwImuWz7NWdR+av9ZV+n09Pnpq3ZdsQrVzE8Q4CZ9l0cKrZpmMQqJKLKN7rALvsd++jX8iYQLbpug6gkYs4TAP/c967gdMiq8cBbWOB6twvpruOm0hFqZOLKMGbQZNfRb1Ug0Kb7Hy7TXWzJ6T6fupcxIm7HTzkCp1WW0RxK0BRZs0l3+wOqoAc/fKer22wAijlIk6vClBevODOCoYc0cLTPkkuovhnAbKz7KVBpn2y85x2XTeDNHIRxakAzlz++Ch4TaBt3t+klYs43ieC6ieAWna+uSF0fOQ+LRRiP1WUMhdRgtNAM207XXungLbmI+TBQaD9qHnCXMTpHAOU3384M4DqApBUgfzKpdbxQq1x/k+Wiyjtp4B92S6/rQ46gazbVwEPynufU0DKXETxfjj01u273tDJ1ctZ8XVZf6+5/v5d+0fKUuTy4dC0vDfw5/cfpP0pe1q5GI+PhwMAAAAAAAAAAAAAAAAAAAAAAAAAAADAX+EPuGakm/IpisIAAAAASUVORK5CYII="
+    }
+  ],
+  "skins": {
+    "repo": "",
+    "branch": "main"
+  },
+  "skinsSecret": null,
+  "playerKeyEnc": null,
+  "playerVault": {},
+  "update": {
+    "version": "3.2.40",
+    "minShell": null,
+    "notes": "Nuevo logo de CALDITOSAFIO (la ruleta) en el menú principal y en el de ajustes, en el mismo sitio y del mismo tamaño que el anterior, tanto en Full HD como en 4K.\n\nNueva opción en Seguridad → Archivos del equipo: «Mods del equipo solo mientras se juega». Al cerrar el juego, los mods que sube el equipo se quitan de la carpeta de cada jugador y se guardan cifrados en su PC (con su marca de agua); al pulsar Jugar se vuelven a poner en 1–3 segundos, sin descargarlos otra vez. Quien abra la carpeta con el juego cerrado no los encuentra. Necesita los archivos del equipo cifrados y solo afecta a los jugadores.\n\nLa transición al entrar al servidor de CALDITOSAFIO ahora pesa mucho menos sin cambiar nada de cómo se ve: el vapor se calcula en su propio hilo mientras el juego dibuja, solo donde puede verse (no en la parte de la pantalla que está transparente) y se sube directo a la pantalla (caldito-idiomas 1.7.9).\n\nAl entrar al servidor de CALDITOSAFIO la barra de carga ya no se queda a medias ni salta de golpe al mundo: llega al 100 %, empieza a hervir (tiembla, se pone rosada y le salen burbujas), el caldo se desborda con el mismo morado y degradado de la barra, sube por la pantalla soltando vapor y, cuando el vapor lo tapa todo, se abre desde el centro y aparece el mundo. Dura unos 3 segundos y se puede saltar con Esc (caldito-idiomas 1.7.8).\n\nCALDITOSAFIO: al cambiar de menú (volver del multijugador, entrar al servidor, salir…) ya no aparece la pantalla negra mientras se abre el vídeo del fondo: se ve el amanecer costero desenfocado y el vídeo aparece encima con un fundido (caldito-idiomas 1.7.7).\n\nVersión final de los arreglos del menú principal de la 3.2.35 (fondo nítido junto a las manos, sombra del jugador) con la lista correcta del vídeo 4K.\n\nMenú principal de CALDITOSAFIO: el fondo detrás de tu jugador ya no se ve borroso (el mar, el horizonte y el pasto siguen con su textura y se mueven con el vídeo), las piernas del jugador sentado bajan un poco para que no parezca",
+    "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/caldito-update-3.2.40.zip",
+    "size": 88188487,
+    "sha256": "5f9eaee9acb6f9a4a55ccb5d3abb7851a1a8ad762157d621ceef72c623e600e1",
+    "publishedAt": "2026-12-22T05:02:35.741Z",
+    "publishedBy": "Kylvnn",
+    "signature": "k8KlE8a7apZGcg6YVH/XQbooZD6V/RaD1kNlMNArdXioKocG5DYxw60yqHAaEizRSFvOP5GJbF3YdwGIx9gEBA==",
+    "keyId": "39918501a45bdd03"
+  },
+  "security": {
+    "ownerKey": {
+      "publicKey": "SRU4kH6f78t5m/XlKVe111rMlXfK1VE37CCCQZKkws0=",
+      "by": "Kylvnn",
+      "createdAt": "2026-12-20T18:26:20.122Z",
+      "devId": "d7e129d80cd9"
+    },
+    "policy": {
+      "protectMods": true,
+      "at": "2026-12-20T18:26:20.122Z",
+      "keyId": "39918501a45bdd03",
+      "sig": "4ixT7fJ8dc2K1PnDRWjzB2r6cFLT5cjrvjs5tCzAvh5UIGXoEJa73+OTipcavpUFStYxGRAR+RozDMVEGGhGCg=="
+    },
+    "autoModsSig": {
+      "customskinloader:1.21.1:fabric": {
+        "at": "2026-12-20T18:26:20.135Z",
+        "keyId": "39918501a45bdd03",
+        "sig": "7KSgo087QDqJy3lswBQVw+4YgSJaVEhADTRooOcdP1pEC54f57dP1Id8TBKwGKIQHVDlW6YLwApAAC7RKouxDQ=="
+      },
+      "fancymenu:1.21.1:fabric": {
+        "at": "2026-12-20T18:26:20.135Z",
+        "keyId": "39918501a45bdd03",
+        "sig": "lFA5g+PyAU/3XcWGk6fECpdsmBvhIUdVpQIiv/sLgU4N7Wx3YOhRif+CGF7bkNUVzxM+pOYxSzEvBewmiyQYCw=="
+      },
+      "drippy-loading-screen:1.21.1:fabric": {
+        "at": "2026-12-20T18:26:20.135Z",
+        "keyId": "39918501a45bdd03",
+        "sig": "tX/OOJAWS7pRezckSbKjNN5H29nEVKVKmOo6DVZclZX2zwm38fWyky1Eb7PMnOZIyTMVLYFcZ7lb9C9mMhTgBQ=="
+      },
+      "watermedia:1.21.1:fabric": {
+        "at": "2026-12-22T19:44:39.614Z",
+        "keyId": "39918501a45bdd03",
+        "sig": "+kVBIfQYudaK+zL2ixjIfdrAmlv/q7rRpqUO9QR3ZnD4+Ug2tIi8lXNk9ITB1Wz4m2xDcX55ogIGrS4P993lDg=="
+      }
+    },
+    "access": {
+      "v": 1,
+      "at": "2026-12-20T18:33:22.061Z",
+      "keyId": "39918501a45bdd03",
+      "owner": "d7e129d80cd9",
+      "players": [
+        {
+          "n": "Calderon",
+          "k": "4xrBdV0o5sF+LGiOc0HDizpxmd+MOYvZ3/dYCLcsShw=",
+          "i": "c93bd3ea34cd",
+          "t": "j"
+        },
+        {
+          "n": "Caldito_Studio",
+          "k": "IgkDzbpaP4hzSidohLJwjCkxpCMOQhoCAAjVUD+WUcc=",
+          "i": "founder",
+          "t": "d"
+        },
+        {
+          "n": "KoPYTaBy10",
+          "k": "ZbM94ehMd/nQpgHZoVJe2xHCDrvsLzp0uQGDGe35K7M=",
+          "i": "e31921390e3c",
+          "t": "d"
+        },
+        {
+          "n": "Kylvnn",
+          "k": "SRU4kH6f78t5m/XlKVe111rMlXfK1VE37CCCQZKkws0=",
+          "i": "d7e129d80cd9",
+          "t": "o"
+        },
+        {
+          "n": "Laguii07",
+          "k": "a98xLisCyTYfb4f8eefVUgNadxUXrngEyMIHsW6yN6M=",
+          "i": "728e257efd9e",
+          "t": "j"
+        },
+        {
+          "n": "LilGalact",
+          "k": "VRsqzuNRZW3iFIJ42qzskt0QhPm1m/h2KAiH00A7w/U=",
+          "i": "be17ce934d8e",
+          "t": "j"
+        },
+        {
+          "n": "Pepito",
+          "k": "uhvJU7/2QUGKZlvHyvZsAgKsONqXM5uxRE5KHjoq+PQ=",
+          "i": "8cf1adf80859",
+          "t": "j"
+        },
+        {
+          "n": "TH3Winter",
+          "k": "VrQEl0zoRaQ8g/N2iD3Y5czsRShouemIanuuD5vATD4=",
+          "i": "a002ed700f37",
+          "t": "d"
+        },
+        {
+          "n": "Tgoz12",
+          "k": "JjRk5Lp/KREHandtAI43pMTBMMXJaniLz22idSfaVEc=",
+          "i": "b38c3e296dd2",
+          "t": "j"
+        },
+        {
+          "n": "TwpGGx",
+          "k": "jejZk76KiOlG2nov+tqxpV81AX94cIuLCFVdzSZMyPc=",
+          "i": "577042234f5e",
+          "t": "j"
+        },
+        {
+          "n": "Unirak",
+          "k": "Y6ksiLriHGVkneZJdi67khKwXjQg4+MX/9TPzEozBmM=",
+          "i": "b7b29eb03954",
+          "t": "j"
+        },
+        {
+          "n": "hxwa",
+          "k": "KpajyWL5vDjADTyHxpzwyWQU1SQxze14FfI0k51Edjs=",
+          "i": "21b2ba72d263",
+          "t": "j"
+        },
+        {
+          "n": "imrot_67",
+          "k": "8dRIQCGTfRIya0SNeg2PUpOuyipyltvds+CWtzgJivg=",
+          "i": "501e238311aa",
+          "t": "j"
+        },
+        {
+          "n": "xMaxtergamer2223",
+          "k": "CApv5Ol62kob8nUYUbhL1dD9hDZ7qzgv2Jxaf7lK7D4=",
+          "i": "9c620f0e66c1",
+          "t": "j"
+        }
+      ],
+      "sig": "zlfDKT7GCGWK10aAE0Hjf5KX/IDx1NvKekUazQpkinNCNEkzUbXnAcy8KjnqgxoRPpxyo28N5lq3UeQQ4dyOBQ=="
+    },
+    "allow": {
+      "v": 1,
+      "at": "2026-12-22T19:38:57.598Z",
+      "keyId": "39918501a45bdd03",
+      "h": [
+        "05455eee6895b5b94bcb2d19d974b60da663192369a7ebde99485bc05e5af424",
+        "076852e51db1d57a996b59caed16a128bab12b51b4a98d3943b8eb80eaee4bae",
+        "0798d09d760759f8c3af94991973b4483df1265664592ec8582028058b6c8182",
+        "0957cfdf0000f7880d0a3821f90d1d4580bbb7a7ae3ab31216f122f67c8f2420",
+        "0c4ba4ddf7166cef974cda29538c9759ef427de653497d2d43212996d09c47de",
+        "0f0ab58dbec5466ecfdaf64b90836eacb5d7dfb2527a7ab962ddc9f5aca0a29f",
+        "0f8233a531155933b9706e8f8d25a9704e2ed5fcee0aa79d5cace27a52ec0d87",
+        "1558b83b5a82b311ad2df5859f1e3ee21aba550cf3877f905780901cc2106b25",
+        "1e9958d3ee235360e113ee12608ac5a099310ccd779da1b54a51ca5346f80ea3",
+        "25cdb99a8c572c08f1e71fa7682062a45bf6ebe76b71a1313947fe2296e3511a",
+        "2b3a4f1b2ad3da611d45575290fb3db1e36b5720bb8e61314220ba8dee805454",
+        "2ce252666ed3a466f7d2ec2d6eaefdcc493ab9f0a03d4f1677cf5347181e8df5",
+        "3133f5dd622783e11edf8902c18a5095143884372f7229a5705eeb0589c11093",
+        "322bfef519f4635625301dacc55e993d88524563be54f3718c342e661b89ed9b",
+        "35478b39e5a4a8e7416f96600c8604d775c3f982a970254c7538d29d5c5582e9",
+        "36bfec32ab08c41038a06bc80c14b24a3ff13c7e2aaaeb97aeff6f46781fb1ca",
+        "38a7f152fa582da9652df6b12994c45ac46ba64756c06da10bbbb3389b57ce10",
+        "38ebc4123725e65190530ab68577361f83688fbb4a56f6cb9c400607d4b10ec0",
+        "39391410f1670e38d9fd8857723b4f5bf5e36bc984a31b491651e2843649decf",
+        "3d80ec2e5939819b8f090ca5e183d2ceb12f3100ce87e5460c6a3640dfb74ded",
+        "3e149fe903ba2c153a0acf7a6298d2278fc410a7c4169db53e8d24f17d216340",
+        "406431c302d80d1ad83f5a9147ada62cca46f2c86eb7fc000963157ef68c5b1f",
+        "419df5c220b0a59fca9a1c10ee3410cb9527df166d0a9aa6b6406098e4367b47",
+        "4501e8d84b6e665e97c74ed9cc32859043d359773074257df6569d0527b13a20",
+        "45452c06197af162ebc0a03be9bf64c5b6f598a588535909a030588ea7cb47c4",
+        "48ed5e07d31547debcfe73a46eff9aa83aca5e34b5819606a54944d906add6c0",
+        "5756318f816499fb9918ea5a252f2ce6122a36c9af35c8551867499da6920c51",
+        "5783cd4dd287e4d534211f9b434fd81f32e705cf5113be7c447268c82d9312e4",
+        "5bfa5a1abe940ca214ad9ed4bc9e62d7fef964e8ecd83574bc3745adbe888ece",
+        "5c193657b06c253dc09374c53047134a1abfe8d85144d552e5741b97131de496",
+        "5fdfeb095b1f537e3f48ead18a64c8d184d8110ef8ed7c3bcbb73cc4c80182f5",
+        "650bbdfbb26a34da0cbe77db2da5ca26c5d9b245805602ce3d018d3145c5e85f",
+        "6affbb4e348eac211222d717214678c7c7fe2987fc59d371ec0eeb939b85ed43",
+        "6e610e0db4b89f23f6e5a38f3f3c5a92cd3b784d46fcd7ed149a3fce5f32f939",
+        "6e73fe6bf04c00b345c2fae25c4a6a3100eb18459cb0677202bcfa7097c014ad",
+        "71219f851542aef27535f20f1f877212de381b73f11ba3b40c29e4bbd1758ad9",
+        "7759c71804748882d5f65835fd638b7be7e3bdb4d64520f15dddeaec73741d71",
+        "784484f831f7c9e8b2e3036defd43338d21f754de49cc7d62b9bddff9260ffd9",
+        "7fcf0a54983d5da249e6a50747c3a83bbe3135f3ccf46064d73865470aedd52d",
+        "841fba4d93cafff9c4eac61b9f309630bdb6d0fa218576d69c261b6fb98c020b",
+        "873df6d93e447abbaaa398f40bd0e3dbae93919c7d75618043f694b40891eb42",
+        "8b04c2feaf1b69369c6338ea367e8c24d8cc1203ad9f3ad3948c19251012d29b",
+        "8bd17c20b8de91c362179eaa7549516cc1d3eaa79f362210c8c405fd380030d9",
+        "9391357f0784e0b98931bd39e171eb8464cebfb2aee959c2cb480e78615bb15a",
+        "94dba11788c19687e51b4e02c84aed66efd4d5968c475e1deeb146edfeaa9b25",
+        "98d2f7056522d411dc7bf9fd86236c6c111d1808b66aacab5c5cd7d2d8de3a1d",
+        "9cdc5b0e9c813ffbba439910c00bc6b36593dd21a8fa7f86dcb2cd1cfdea7ae5",
+        "9fc36a4b4eba4af40197e570d43f561485ac73dee72d29fb1b66cea9501062d9",
+        "9fdc96e0ac5e48f5a4a4dcece919d9924ea4a52f4a77f7fb61b81fb764ded393",
+        "a7b1ee7471066db7e7e690b8c5c9e8a578354f5d714d6aa9d83aef2a3c77a65a",
+        "a944d85944da3d043efd2f56099e0f7f55c49a78995d52971efdcf17d1a81645",
+        "a9d98fbc0a439dce87aeab8b444a4c7461a35cda74ad4d5d21de338aad59241a",
+        "abb102ab471fc2f6205f36ff50d0d5daf3d5ddae9753a7be891f75dbd4918ed1",
+        "b90479b0bc0e72c75abcbb9d5d8ac2bf99faee3fc329bacd1fffd210c7c610ae",
+        "c13bc1a2e613319590511f87bf413d8805ef416c9156f9638119be474777a5ce",
+        "c363a316fb469bee41ecd61c87e91a7be99ca9a563f2eb41a88bb1e5e6f5c517",
+        "c686d286b6f0492befddb8e66966e31c822aa90e290866b604220d41e924dd8a",
+        "d29d2de5dd271ac1197c3b4f41f8f0be742376bc558fc9b50e8c3835801b2ccc",
+        "d512312cb9d092be37ed3ef6775ae715641e2d5af580482752556c2668ab9adf",
+        "d7ed4648cd84997ab91009e22c4e6dc4bca30fde8f3f391b5511a825e1c91abb",
+        "d9f426e0a1d2b2da6bc731553e61545bf11efebf00a568ed00f2e044ee4c8666",
+        "dcda5377f16f4af0d5bf8106cd0847b818e8c354987f307f7fe25cac7ab5bce0",
+        "deefdfe915d5d770d932d5d799321d4036cc5115662e248fe33997ee1cd56b99",
+        "e14eb9b9c62271c5216e1217208859f9e0374a0227400890ad2d77096fd64b05",
+        "e1dba26f85e8878a9a9f960c4ea1e6819d663483db5708f5fb7925c59e2365ec",
+        "e9eb4926290a39d350668de3b315d6aeb51d646104a45b462435fb7ec2bbfcdc",
+        "f1f9f62e1ebfc9b728b14cda6558e91eaac7bcebfca18b83aa9c24ecf46446eb",
+        "f4df4fe9a3a9d2f4862a0ab6ec231da97e90dff07ffce3db6bb0851c00c43da0",
+        "f7f6bd86f29c4539eada11999c9ea29e7083ca7234d662df3862001d2352663e",
+        "f84a1c2a06f2713f065173d387bec67264395044f19a708d2a21586ad1681139",
+        "fb083a8d76ae7f09247e19479b2cecef3ecff91fca3ef8823ca5e0826750980f",
+        "fb371f6bfc68093e898789cf18183d45ac00c4bec22459f593803361115b9e9f",
+        "fb99d067cb16304097885e6323058f7cf3d8cf912eebacb02c7394b6f9b3677a",
+        "fcfecc2ab95c7d78de4b62d409a3b22661efb5401149fbffbe5a976dd3d75dce"
+      ],
+      "b": [
+        "1dcd2bf3c4b7b539de2eda0eb2ba6b67a19792f6308f1f846f40ff082b0d98fe",
+        "22dea13fd7424a659a5f38b245aadaad027c1380b73ba8bb5f2037a6798bd9e5",
+        "50d517859bcbeab9e30e133de722d5d46a7848cf85875920693404c027cbce78",
+        "5aa54bb34ddfb0ea7543e42319d357e730bc970c579ffd9e3e33ca3ea310223d",
+        "9851c27329cfefba4923f7637c2b7bba528b786d7bf0b79c0d746302ddd8b554",
+        "9fdc96e0ac5e48f5a4a4dcece919d9924ea4a52f4a77f7fb61b81fb764ded393",
+        "b0e6e8df992f814e6b9debc7ed14e2460ef4885e71edd425c6c5426392cf350d",
+        "c363a316fb469bee41ecd61c87e91a7be99ca9a563f2eb41a88bb1e5e6f5c517",
+        "c686d286b6f0492befddb8e66966e31c822aa90e290866b604220d41e924dd8a",
+        "dac161ce939ead0970a0222679d3f684799fb98fd81971d4ea0d433c1aacd0ff",
+        "f501499c65f25e9ff7fe6123cc05ee54234af209c7da7dffe04c906f6fd77716",
+        "f764c551602dacbe0db1183490d67a74888bcd7c8e5df251a06db1a10056ba27"
+      ],
+      "x": [
+        "advanced-xray",
+        "advanced_xray",
+        "advancedxray",
+        "archive_world_downloader",
+        "aristois",
+        "baritone",
+        "baritone-meteor",
+        "freecam",
+        "future",
+        "impact",
+        "inertia",
+        "liquidbounce",
+        "litematica",
+        "litematica-printer",
+        "meteor-client",
+        "rusherhack",
+        "schematica",
+        "simple-world-downloader",
+        "simple_world_downloader",
+        "thunderhack",
+        "warudo_downloader",
+        "wdl",
+        "world-downloader",
+        "world-viewer",
+        "world_downloader",
+        "worlddownloader",
+        "worldtools",
+        "worldviewer",
+        "wurst",
+        "xray",
+        "xray-fabric"
+      ],
+      "sig": "6DaQ+pF7tSoCJ0touCzF6S+3pheHh4nPHpeV572QYUWYVznKpwX7w1a+13aNvNPl+9d4bp0YotC1sMBGKznOBw=="
+    },
+    "backupAt": "2026-12-20T18:27:11.067Z",
+    "teamKeys": {
+      "e31921390e3c": [
+        {
+          "pub": "ml8Af6S4kjS0c3CBi4f93DP73Uy2wcKbpcBInPY/ebQ=",
+          "at": "2026-12-21T17:06:47.251Z"
+        }
+      ],
+      "a002ed700f37": [
+        {
+          "pub": "nT/zfvWz618QFQ7bzmRCYdF4Oc/9JGpODIJAUxGnrMs=",
+          "at": "2026-12-21T17:33:06.195Z"
+        }
+      ]
+    },
+    "delegates": {
+      "v": 1,
+      "at": "2026-12-21T18:52:15.362Z",
+      "keyId": "39918501a45bdd03",
+      "list": [
+        {
+          "id": "a002ed700f37",
+          "pub": "nT/zfvWz618QFQ7bzmRCYdF4Oc/9JGpODIJAUxGnrMs="
+        },
+        {
+          "id": "e31921390e3c",
+          "pub": "ml8Af6S4kjS0c3CBi4f93DP73Uy2wcKbpcBInPY/ebQ="
+        }
+      ],
+      "sig": "743fRym4cxDn3cFwe1spEoDGE9kmJwHyiZzi1Db9ZejEYW7kiDl9pxh4YNWNGxnd6RrBxD4iNmcSXLXwwf2CDw=="
+    },
+    "contentKeyEnc": {
+      "iv": "Ok1z3VCdKqsnC7Wq",
+      "tag": "gvnOXNbMd9F0VLIbqypPYw==",
+      "data": "GyQ/l1U+bjm1Qe/F474SeP1uoAYIKgw02FyEATobsp6o449BkvEOaSyU3GGDb6ItKCJIkA=="
+    },
+    "encryptAt": "2026-12-21T18:02:00.653Z",
+    "encryptBy": "Kylvnn",
+    "soloJugando": true,
+    "soloJugandoAt": "2026-12-22T20:55:45.201Z",
+    "soloJugandoBy": "Kylvnn"
+  },
+  "news": [
+    {
+      "id": "n-1795505248286",
+      "title": "¡Ya esta disponible la nueva version de launcher!",
+      "tag": "Anuncio",
+      "date": "2026-11-24",
+      "body": "Caldito Launcher 3.2.4\n\n- Nueva transición al abrir el launcher: la pantalla de carga se abre como dos puertas y el launcher entra en escena.\n- Menú de Ajustes renovado.\n- Los botones del menú principal se iluminan al pasar el ratón, sin recuadro alrededor.\n- Corregido el error \"Object has been destroyed\" al abrir el launcher con el juego abierto.",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "n-bienvenida",
+      "title": "¡Bienvenido al launcher de Caldito Studio!",
+      "date": "2026-11-19",
+      "tag": "Anuncio",
+      "body": "Desde aquí entras al servidor con un solo clic. El launcher descarga el juego, Java y los mods necesarios por ti.",
+      "image": "",
+      "url": ""
+    }
+  ],
+  "players": [
+    {
+      "id": "b38c3e296dd2",
+      "name": "Tgoz12",
+      "note": "",
+      "salt": "ca5cccf7694a4dcafcf19177c9cadac2",
+      "codeHash": "93888163f1721fed5b83a6d4e3219e61addda547ed16a034f45d7117168a0a9c",
+      "codeEnc": {
+        "iv": "siPESSXnPoViGF1D",
+        "tag": "NGmxfbg5USO83TLyUCcw/A==",
+        "data": "wB+zXlksshcZHRFrBsnQbrnEZ0lyt8F5Cg=="
+      },
+      "active": true,
+      "createdAt": "2026-11-20T06:18:01.280Z",
+      "gen": 3,
+      "vaultSalt": "9bcc29729e8b8cace5340b910994ca75",
+      "scheme": "r",
+      "marcaEnc": {
+        "iv": "gSCesuViwYfkroK6",
+        "tag": "2x9+5uwj1RQnC6K53pgu2Q==",
+        "data": "ONkNZsE8U8bT8LdrXaJE6pKy"
+      },
+      "cSalt": "e4651b29a5a05b57554d9fe8d07bba4e"
+    },
+    {
+      "id": "9c620f0e66c1",
+      "name": "xMaxtergamer2223",
+      "note": "",
+      "salt": "a93098d2f21821587c066126207d8028",
+      "gen": 1,
+      "codeHash": "78e91f5fa8ebf20ea0e9632762a11f65578195876e26a454a6311ba63309d51f",
+      "codeEnc": {
+        "iv": "Yv+21LfSfWROFVus",
+        "tag": "kg/pSB+hC3XwQ2Hn9slKgA==",
+        "data": "ybCUkjucUj3Zry64567XJBlYBWLzQSVtIg=="
+      },
+      "active": true,
+      "createdAt": "2026-11-21T04:57:57.367Z",
+      "scheme": "r",
+      "vaultSalt": "9b5b0090a2c5cc2829a1ad5fdd10fbaf",
+      "marcaEnc": {
+        "iv": "BbVZOzsfveKD0vU5",
+        "tag": "qSutxiTlo9bHf6s7wamnMw==",
+        "data": "H1L/nOIAnfRMSSxTLdaQQW5M"
+      },
+      "cSalt": "fc5d9d41b4c3672b07d18b14b9095e74"
+    },
+    {
+      "id": "501e238311aa",
+      "name": "imrot_67",
+      "note": "",
+      "salt": "af45006b1d437e34cbf8f0eab89b3c99",
+      "gen": 1,
+      "codeHash": "011a863f8bba06337a48d7b15fc8e04362aa5b0d39f767b87a8228248cc7f620",
+      "codeEnc": {
+        "iv": "9xBbx+qoxybtZM2G",
+        "tag": "A8IakVIcwFfbhQMmGz7Lag==",
+        "data": "A4I++NHaMx0FNloPnKag1c1IoWrCD87bfw=="
+      },
+      "active": true,
+      "createdAt": "2026-11-22T05:46:42.075Z",
+      "scheme": "r",
+      "vaultSalt": "b6f9d593dc6e32c8dc6bcf894bd1d2d2",
+      "marcaEnc": {
+        "iv": "J1snIUFcpzxaCsAS",
+        "tag": "+/fxbI94EoZ1CrSot9wGUA==",
+        "data": "kLem6VPoaiZqLqvBNACvz9uw"
+      },
+      "cSalt": "82f36cef8311e8ebb29ad5f1a6fcff7d"
+    },
+    {
+      "id": "b7b29eb03954",
+      "name": "Unirak",
+      "note": "",
+      "salt": "2c39120b607ead83a327b10a9697e4f7",
+      "gen": 1,
+      "codeHash": "1ced7fa434f5e1833acbc513d21abeb4fe3707c3d934a5a6ac3474cae8210f8c",
+      "codeEnc": {
+        "iv": "y3KsBBlYnrN5Idb/",
+        "tag": "KDEWF9fD56kzZA5StY42fw==",
+        "data": "4sG5iA8BPGA5kxO3TT3PNg7fj72MutQ66A=="
+      },
+      "active": true,
+      "createdAt": "2026-11-22T05:46:57.435Z",
+      "scheme": "r",
+      "vaultSalt": "738ec7cefc2a8f76e6205e246047eb9e",
+      "marcaEnc": {
+        "iv": "zWdDVjHogIgWCBJh",
+        "tag": "AA+JzlxaQZr85K5QROy1bQ==",
+        "data": "gyuj2cAoF5pVElHsbumYiQJl"
+      },
+      "cSalt": "596c41fcc2aa4d958871e10bca658a35"
+    },
+    {
+      "id": "21b2ba72d263",
+      "name": "hxwa",
+      "note": "",
+      "salt": "b031a8e7ba2c17b98d85df7f2076e584",
+      "gen": 1,
+      "codeHash": "af94feceb9ff1ac16e9977ccfad668c885e4aa7e62c7890ee7d82f936f79a94a",
+      "codeEnc": {
+        "iv": "HLF/Y+A+qvgP+suT",
+        "tag": "bBP8cLZ35gg15NgKGXjnoQ==",
+        "data": "ZDr78VwnYEKvUxxCH0S0/043S4r8zbkltA=="
+      },
+      "active": true,
+      "createdAt": "2026-11-23T23:42:11.179Z",
+      "scheme": "r",
+      "vaultSalt": "ad0bc8fe8f6803529f6df4e3664928ed",
+      "marcaEnc": {
+        "iv": "E4+YyG+pyrP2cUdQ",
+        "tag": "PrVYRhRxAubh+dUtcSF+SQ==",
+        "data": "cp83Q0kBhT/fv2JCrjQZPnF8"
+      },
+      "cSalt": "c74716d2507e30634cd9a8610772d591"
+    },
+    {
+      "id": "577042234f5e",
+      "name": "TwpGGx",
+      "note": "",
+      "salt": "130d45d8095eaf6804d0a8fa12a5fb06",
+      "gen": 1,
+      "codeHash": "3d93b7ddecefb336190da896e26f71d2a89819b437427dd46c53402ec6397a60",
+      "codeEnc": {
+        "iv": "77PSARj/xsdhMMdp",
+        "tag": "uHdtP+H6fTn96oX13C4RNA==",
+        "data": "8qphmaA8lfaHQK+PeP3A5C6zqjLjFFX3bw=="
+      },
+      "active": true,
+      "createdAt": "2026-11-26T18:28:11.986Z",
+      "scheme": "r",
+      "vaultSalt": "2ff28732c05398cdbde8cd8a3a68c722",
+      "marcaEnc": {
+        "iv": "3aXsk6XiMS9hu5k6",
+        "tag": "ajtac9v5TvqZUoaR5V65rA==",
+        "data": "+pTeNsfMov9m0/VUeX3wNbTx"
+      },
+      "cSalt": "a1f31d0f04d8065da19913d629e6445c"
+    },
+    {
+      "id": "8cf1adf80859",
+      "name": "Pepito",
+      "note": "",
+      "salt": "7eff0054f42f4558107c82a64b67dfc6",
+      "gen": 1,
+      "codeHash": "6eb2eb98aa2a6e2b5b6a3442c647382ee2ac7ac8a34d9bd5fd94ceb998e2c2bf",
+      "codeEnc": {
+        "iv": "R+lZ7HV99DEfLT9s",
+        "tag": "Arv26hnuRt0Lf/4ZzTqj7w==",
+        "data": "pkKBGufamykW7QR38hOZBikLagnbDf1tAQ=="
+      },
+      "active": true,
+      "createdAt": "2026-11-29T03:20:02.909Z",
+      "scheme": "r",
+      "vaultSalt": "346b15e914c49a837191ab6bcfbeb205",
+      "marcaEnc": {
+        "iv": "QckcqqcRRHABzFPu",
+        "tag": "cQBZi1gUFidagJK2LY2VDA==",
+        "data": "OgLUydNTArzgQ4yQ5nJ6cr3N"
+      },
+      "cSalt": "d9c7c3c1960478308b496fe163c3ca31"
+    },
+    {
+      "id": "c93bd3ea34cd",
+      "name": "Calderon",
+      "note": "",
+      "salt": "056622e3d4fc57fc2d6160646375ca4a",
+      "gen": 1,
+      "codeHash": "6fa30d31cc007ab67fa6a84c870ef3e6ab9fb888ad8f65e0bc4ac8452e0dc9f0",
+      "codeEnc": {
+        "iv": "VdnQXZKJZOSX2JdS",
+        "tag": "9eY6bNkx890nys7lvjq1PQ==",
+        "data": "uTgWJ4K8Wd/Zu2znFxIqOGCFz1VUDP8ZfQ=="
+      },
+      "active": true,
+      "createdAt": "2026-12-01T03:34:39.146Z",
+      "scheme": "r",
+      "vaultSalt": "4fd176719392ec08bfb97ed497192ed3",
+      "marcaEnc": {
+        "iv": "o/AEOxgTnFKkAYhF",
+        "tag": "KD5nErV5K/kTCdS7E4zNNg==",
+        "data": "VNY1dQEJduBEnoxTuh1NixU8"
+      },
+      "cSalt": "c795cb33662f6aba83084348353c4af3"
+    },
+    {
+      "id": "be17ce934d8e",
+      "name": "LilGalact",
+      "note": "",
+      "salt": "0a60b8980d87cd1f82b3ee20f7414051",
+      "gen": 1,
+      "codeHash": "5f193a74a3cb08b34bb1cdfecc7e222d88f659f68fef410487172bfd1098db49",
+      "codeEnc": {
+        "iv": "KgRa0Adh72M3O8Hf",
+        "tag": "ln7Hg/ZCEFvORzfheM1CbA==",
+        "data": "3p5lbd29FqZxgIfkEcUSQUAlMshPCEjawQ=="
+      },
+      "active": true,
+      "createdAt": "2026-12-01T04:20:02.152Z",
+      "scheme": "r",
+      "vaultSalt": "4fa866ec8e845c898e5c8693b2794696",
+      "marcaEnc": {
+        "iv": "2hCu9Ocn01r3si5c",
+        "tag": "E7jlhIZT2lG+jrzbK21VYw==",
+        "data": "bKLFuYLXD1LHSsUClBLlpDc0"
+      },
+      "cSalt": "d762facacfb4699fb1bdee2916640bb9"
+    },
+    {
+      "id": "728e257efd9e",
+      "name": "Laguii07",
+      "note": "",
+      "salt": "f37fca1c9dec6c18b467111201a18ff9",
+      "gen": 1,
+      "codeHash": "e80fbd49b14eed178c96e0338bb8384f2b3f836d01ca6df797ec6ba77c6e2492",
+      "codeEnc": {
+        "iv": "HAuNhvZNQmeW02L1",
+        "tag": "MZeph6aLo3N24JzMPSoGxQ==",
+        "data": "BwCvZvZpEri5FsDvSd3AFh6Vf3yYLwIbgg=="
+      },
+      "active": true,
+      "createdAt": "2026-12-02T18:34:26.842Z",
+      "scheme": "r",
+      "vaultSalt": "4624c8dd8d7cee407241acf20c60b36e",
+      "marcaEnc": {
+        "iv": "wp46PQ/yzg+UO+Mo",
+        "tag": "nYbAFP8FpxtgIYHDrLST+A==",
+        "data": "b4rQaBMUg6o7I7pzGz/cW0wD"
+      },
+      "cSalt": "6963bc6fc0824641fc53f844a12f9847"
+    }
+  ],
+  "devs": [
+    {
+      "id": "founder",
+      "name": "Caldito Studio",
+      "salt": "7c6cc2fea68745db2272065fc2faa907",
+      "vaultSalt": "3e45fef278b088c0c83c3768ec58f730",
+      "codeHash": "be4bf80ccdf75ffd35b1d57e13c9358a439b1e5bebc2a6bc26601b4032a5b957",
+      "codeEnc": {
+        "iv": "8VzxPPuWxYdGel8k",
+        "tag": "DxnZVCIRb68FfErQaq0XUw==",
+        "data": "nPV0EcKxZoVJX1u4ykUH1sIzK0/9wF1OZhkZjJDqyKnrL/xZ"
+      },
+      "createdAt": "2026-11-20T03:56:00.196Z",
+      "founder": true,
+      "role": "dev"
+    },
+    {
+      "id": "d7e129d80cd9",
+      "name": "Kylvnn",
+      "role": "dev",
+      "salt": "81718bfe43b2e5370ddefb70c0eda4e4",
+      "vaultSalt": "93f16b917a5709809f238b8da9cc7dab",
+      "codeHash": "de4f321adb2aebb1a7d4933e9f2811010d690233d16b75fde466a046383ec5f1",
+      "codeEnc": {
+        "iv": "Czwk0+8TD/BPXmFX",
+        "tag": "2uVOaZVwnArSGAneWbiT3w==",
+        "data": "n3g/+83GGUm14Zf2wskEcg+ukY7ywsCyxHaKZcjJyagKeKMP"
+      },
+      "createdAt": "2026-11-20T05:19:55.941Z"
+    },
+    {
+      "id": "a002ed700f37",
+      "name": "TH3Winter",
+      "role": "dev",
+      "salt": "c1d8d164a905779152fe2eeaa2f2d240",
+      "vaultSalt": "b6d35307e7099ade5e3e1d004a801bb7",
+      "codeHash": "e95de0f58ad23593ac82d04f8dacc6a7d8cde7f78708f65658af45b8391e5f05",
+      "codeEnc": {
+        "iv": "kZTXpaQhB1Hv06hM",
+        "tag": "OQKQIL2CJ6L8DJzTVH0bBw==",
+        "data": "RvI6uvIq+rBvlmvrN5D2ZHRxgJllcg2rAwHR+cc8cokQCSqeZl9OqXO52caAQxzht5ry3yDwuJMZWRyZxAmspVMRouYdHPTAdoX6BcK5RW8ZX+ri7kQlgBl4nBd4+n3ew0JN1tWv6oIu6rgKpun5QHc7oL5Vf+shhK1fPA=="
+      },
+      "createdAt": "2026-11-20T06:31:15.645Z",
+      "gen": 0
+    },
+    {
+      "id": "e31921390e3c",
+      "name": "KoPYTaBy10",
+      "role": "dev",
+      "salt": "dbb4ea9c8b065426b7553e7a7cdc72fd",
+      "vaultSalt": "a7902a10c563bc0fb571e524daeac9d8",
+      "codeHash": "4c287e7073e03dc53718ba65977b1a6dbb9cb338d9b37cada8e4ae1ef9f54246",
+      "codeEnc": {
+        "iv": "WZ5uxhkI0YeHxwrh",
+        "tag": "nm1EUc9rDFmPyjnwfGgdlA==",
+        "data": "GrhjG8XuyZ7RI0gnHb2mPxc1LS0lCRAoLUdOP5icuq06LSp86/Xp/3yG4FQXolhqHKoa31SMA1saDUs9nfMZXSxEn6Mw4eXzw8hkfhOaLLj2A6+c0lxkwZNOQVD4J/7fjgaA5ZSDEaexl5FgStUtRe/+A30KBNrpJm0xces="
+      },
+      "createdAt": "2026-11-20T06:55:38.618Z",
+      "gen": 0
+    }
+  ],
+  "vault": {
+    "founder": {
+      "iv": "8abt7TIgcma3i6O2",
+      "tag": "XxrpASb1uG4tUO8FcM6F5Q==",
+      "data": "rkMuReI4MSrxu6fNULo1EmGsrjxE0Z21Gvd4PLYHdJC2IgZ+fqxcr1OU5GkvrCSjMJt8S4U0T054"
+    },
+    "d7e129d80cd9": {
+      "iv": "pjCHTw+qeeqhLSM8",
+      "tag": "e9Szbyv/KgO0w6sHAARULQ==",
+      "data": "Hl4h+Aux7Oj7U9yNATaxuknII4aevz+f3pyPCR6WoI/cnay3chT4x0kUs4OcLaKUONb9H7TCDSxT"
+    },
+    "a002ed700f37": {
+      "iv": "C/RWW3Ky2VyoCIq3",
+      "tag": "TxE0x/mxuhtv8m7iAy8iLQ==",
+      "data": "SHNzfd0JKytupjjTE1HEuJ9pLq0bKxzFF2U1z95YXTPK8rYpL+KKFDle9XDVg2Q9nlfLt4/9OARr"
+    },
+    "e31921390e3c": {
+      "iv": "FWOCLrWoR70k3wAl",
+      "tag": "sEcY0sc7Vb+FHO3lxezAIQ==",
+      "data": "vvrYq1Ek0ggPcHQEe1AaHanZowPuycEXZfU6lBADvK7kH/uaLRXlMSagK9iWCf/FQn7xx14ELMzl"
+    }
+  },
+  "secrets": {
+    "iv": "4B5lwdsnDFkuRNwm",
+    "tag": "vb0vZFykIMaqNAJKgJ3eig==",
+    "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
+  },
+  "updatedAt": "2026-12-22T20:55:45.201Z",
+  "updatedBy": "Kylvnn",
+  "autoMods": {
+    "customskinloader:1.21.1:fabric": [
+      {
+        "name": "CustomSkinLoader",
+        "file": "CustomSkinLoader_Universal-15.2.jar",
+        "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar",
+        "sha1": "3f9da8a0969866b264eab3519638e4a31c1e6c6f",
+        "size": 224975,
+        "source": "modrinth",
+        "projectId": "customskinloader",
+        "versionId": "MIqTJrm5",
+        "version": "15.2-Universal",
+        "icon": "https://cdn.modrinth.com/data/idMHQ4n2/icon.png",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/CustomSkinLoader_Universal-15.2.jar"
+      }
+    ],
+    "fancymenu:1.21.1:fabric": [
+      {
+        "name": "FancyMenu",
+        "file": "fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "sha1": "6a552809f1ee0341775dbfbc7116100358d17e96",
+        "size": 38594875,
+        "source": "modrinth",
+        "projectId": "fancymenu",
+        "versionId": "TigJYIK4",
+        "version": "3.11.2-1.21.1-fabric",
+        "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
+        "mirror": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/fancymenu_fabric_3.11.2_MC_1.21.1.jar"
+      },
+      {
+        "name": "Fabric API",
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "size": 2453994,
+        "source": "modrinth",
+        "projectId": "P7dR8mSH",
+        "versionId": "xAFIszFy",
+        "version": "0.116.19+1.21.1",
+        "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/fabric-api-0.116.19%2B1.21.1.jar"
+      },
+      {
+        "name": "Konkrete",
+        "file": "konkrete_fabric_1.9.9_MC_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+        "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
+        "size": 786695,
+        "source": "modrinth",
+        "projectId": "J81TRJWm",
+        "versionId": "Qvrc7DuG",
+        "version": "1.9.9-1.21-fabric",
+        "icon": "https://cdn.modrinth.com/data/J81TRJWm/f27c753fd9ec7944b49f4fe2d7cfd32527340183_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/konkrete_fabric_1.9.9_MC_1.21.jar"
+      },
+      {
+        "name": "Melody",
+        "file": "melody_fabric_1.0.10_MC_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+        "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+        "size": 188035,
+        "source": "modrinth",
+        "projectId": "CVT4pFB2",
+        "versionId": "OqxSeb4n",
+        "version": "1.0.10-1.21-fabric",
+        "icon": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/melody_fabric_1.0.10_MC_1.21.jar"
+      }
+    ],
+    "drippy-loading-screen:1.21.1:fabric": [
+      {
+        "name": "Drippy Loading Screen",
+        "file": "drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+        "sha1": "7d4f30e64f9a9b05c1203c3489d601f31b299c3c",
+        "size": 402636,
+        "source": "modrinth",
+        "projectId": "drippy-loading-screen",
+        "versionId": "IzxVm7Sl",
+        "version": "3.2.1-1.21.1-fabric",
+        "icon": "https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+      },
+      {
+        "name": "FancyMenu",
+        "file": "fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+        "sha1": "6a552809f1ee0341775dbfbc7116100358d17e96",
+        "size": 38594875,
+        "source": "modrinth",
+        "projectId": "Wq5SjeWM",
+        "versionId": "TigJYIK4",
+        "version": "3.11.2-1.21.1-fabric",
+        "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
+        "mirror": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/fancymenu_fabric_3.11.2_MC_1.21.1.jar"
+      },
+      {
+        "name": "Konkrete",
+        "file": "konkrete_fabric_1.9.9_MC_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+        "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
+        "size": 786695,
+        "source": "modrinth",
+        "projectId": "J81TRJWm",
+        "versionId": "Qvrc7DuG",
+        "version": "1.9.9-1.21-fabric",
+        "icon": "https://cdn.modrinth.com/data/J81TRJWm/f27c753fd9ec7944b49f4fe2d7cfd32527340183_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/konkrete_fabric_1.9.9_MC_1.21.jar"
+      },
+      {
+        "name": "Fabric API",
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "size": 2453994,
+        "source": "modrinth",
+        "projectId": "P7dR8mSH",
+        "versionId": "xAFIszFy",
+        "version": "0.116.19+1.21.1",
+        "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/fabric-api-0.116.19%2B1.21.1.jar"
+      },
+      {
+        "name": "Melody",
+        "file": "melody_fabric_1.0.10_MC_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+        "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+        "size": 188035,
+        "source": "modrinth",
+        "projectId": "CVT4pFB2",
+        "versionId": "OqxSeb4n",
+        "version": "1.0.10-1.21-fabric",
+        "icon": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
+        "mirror": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/auto/melody_fabric_1.0.10_MC_1.21.jar"
+      }
+    ],
+    "watermedia:1.21.1:fabric": [
+      {
+        "name": "WATERMeDIA: Multimedia API",
+        "file": "watermedia-3.0.4.jar",
+        "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+        "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+        "size": 3481766,
+        "source": "modrinth",
+        "projectId": "watermedia",
+        "versionId": "Gx14WSSj",
+        "version": "3.0.4",
+        "icon": "https://cdn.modrinth.com/data/G922NeHS/8eb5e4773c8de6ca3ab64da3117671abc7b0d84e.png",
+        "huella": "419df5c220b0a59fca9a1c10ee3410cb9527df166d0a9aa6b6406098e4367b47"
+      },
+      {
+        "name": "WATERMEDIA: Binaries",
+        "file": "watermedia_binaries-3.0.4.jar",
+        "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+        "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+        "size": 152516392,
+        "source": "modrinth",
+        "projectId": "4997XcoK",
+        "versionId": "1SMre5UN",
+        "version": "3.0.4",
+        "icon": "https://cdn.modrinth.com/data/4997XcoK/456a7cfb8968b1059c0b0bd365da699d2ccfef7e_96.webp",
+        "huella": "3133f5dd622783e11edf8902c18a5095143884372f7229a5705eeb0589c11093"
+      },
+      {
+        "name": "WATERMeDIA: Multimedia API",
+        "file": "watermedia-3.0.4.jar",
+        "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+        "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+        "size": 3481766,
+        "source": "modrinth",
+        "projectId": "G922NeHS",
+        "versionId": "Gx14WSSj",
+        "version": "3.0.4",
+        "icon": "https://cdn.modrinth.com/data/G922NeHS/8eb5e4773c8de6ca3ab64da3117671abc7b0d84e.png",
+        "huella": "419df5c220b0a59fca9a1c10ee3410cb9527df166d0a9aa6b6406098e4367b47"
+      }
+    ]
+  },
+  "contentVault": {
+    "b38c3e296dd2": {
+      "iv": "+opPar6BZYaUyus4",
+      "tag": "sUULw23HZk0f9hqpsG0wDg==",
+      "data": "US/cmJEywsah34OjgGowUnhZ+dc3YBd5cuEikegeHipj2F+RkI0RvzlcdToSKW8Xzlrf6+y0mMOwp5XSNf9EQHG+Bi3U"
+    },
+    "9c620f0e66c1": {
+      "iv": "6LW8ClaXm/Q06cJj",
+      "tag": "nxqH+IJTzHjVZFhCQl70oA==",
+      "data": "SihtVIzB4hK0gmAEQlLe3nf0wiFT3o2kBT45oHPbZXAMrL8LGmFPL7IbKkqdtJtP9w2Wo3ENQTwJtEPEwHuoOxo5jEDJ"
+    },
+    "501e238311aa": {
+      "iv": "6AYJfd3L9nKiCOaj",
+      "tag": "I9WZHtnY+QX0GM6qQxtOzA==",
+      "data": "3usezhUkMaRAtFEVaNdA9qvaBc+bUqtD4INHSghx9/JcK6KyPkuSBjH8Q4x5Ovnodf3JlEIo8/Wfc4l/7VC/iLNBCt6g"
+    },
+    "b7b29eb03954": {
+      "iv": "aQaik9MHREu454aF",
+      "tag": "7pOIBjoqaPbZoRcKyisGmA==",
+      "data": "8mMzyBiKOxlz2tmsemQohmlWdUc2r4SGxTRxhJMTSlUDAg7GnIk4IrXqFVVvT6lYZFz7Z5NbFydsaGvy4wwH5BuTu2Nx"
+    },
+    "21b2ba72d263": {
+      "iv": "W87l7Qx39Ji3pQqD",
+      "tag": "0zizHQpv1j05JfByhRY15A==",
+      "data": "7ZpcfHSNBX9gpH7lLXrF7yBnJVyITMos8kTMz8TTglqL8+nSi82Q1VVlIi59FWvnXugPtUVu0NGEP124GLCfJLqU4Lil"
+    },
+    "577042234f5e": {
+      "iv": "0d7iVLJTx6ax2izi",
+      "tag": "wSxZxEgmt71aa4/Y0pwZFg==",
+      "data": "P1MuKPZ+aF808UZWAkBX8tXP8rPEZ0JUC3hwVu+7XoF2q52QUbsvpPDY5MuC0d+2PMX9I4VbF+4zT6Rsbm8+c2CI0uuY"
+    },
+    "8cf1adf80859": {
+      "iv": "bPP/bnbn9WMSfX4r",
+      "tag": "6ywXWJwm+hCgQoUgHcrrAg==",
+      "data": "yWVxcjOMATgxzD1VCY9k2j1Nl660MqE+8ogHOUQFojlFlsig9tEAuOgnWlTlBtgjWX2BAIBYioC1D2RV5uLd53ovgpPu"
+    },
+    "c93bd3ea34cd": {
+      "iv": "otwIBYsxsyWg8tM5",
+      "tag": "0vXcf9gEhZFSuqQLgcRgqg==",
+      "data": "ZbGFiyovyxme2aWY/PFl6qMPfCCZkgtthFgWvObgTM0yizlCf8KiOqCPAhgb6JoesSf80lsuPZSKMPxRZxJbrIA29fxQ"
+    },
+    "be17ce934d8e": {
+      "iv": "RxjfyEe2c58OkOPE",
+      "tag": "zYnJyszf1QcrznCDUkhMDw==",
+      "data": "7+MmGoO0Sk3xp16+/H/SmAGQFtj/RNHvMVH+wwQF+GX9RYj7sfRol4Edcue+uxAmab2dzAaoNTTEBoc/tPoJwjOtT2iL"
+    },
+    "728e257efd9e": {
+      "iv": "gs552rgqvQ33dXvQ",
+      "tag": "evApazPOP1NF3enxwMJyiA==",
+      "data": "o9WF3+eZMkm4hAd5Tzt49JeyaYxvrEjJoWLlgdxVxzrtcnxtLUf+raZmcFiJEvxYN0LdCJeTgcBCsSTljTdil5erw0jd"
+    }
+  }
+}
