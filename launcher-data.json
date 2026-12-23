@@ -1594,9 +1594,9 @@
         "sig": "tX/OOJAWS7pRezckSbKjNN5H29nEVKVKmOo6DVZclZX2zwm38fWyky1Eb7PMnOZIyTMVLYFcZ7lb9C9mMhTgBQ=="
       },
       "watermedia:1.21.1:fabric": {
-        "at": "2026-12-22T19:44:39.614Z",
+        "at": "2026-12-23T06:11:42.917Z",
         "keyId": "39918501a45bdd03",
-        "sig": "+kVBIfQYudaK+zL2ixjIfdrAmlv/q7rRpqUO9QR3ZnD4+Ug2tIi8lXNk9ITB1Wz4m2xDcX55ogIGrS4P993lDg=="
+        "sig": "hKKGSDmJUMJIb8OoCgCuzyage+tpms/tCGUNBjy6vvhjvCOPZuTTaipt0scgdA4pMpTCRZrtMLXjBs3vSV+pAQ=="
       }
     },
     "access": {
@@ -2203,7 +2203,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-23T06:11:11.810Z",
+  "updatedAt": "2026-12-23T06:11:42.917Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
