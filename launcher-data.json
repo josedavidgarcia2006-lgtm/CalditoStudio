@@ -784,11 +784,22 @@
           "size": 11559020,
           "source": "upload",
           "huella": "c0b48af997d03262571928e8f76f2b150362406d3927907aa4c54a89c1a2ae68"
+        },
+        {
+          "id": "44c8510ae395",
+          "addedAt": "2026-12-24T04:26:06.186Z",
+          "name": "calditogleba-2.8.9+1.21.1",
+          "file": "calditogleba-2.8.9+1.21.1.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.8.9%2B1.21.1.jar",
+          "sha1": "c8c29f101d25d73b0660b93246372fe7cdd00d96",
+          "size": 4894395,
+          "source": "upload",
+          "huella": "e47134848b32142a6292a5303471819958aae79b98b8ad2551d3a3e2a759d69b"
         }
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-24T04:25:44.919Z",
+        "at": "2026-12-24T04:26:06.188Z",
         "by": "KoPYTaBy10",
         "keyId": "47832a62eb8f3aab",
         "server": {
@@ -948,6 +959,15 @@
             "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditoemotes-1.0.3%2B1.21.1.jar",
             "sha1": "7fd66f3605872fbd4e983df9b1e9207e042ad042",
             "size": 241337,
+            "source": "upload"
+          },
+          {
+            "id": "44c8510ae395",
+            "name": "calditogleba-2.8.9+1.21.1",
+            "file": "calditogleba-2.8.9+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/calditogleba-2.8.9%2B1.21.1.jar",
+            "sha1": "c8c29f101d25d73b0660b93246372fe7cdd00d96",
+            "size": 4894395,
             "source": "upload"
           },
           {
@@ -1378,7 +1398,7 @@
           }
         ],
         "files": [],
-        "sig": "t3Cu8SdmwdipyXiYeIAxTzOs6YKkOc8pfI04jJ+4eG4A1pewtFbesNiZYy+UsNEUpgNAVnQaaJwn0VlwLffgDw=="
+        "sig": "I+VfVc2GY3BfIg7dXsTXjJwtuQ2lWVX48NqOMInT9YUpBh3OkHJV7QpzUpxB5hx7kdrqW8iiSEG2viOtN2ckCQ=="
       }
     },
     {
@@ -2203,7 +2223,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-24T04:25:46.664Z",
+  "updatedAt": "2026-12-24T04:26:06.189Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
