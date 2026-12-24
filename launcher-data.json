@@ -784,11 +784,22 @@
           "size": 4894395,
           "source": "upload",
           "huella": "e47134848b32142a6292a5303471819958aae79b98b8ad2551d3a3e2a759d69b"
+        },
+        {
+          "id": "04dc83f9ded6",
+          "addedAt": "2026-12-24T04:29:52.348Z",
+          "name": "DEDsafio4RuletaFanProjectFabric-1_7_7-caldo",
+          "file": "DEDsafio4RuletaFanProjectFabric-1_7_7-caldo.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_7-caldo.jar",
+          "sha1": "a025a3db382f392c1d6e22e346d28054cb4df1ad",
+          "size": 50664539,
+          "source": "upload",
+          "huella": "858df53883751f6edb478fb69248277c6a6709f0db3ef64ffa1dac502788718e"
         }
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-24T04:29:22.882Z",
+        "at": "2026-12-24T04:29:52.351Z",
         "by": "KoPYTaBy10",
         "keyId": "47832a62eb8f3aab",
         "server": {
@@ -1047,6 +1058,15 @@
             "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dedsafio-mobs-imitation-mod-1.0.0.jar",
             "sha1": "5c31f938dd46fba44dbe6442e8da70715663e637",
             "size": 213649,
+            "source": "upload"
+          },
+          {
+            "id": "04dc83f9ded6",
+            "name": "DEDsafio4RuletaFanProjectFabric-1_7_7-caldo",
+            "file": "DEDsafio4RuletaFanProjectFabric-1_7_7-caldo.jar",
+            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_7-caldo.jar",
+            "sha1": "a025a3db382f392c1d6e22e346d28054cb4df1ad",
+            "size": 50664539,
             "source": "upload"
           },
           {
@@ -1378,7 +1398,7 @@
           }
         ],
         "files": [],
-        "sig": "V1tglDzVE6pLUzFZBr0zEM7aa8M5ReAxa4sOuU3zSJ+HieI26plie0N+4wJxuM/8MBUS6B7AuLE7J2bnZR6VAA=="
+        "sig": "0237bcQg0/NYD5llSkWFeicz77nm1TBR3nZWX7Qwck21wE21Ibx0j3DgqNe3LYTS8ynLUR2uDqd8MZk7j6PGCw=="
       }
     },
     {
@@ -2203,7 +2223,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-24T04:29:25.265Z",
+  "updatedAt": "2026-12-24T04:29:52.352Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
