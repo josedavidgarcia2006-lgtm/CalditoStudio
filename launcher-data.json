@@ -742,17 +742,6 @@
           "huella": "6e610e0db4b89f23f6e5a38f3f3c5a92cd3b784d46fcd7ed149a3fce5f32f939"
         },
         {
-          "id": "3d7909714981",
-          "addedAt": "2026-12-21T23:37:00.200Z",
-          "name": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo",
-          "file": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
-          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
-          "sha1": "d637c20b908f10b6bb5db7d3394baa2ae9e28bcb",
-          "size": 50662334,
-          "source": "upload",
-          "huella": "406431c302d80d1ad83f5a9147ada62cca46f2c86eb7fc000963157ef68c5b1f"
-        },
-        {
           "id": "cb40fcf7eb8d",
           "addedAt": "2026-12-22T19:38:55.523Z",
           "name": "phoracalditosafio-1.97.0",
@@ -799,7 +788,7 @@
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-24T04:26:06.188Z",
+        "at": "2026-12-24T04:29:22.882Z",
         "by": "KoPYTaBy10",
         "keyId": "47832a62eb8f3aab",
         "server": {
@@ -1058,15 +1047,6 @@
             "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/dedsafio-mobs-imitation-mod-1.0.0.jar",
             "sha1": "5c31f938dd46fba44dbe6442e8da70715663e637",
             "size": 213649,
-            "source": "upload"
-          },
-          {
-            "id": "3d7909714981",
-            "name": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo",
-            "file": "DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
-            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/DEDsafio4RuletaFanProjectFabric-1_7_3-caldo.jar",
-            "sha1": "d637c20b908f10b6bb5db7d3394baa2ae9e28bcb",
-            "size": 50662334,
             "source": "upload"
           },
           {
@@ -1398,7 +1378,7 @@
           }
         ],
         "files": [],
-        "sig": "I+VfVc2GY3BfIg7dXsTXjJwtuQ2lWVX48NqOMInT9YUpBh3OkHJV7QpzUpxB5hx7kdrqW8iiSEG2viOtN2ckCQ=="
+        "sig": "V1tglDzVE6pLUzFZBr0zEM7aa8M5ReAxa4sOuU3zSJ+HieI26plie0N+4wJxuM/8MBUS6B7AuLE7J2bnZR6VAA=="
       }
     },
     {
@@ -2224,7 +2204,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-24T04:26:07.774Z",
+  "updatedAt": "2026-12-24T04:29:22.882Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
