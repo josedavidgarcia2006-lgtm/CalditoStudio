@@ -762,11 +762,22 @@
           "size": 16162651,
           "source": "upload",
           "huella": "2b3a4f1b2ad3da611d45575290fb3db1e36b5720bb8e61314220ba8dee805454"
+        },
+        {
+          "id": "3c1cb4e044ad",
+          "addedAt": "2026-12-24T04:24:16.371Z",
+          "name": "caldito-icono",
+          "file": "caldito-icono.jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-icono.jar",
+          "sha1": "faa030f64bc5f73578fd58ca80876e0f99bddcfa",
+          "size": 46226,
+          "source": "upload",
+          "huella": "f764c551602dacbe0db1183490d67a74888bcd7c8e5df251a06db1a10056ba27"
         }
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-24T04:24:05.140Z",
+        "at": "2026-12-24T04:24:16.373Z",
         "by": "KoPYTaBy10",
         "keyId": "47832a62eb8f3aab",
         "server": {
@@ -854,6 +865,15 @@
             "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-estilo.jar",
             "sha1": "a3293398697d9d315a44b6bf14b3e44d1e3b71d4",
             "size": 41698,
+            "source": "upload"
+          },
+          {
+            "id": "3c1cb4e044ad",
+            "name": "caldito-icono",
+            "file": "caldito-icono.jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/caldito-icono.jar",
+            "sha1": "faa030f64bc5f73578fd58ca80876e0f99bddcfa",
+            "size": 46226,
             "source": "upload"
           },
           {
@@ -1338,7 +1358,7 @@
           }
         ],
         "files": [],
-        "sig": "848zIRR8Ihs5qZZnoRL4JuluUiZEp+nZfC3PMrBcl9aiv1/za66IlMxagmjXZPpk3Cmx0rA3BW1k9F0jW3RHAw=="
+        "sig": "4ADVjzs19mY8qNygyWSt+6k3Hf4isk1o/prdJYorBI0dbaZ6zrEXcY+SCJ1EbCXds5bA82sOOt1NsUqBR0AQBg=="
       }
     },
     {
@@ -2161,7 +2181,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-24T04:24:09.110Z",
+  "updatedAt": "2026-12-24T04:24:16.373Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
