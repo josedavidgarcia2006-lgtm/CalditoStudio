@@ -1714,7 +1714,7 @@
     },
     "allow": {
       "v": 1,
-      "at": "2026-12-27T05:27:44.921Z",
+      "at": "2026-12-27T05:48:51.081Z",
       "keyId": "39918501a45bdd03",
       "h": [
         "05455eee6895b5b94bcb2d19d974b60da663192369a7ebde99485bc05e5af424",
@@ -1728,6 +1728,7 @@
         "1e9958d3ee235360e113ee12608ac5a099310ccd779da1b54a51ca5346f80ea3",
         "25cdb99a8c572c08f1e71fa7682062a45bf6ebe76b71a1313947fe2296e3511a",
         "2ce252666ed3a466f7d2ec2d6eaefdcc493ab9f0a03d4f1677cf5347181e8df5",
+        "302f9fe56f301645a8db5e1370e8b2460c6891d9245996465d1bd43515402b58",
         "3133f5dd622783e11edf8902c18a5095143884372f7229a5705eeb0589c11093",
         "322bfef519f4635625301dacc55e993d88524563be54f3718c342e661b89ed9b",
         "35478b39e5a4a8e7416f96600c8604d775c3f982a970254c7538d29d5c5582e9",
@@ -1839,7 +1840,7 @@
         "xray",
         "xray-fabric"
       ],
-      "sig": "bMXLwQhLbf9i8j110W3jqMVmzqnLXi/MKO+yHHXc96eA8/Z6j1QP9WHasr34UikuMtuCHI26f2Z8i6RJ6hnoBA=="
+      "sig": "yvHLSbTNSFXznsGqya0myKkw2VDdsnRcP4lsLA+6hAW2rDl/yiiBcu0t+R2Iy1gqZGKR9NWz3t4/TvdIbMO0AQ=="
     },
     "backupAt": "2026-12-20T18:27:11.067Z",
     "teamKeys": {
@@ -2223,7 +2224,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-27T05:48:49.673Z",
+  "updatedAt": "2026-12-27T05:48:51.081Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
