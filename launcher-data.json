@@ -742,17 +742,6 @@
           "huella": "6e610e0db4b89f23f6e5a38f3f3c5a92cd3b784d46fcd7ed149a3fce5f32f939"
         },
         {
-          "id": "cb40fcf7eb8d",
-          "addedAt": "2026-12-22T19:38:55.523Z",
-          "name": "phoracalditosafio-1.97.0",
-          "file": "phoracalditosafio-1.97.0.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phoracalditosafio-1.97.0.jar",
-          "sha1": "41fa95714efd2bda39e5f4db0ab862c398c6079b",
-          "size": 16162651,
-          "source": "upload",
-          "huella": "2b3a4f1b2ad3da611d45575290fb3db1e36b5720bb8e61314220ba8dee805454"
-        },
-        {
           "id": "3c1cb4e044ad",
           "addedAt": "2026-12-24T04:24:16.371Z",
           "name": "caldito-icono",
@@ -799,9 +788,9 @@
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-24T04:29:52.351Z",
-        "by": "KoPYTaBy10",
-        "keyId": "47832a62eb8f3aab",
+        "at": "2026-12-27T05:27:39.777Z",
+        "by": "Kylvnn",
+        "keyId": "39918501a45bdd03",
         "server": {
           "host": "calditosafio.mcsh.gg",
           "port": 25565,
@@ -1280,15 +1269,6 @@
             "source": "upload"
           },
           {
-            "id": "cb40fcf7eb8d",
-            "name": "phoracalditosafio-1.97.0",
-            "file": "phoracalditosafio-1.97.0.jar",
-            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/phoracalditosafio-1.97.0.jar",
-            "sha1": "41fa95714efd2bda39e5f4db0ab862c398c6079b",
-            "size": 16162651,
-            "source": "upload"
-          },
-          {
             "id": "7e76152f12b7",
             "name": "pickupnotifications-1.7.2-caldo",
             "file": "pickupnotifications-1.7.2-caldo.jar",
@@ -1398,7 +1378,7 @@
           }
         ],
         "files": [],
-        "sig": "0237bcQg0/NYD5llSkWFeicz77nm1TBR3nZWX7Qwck21wE21Ibx0j3DgqNe3LYTS8ynLUR2uDqd8MZk7j6PGCw=="
+        "sig": "OV0jxwQcMl+knkidSxvFUtKVZA97JUlgSAMhxJx756MX08XMmwdiniQwdApknqjeLhfRjrzKcg5Mp+QPoChsBw=="
       }
     },
     {
@@ -2224,8 +2204,8 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-24T06:32:21.740Z",
-  "updatedBy": "KoPYTaBy10",
+  "updatedAt": "2026-12-27T05:27:39.789Z",
+  "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
       {
