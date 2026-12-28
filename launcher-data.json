@@ -115,7 +115,7 @@
   "instances": [
     {
       "id": "principal",
-      "name": "Caldito Safio",
+      "name": "CalditoSafio",
       "noServer": false,
       "description": "Servidor principal de Caldito Studio.",
       "icon": "🍲",
@@ -1466,7 +1466,7 @@
       "image": "",
       "color": "",
       "visible": true,
-      "host": "caldito­lucky-blocks.mcsh.gg",
+      "host": "calditolucky-blocks.mcsh.gg",
       "port": 25565,
       "mcVersion": "auto",
       "fallbackVersion": "1.21.1",
@@ -2224,7 +2224,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-28T18:54:52.149Z",
+  "updatedAt": "2026-12-28T18:55:00.686Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
