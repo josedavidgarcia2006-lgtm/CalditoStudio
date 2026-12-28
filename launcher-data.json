@@ -784,11 +784,22 @@
           "size": 50664539,
           "source": "upload",
           "huella": "858df53883751f6edb478fb69248277c6a6709f0db3ef64ffa1dac502788718e"
+        },
+        {
+          "id": "bd880b129539",
+          "addedAt": "2026-12-28T18:54:50.413Z",
+          "name": "Los Phora (2)",
+          "file": "Los Phora (2).jar",
+          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/Los%20Phora%20(2).jar",
+          "sha1": "200c1a5acea9763fe0da0c881ad79b9963ebbe37",
+          "size": 12764885,
+          "source": "upload",
+          "huella": "4adc884a0fa4c66999ab39b5d23efd765f5124181a64ba18d72165c55cd519a1"
         }
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-28T18:54:21.610Z",
+        "at": "2026-12-28T18:54:50.413Z",
         "by": "Kylvnn",
         "keyId": "39918501a45bdd03",
         "server": {
@@ -1224,6 +1235,15 @@
             "source": "upload"
           },
           {
+            "id": "bd880b129539",
+            "name": "Los Phora (2)",
+            "file": "Los Phora (2).jar",
+            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/Los%20Phora%20(2).jar",
+            "sha1": "200c1a5acea9763fe0da0c881ad79b9963ebbe37",
+            "size": 12764885,
+            "source": "upload"
+          },
+          {
             "id": "db379646e403",
             "name": "malilib-fabric-1.21-0.21.10",
             "file": "malilib-fabric-1.21-0.21.10.jar",
@@ -1378,7 +1398,7 @@
           }
         ],
         "files": [],
-        "sig": "QaQ7Q74U+ae7rm/EQ3gGRS3Fll03zar1HNioAVdVLyBWvDYaSMZ9b/CutXJTM7Nwt82RolwjgHXQH+R8Oz8FDA=="
+        "sig": "FzHSm5otAF0Su7vOa1KrbKUkzHIw0PZ4ylhLfGOG2gTvFaPcifhkwZ43JnRMd5rxQ0cFS9xXJNRRLHYBxlv0Ag=="
       }
     },
     {
@@ -2203,7 +2223,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-28T18:54:26.115Z",
+  "updatedAt": "2026-12-28T18:54:50.414Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
