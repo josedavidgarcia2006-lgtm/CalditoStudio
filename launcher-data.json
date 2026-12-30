@@ -554,16 +554,6 @@
           "source": "upload"
         },
         {
-          "id": "dc61bb0069e6",
-          "addedAt": "2026-12-08T20:04:22.077Z",
-          "name": "quiucalditoarmaduras-1.0.4-1.21.1",
-          "file": "quiucalditoarmaduras-1.0.4-1.21.1.jar",
-          "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditoarmaduras-1.0.4-1.21.1.jar",
-          "sha1": "47d38cad3dc4c1207efd8526aa3ad46c6da49e7e",
-          "size": 58714,
-          "source": "upload"
-        },
-        {
           "id": "edc842e1b10c",
           "addedAt": "2026-12-08T23:23:41.022Z",
           "name": "calditoemotes-1.0.3+1.21.1",
@@ -789,7 +779,7 @@
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-30T23:37:08.471Z",
+        "at": "2026-12-30T23:37:13.896Z",
         "by": "Kylvnn",
         "keyId": "39918501a45bdd03",
         "server": {
@@ -1288,15 +1278,6 @@
             "source": "upload"
           },
           {
-            "id": "dc61bb0069e6",
-            "name": "quiucalditoarmaduras-1.0.4-1.21.1",
-            "file": "quiucalditoarmaduras-1.0.4-1.21.1.jar",
-            "url": "https://raw.githubusercontent.com/josedavidgarcia2006-lgtm/CalditoStudio/main/files/mods/quiucalditoarmaduras-1.0.4-1.21.1.jar",
-            "sha1": "47d38cad3dc4c1207efd8526aa3ad46c6da49e7e",
-            "size": 58714,
-            "source": "upload"
-          },
-          {
             "id": "7681956624f0",
             "name": "sit-1.21-28",
             "file": "sit-1.21-28.jar",
@@ -1379,7 +1360,7 @@
           }
         ],
         "files": [],
-        "sig": "suhW97KjQdCUTyHg/QbmB0aE1TOuF5c4iNjcY+dyMsVYv+o3GQwPORUeIB8v0XgMIkck6JB69rd5GsUjM8gGAQ=="
+        "sig": "RtWNrGo3hi6bomLfpAFrW5U0zUlpkbRED4uGJUcVFqgxj0LtnKCLWxCE/fJRikaOT5mMIEOT4f3yjQUepuHfBA=="
       }
     },
     {
@@ -2204,7 +2185,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-30T23:37:10.252Z",
+  "updatedAt": "2026-12-30T23:37:13.896Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
