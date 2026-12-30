@@ -775,11 +775,22 @@
           "size": 12764885,
           "source": "upload",
           "huella": "4adc884a0fa4c66999ab39b5d23efd765f5124181a64ba18d72165c55cd519a1"
+        },
+        {
+          "id": "d8b42b1d005a",
+          "addedAt": "2026-12-30T23:38:09.884Z",
+          "name": "qiuicalditosafio-1.27.1+1.21.1",
+          "file": "qiuicalditosafio-1.27.1+1.21.1.jar",
+          "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/qiuicalditosafio-1.27.1%2B1.21.1.jar",
+          "sha1": "dd49258be57f7954d9e18812258088b4903012f2",
+          "size": 42299007,
+          "source": "upload",
+          "huella": "dc4930d559059774990f4ab5868f5b1f94534e28466bb166dd08ee5fed09c556"
         }
       ],
       "files": [],
       "approved": {
-        "at": "2026-12-30T23:37:13.896Z",
+        "at": "2026-12-30T23:38:09.885Z",
         "by": "Kylvnn",
         "keyId": "39918501a45bdd03",
         "server": {
@@ -1278,6 +1289,15 @@
             "source": "upload"
           },
           {
+            "id": "d8b42b1d005a",
+            "name": "qiuicalditosafio-1.27.1+1.21.1",
+            "file": "qiuicalditosafio-1.27.1+1.21.1.jar",
+            "url": "https://github.com/josedavidgarcia2006-lgtm/CalditoStudio/releases/download/caldito-archivos/qiuicalditosafio-1.27.1%2B1.21.1.jar",
+            "sha1": "dd49258be57f7954d9e18812258088b4903012f2",
+            "size": 42299007,
+            "source": "upload"
+          },
+          {
             "id": "7681956624f0",
             "name": "sit-1.21-28",
             "file": "sit-1.21-28.jar",
@@ -1360,7 +1380,7 @@
           }
         ],
         "files": [],
-        "sig": "RtWNrGo3hi6bomLfpAFrW5U0zUlpkbRED4uGJUcVFqgxj0LtnKCLWxCE/fJRikaOT5mMIEOT4f3yjQUepuHfBA=="
+        "sig": "4m60Jzum5KuGerWtjdJezzIp75NYJUnE+Ov+YFpkvyVSoly3bxZ7DX5/GA6RBUILzXfdMseha5m7+S8f1FmCCQ=="
       }
     },
     {
@@ -2184,7 +2204,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-30T23:37:17.329Z",
+  "updatedAt": "2026-12-30T23:38:09.886Z",
   "updatedBy": "Kylvnn",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
