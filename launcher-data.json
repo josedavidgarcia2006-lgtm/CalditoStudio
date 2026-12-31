@@ -1596,9 +1596,9 @@
         "sig": "tX/OOJAWS7pRezckSbKjNN5H29nEVKVKmOo6DVZclZX2zwm38fWyky1Eb7PMnOZIyTMVLYFcZ7lb9C9mMhTgBQ=="
       },
       "watermedia:1.21.1:fabric": {
-        "at": "2026-12-30T23:42:50.934Z",
+        "at": "2026-12-31T00:35:36.564Z",
         "keyId": "47832a62eb8f3aab",
-        "sig": "8gx5zZW1+EtPkBR6y+rqievoy7WQP2+cTSSfLxJQ1f/EQ+PpB8smgzezzgrobDGYT1vdlXq+7KqPKmXAlbFGDg=="
+        "sig": "WQCP00lAka9A4hLyghKRlXsnnKhzzPDejIhXnIUaKus2n13gsfeqaJdCJWfn6rBOoLoGzc49D5jn6hclDXn+Bw=="
       }
     },
     "access": {
@@ -2205,7 +2205,7 @@
     "tag": "vb0vZFykIMaqNAJKgJ3eig==",
     "data": "Mz+FoIpvez1pLHNlhs36EeoBRjLbv4FMz24kPkfxDObJHYT/u9Ch7e5HAcRGSWQW7IODjwBUeNBRTYtzSKL6bS/1ni3e/kakE8ExBkTMwQNm3ADiQ7dV6GEKhdDfGyYR2lNGBp/7VOeavr8bOiPa"
   },
-  "updatedAt": "2026-12-30T23:42:50.934Z",
+  "updatedAt": "2026-12-31T00:35:36.564Z",
   "updatedBy": "KoPYTaBy10",
   "autoMods": {
     "customskinloader:1.21.1:fabric": [
